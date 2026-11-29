@@ -810,5 +810,39 @@
   "platforms": [
    "YOUTUBE"
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "project": "01_wiesel_entretien",
+  "postId": "74446209-d4d1-4d85-8e7f-8f9563b5274f",
+  "publishAt": "2026-11-29T12:00:00Z",
+  "hook": "ex en référence",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "project": "02_wiesel_data",
+  "postId": "614a0ead-5b22-45d3-b2aa-fe4ae4665213",
+  "publishAt": "2026-11-29T14:30:00Z",
+  "hook": "19 500 francs data analyst",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "project": "03_wiesel_coloscopie",
+  "postId": "02e18e0e-2061-4785-bf2d-fc9244b63bd5",
+  "publishAt": "2026-11-29T17:00:00Z",
+  "hook": "coloscopies",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ]
  }
 ]

@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:01,740
+Moi je suis allé
+
+2
+00:00:01,740 --> 00:00:04,680
+voir les stats de salaire par métier et j
+
+3
+00:00:04,680 --> 00:00:06,040
+'ai vu qu'en Suisse le métier le mieux
+
+4
+00:00:06,040 --> 00:00:09,220
+payé c'est data analyst, analyste
+
+5
+00:00:09,220 --> 00:00:12,420
+de données : 19 500 francs par
+
+6
+00:00:12,420 --> 00:00:14,940
+mois de salaire médian. Ouais, peut-être
+
+7
+00:00:14,940 --> 00:00:16,900
+je vous laisse encaisser cette information.
+
+8
+00:00:40,670 --> 00:00:42,810
+Et je me dis :
+
+9
+00:00:42,810 --> 00:00:44,490
+est-ce que c'est vraiment le job le plus
+
+10
+00:00:44,490 --> 00:00:47,390
+utile du pays, data analyst ? Je suis allé
+
+11
+00:00:47,390 --> 00:00:49,050
+comparer : employé de garderie, c'est quatre
+
+12
+00:00:49,050 --> 00:00:50,430
+fois moins. Lequel est le plus utile ?
+
+13
+00:00:50,740 --> 00:00:53,800
+Si tous les data analysts de Suisse
+
+14
+00:00:53,800 --> 00:00:55,430
+arrêtent d'aller travailler,
+
+15
+00:00:56,340 --> 00:00:58,160
+combien de temps il faudrait pour qu'on s
+
+16
+00:00:58,160 --> 00:00:59,410
+'en rende compte ?
+
+17
+00:01:01,150 --> 00:01:03,320
+Ça se compte en semaines, franchement.
+
+18
+00:01:03,670 --> 00:01:04,860
+Il faudrait un petit moment.
+
+19
+00:01:05,010 --> 00:01:06,630
+Tu fermes les garderies de ce pays pendant
+
+20
+00:01:06,630 --> 00:01:08,460
+2 jours, il y a des émeutes.
+
+21
+00:01:08,890 --> 00:01:10,930
+Il faudrait donner 2 bébés qui chialent à
+
+22
+00:01:10,930 --> 00:01:13,020
+chaque data analyst de Suisse.
+
+23
+00:01:13,290 --> 00:01:14,530
+Au bout d'une demi-journée, ils disent :
+
+24
+00:01:14,530 --> 00:01:15,710
+« Augmentez les employés de garderie
+
+25
+00:01:15,710 --> 00:01:17,300
+immédiatement, ça suffit ! »
+
+26
+00:01:17,370 --> 00:01:18,310
+Non, c'est pas les jobs les plus
+
+27
+00:01:18,310 --> 00:01:19,010
+utiles les mieux payés.

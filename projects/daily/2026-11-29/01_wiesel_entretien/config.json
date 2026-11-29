@@ -1,0 +1,210 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian): job interview strengths/weaknesses and why your ex should be your reference.",
+ "ranges": [
+  [
+   1,
+   8
+  ],
+  [
+   14,
+   14
+  ],
+  [
+   19,
+   42
+  ]
+ ],
+ "end_pad": 2.5,
+ "hook": "Thomas Wiesel : « Mettez votre ex en référence » 😂",
+ "highlight_words": [
+  "faiblesse",
+  "ex",
+  "Stéphane",
+  "start-up"
+ ],
+ "cues": {
+  "1": [
+   "À l'entretien",
+   "At job interviews,"
+  ],
+  "2": [
+   "d'embauche, on continue de poser la",
+   "they still ask the"
+  ],
+  "3": [
+   "question « donnez-moi une force et une",
+   "question \"give me one strength and one"
+  ],
+  "4": [
+   "faiblesse » alors que plus personne s'est",
+   "weakness\" even though nobody has fallen"
+  ],
+  "5": [
+   "fait piéger par la question de la",
+   "for the weakness question"
+  ],
+  "6": [
+   "faiblesse depuis des décennies.",
+   "in decades."
+  ],
+  "7": [
+   "On dit tous une force et une autre force",
+   "We all give one strength and another strength"
+  ],
+  "8": [
+   "formulée un peu différemment, on n'est pas",
+   "worded a bit differently, we're not"
+  ],
+  "9": [
+   "débile. « Une faiblesse ? Je suis",
+   "stupid. \"A weakness? I'm"
+  ],
+  "10": [
+   "un peu tête en l'air, des fois je",
+   "a bit scatterbrained, sometimes I"
+  ],
+  "11": [
+   "travaille trop et j'oublie de compter mes",
+   "work too much and forget to count my"
+  ],
+  "12": [
+   "heures. » Oh non, oh là là,",
+   "hours.\" Oh no, oh dear,"
+  ],
+  "13": [
+   "mais quel pignouf, franchement !",
+   "what a loser, honestly!"
+  ],
+  "14": [
+   "Personne dit une vraie faiblesse.",
+   "Nobody says a real weakness."
+  ],
+  "19": [
+   "Les faiblesses, c'est à l'employeur",
+   "Weaknesses are for the employer"
+  ],
+  "20": [
+   "de les découvrir au fur et à mesure.",
+   "to discover along the way."
+  ],
+  "21": [
+   "C'est une chasse au trésor, il faut pas",
+   "It's a treasure hunt, no"
+  ],
+  "22": [
+   "spoiler.",
+   "spoilers."
+  ],
+  "23": [
+   "C'est pour ça que dans le CV, à la fin,",
+   "That's why at the end of your CV,"
+  ],
+  "24": [
+   "dans les références, on met des gens qui",
+   "in the references, we put people who"
+  ],
+  "25": [
+   "nous ont bien aimés dans un job précédent.",
+   "liked us in a previous job."
+  ],
+  "26": [
+   "Comme ça, quand un nouvel employeur les",
+   "So when a new employer"
+  ],
+  "27": [
+   "appelle, ils disent du bien de nous.",
+   "calls them, they say nice things."
+  ],
+  "28": [
+   "Ce qui n'est pas très objectif,",
+   "Which isn't very objective,"
+  ],
+  "29": [
+   "honnêtement. Si tu voulais un vrai",
+   "honestly. If you wanted real"
+  ],
+  "30": [
+   "feedback objectif, faudrait obliger les",
+   "objective feedback, you'd force"
+  ],
+  "31": [
+   "gens à mettre comme référence au moins un",
+   "people to list as a reference at least one"
+  ],
+  "32": [
+   "ou une ex.",
+   "ex."
+  ],
+  "33": [
+   "Là t'auras une liste de défauts, là tu vas",
+   "Then you'd get a list of flaws, then you'd"
+  ],
+  "34": [
+   "apprendre des choses.",
+   "learn something."
+  ],
+  "35": [
+   "L'employeur appelle ton ex : « Ah,",
+   "The employer calls your ex: \"Ah,"
+  ],
+  "36": [
+   "Stéphane... Au début il va",
+   "Stéphane... At first he'll"
+  ],
+  "37": [
+   "vous faire croire qu'il ne bosse que pour",
+   "make you think he only works for"
+  ],
+  "38": [
+   "votre entreprise,",
+   "your company,"
+  ],
+  "39": [
+   "puis au bout d'un moment vous allez",
+   "then after a while you'll"
+  ],
+  "40": [
+   "réaliser que Stéphane fait des heures",
+   "realise Stéphane is doing overtime"
+  ],
+  "41": [
+   "pour une start-up qui a 10 ans de moins",
+   "for a start-up ten years younger"
+  ],
+  "42": [
+   "que vous. Courage. »",
+   "than you. Good luck.\""
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "ex",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.18
+  },
+  {
+   "type": "sfx",
+   "word": "spoiler",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "Stéphane",
+   "nth": 2,
+   "offset": -0.8,
+   "dur": 2.4,
+   "scale": 1.2
+  },
+  {
+   "type": "sfx",
+   "word": "start",
+   "file": "impact",
+   "gain": -11
+  }
+ ]
+}

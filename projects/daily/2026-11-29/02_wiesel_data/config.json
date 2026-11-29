@@ -1,0 +1,156 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian): the best-paid job in Switzerland vs daycare workers.",
+ "ranges": [
+  [
+   1,
+   7
+  ],
+  [
+   20,
+   39
+  ]
+ ],
+ "end_pad": 2.5,
+ "hook": "19 500 francs par mois pour ce métier ?! 😳",
+ "highlight_words": [
+  "19",
+  "garderie",
+  "émeutes",
+  "bébés"
+ ],
+ "cues": {
+  "1": [
+   "Moi je suis allé",
+   "I looked up"
+  ],
+  "2": [
+   "voir les stats de salaire par métier et j",
+   "salary stats by job and I"
+  ],
+  "3": [
+   "'ai vu qu'en Suisse le métier le mieux",
+   "saw that in Switzerland the best-"
+  ],
+  "4": [
+   "payé c'est data analyst, analyste",
+   "paid job is data analyst, data"
+  ],
+  "5": [
+   "de données : 19 500 francs par",
+   "analyst: 19,500 francs a"
+  ],
+  "6": [
+   "mois de salaire médian. Ouais, peut-être",
+   "month median salary. Yeah, maybe"
+  ],
+  "7": [
+   "je vous laisse encaisser cette information.",
+   "I'll let that sink in."
+  ],
+  "20": [
+   "Et je me dis :",
+   "And I think:"
+  ],
+  "21": [
+   "est-ce que c'est vraiment le job le plus",
+   "is that really the most"
+  ],
+  "22": [
+   "utile du pays, data analyst ? Je suis allé",
+   "useful job in the country? I"
+  ],
+  "23": [
+   "comparer : employé de garderie, c'est quatre",
+   "compared: daycare worker, it's four"
+  ],
+  "24": [
+   "fois moins. Lequel est le plus utile ?",
+   "times less. Which is more useful?"
+  ],
+  "25": [
+   "Si tous les data analysts de Suisse",
+   "If every data analyst in Switzerland"
+  ],
+  "26": [
+   "arrêtent d'aller travailler,",
+   "stopped going to work,"
+  ],
+  "27": [
+   "combien de temps il faudrait pour qu'on s",
+   "how long before anyone"
+  ],
+  "28": [
+   "'en rende compte ?",
+   "noticed?"
+  ],
+  "29": [
+   "Ça se compte en semaines, franchement.",
+   "We're talking weeks, honestly."
+  ],
+  "30": [
+   "Il faudrait un petit moment.",
+   "It would take a while."
+  ],
+  "31": [
+   "Tu fermes les garderies de ce pays pendant",
+   "Close this country's daycares for"
+  ],
+  "32": [
+   "2 jours, il y a des émeutes.",
+   "2 days, there are riots."
+  ],
+  "33": [
+   "Il faudrait donner 2 bébés qui chialent à",
+   "Give 2 screaming babies to"
+  ],
+  "34": [
+   "chaque data analyst de Suisse.",
+   "every data analyst in Switzerland."
+  ],
+  "35": [
+   "Au bout d'une demi-journée, ils disent :",
+   "After half a day they'd say:"
+  ],
+  "36": [
+   "« Augmentez les employés de garderie",
+   "\"Give daycare workers a raise"
+  ],
+  "37": [
+   "immédiatement, ça suffit ! »",
+   "right now, enough!\""
+  ],
+  "38": [
+   "Non, c'est pas les jobs les plus",
+   "No, the most useful jobs"
+  ],
+  "39": [
+   "utiles les mieux payés.",
+   "aren't the best paid."
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "19",
+   "nth": 1,
+   "offset": -0.3,
+   "dur": 2.0,
+   "scale": 1.18
+  },
+  {
+   "type": "sfx",
+   "word": "émeutes",
+   "file": "impact",
+   "gain": -11
+  },
+  {
+   "type": "zoom",
+   "word": "bébés",
+   "nth": 1,
+   "offset": -0.6,
+   "dur": 2.2,
+   "scale": 1.2
+  }
+ ]
+}
