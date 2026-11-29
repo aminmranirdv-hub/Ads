@@ -85,3 +85,4 @@ Note 2026-11-19: owner overrides the 3-5 hashtag rule — add the fixed set from
 | 2026-11-25 | 260 followers (+1) · reach unchanged (old reels) · still restricted |
 | 2026-11-26 | 259 followers (-1) · media 31 (owner deleted 1?) · following 84 · reach unchanged · still restricted |
 | 2026-11-28 | 258 followers · reach unchanged · restricted → owner told to use « Demander un examen » |
+| 2026-11-29 | 259 followers | reach 14d 117K (mostly old reels) | still paused |
