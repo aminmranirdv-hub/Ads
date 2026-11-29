@@ -1,0 +1,192 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian), show 'Travaille': slashing and LinkedIn quotes.",
+ "ranges": [
+  [
+   6,
+   23
+  ],
+  [
+   25,
+   26
+  ],
+  [
+   28,
+   31
+  ],
+  [
+   36,
+   45
+  ]
+ ],
+ "end_pad": 2.5,
+ "hook": "Le slashing : pauvre ET triste 😂",
+ "highlight_words": [
+  "slashing",
+  "LinkedIn",
+  "Mandela",
+  "boulon"
+ ],
+ "cues": {
+  "6": [
+   "Le slashing, vous connaissez ?",
+   "Do you know \"slashing\"?"
+  ],
+  "7": [
+   "Le slashing, c'est, si t'as",
+   "Slashing is when you have"
+  ],
+  "8": [
+   "plusieurs métiers, t'as une barre oblique",
+   "several jobs, you've got a slash"
+  ],
+  "9": [
+   "entre tes différents métiers, c'est un",
+   "between your jobs, it's a"
+  ],
+  "10": [
+   "slash, du coup ça s'appelle le slashing.",
+   "slash, so it's called slashing."
+  ],
+  "11": [
+   "En général c'est quand t'as un métier",
+   "Usually it's when you have a day"
+  ],
+  "12": [
+   "alimentaire, un métier de passion, mais tu",
+   "job and a passion job, but you"
+  ],
+  "13": [
+   "fais pas assez ton métier alimentaire pour",
+   "don't do enough of the day job to"
+  ],
+  "14": [
+   "avoir la sécurité financière, et pas assez",
+   "be financially secure, and not enough"
+  ],
+  "15": [
+   "ton métier de passion pour avoir l",
+   "of the passion job to be"
+  ],
+  "16": [
+   "'épanouissement personnel, du coup t'es",
+   "fulfilled, so you're"
+  ],
+  "17": [
+   "pauvre et triste. Et ça c'est le slashing.",
+   "poor and sad. That's slashing."
+  ],
+  "18": [
+   "Parce que « être dans la merding », c",
+   "Because \"being in the shitting\""
+  ],
+  "19": [
+   "'était moins porteur. Les mots",
+   "was less catchy. Words"
+  ],
+  "20": [
+   "en -ing, sur LinkedIn ils adorent",
+   "ending in -ing, LinkedIn loves"
+  ],
+  "21": [
+   "ça. Moi j'adore aller sur LinkedIn. Pour",
+   "them. I love going on LinkedIn."
+  ],
+  "22": [
+   "moi LinkedIn, je vais là-dessus comme on",
+   "For me it's like going"
+  ],
+  "23": [
+   "va en safari, j'observe la faune.",
+   "on safari, I watch the wildlife."
+  ],
+  "25": [
+   "C'est que des gens à qui on a rien demandé",
+   "It's all people nobody asked"
+  ],
+  "26": [
+   "qui postent des citations.",
+   "posting quotes."
+  ],
+  "28": [
+   "« Je ne perds jamais : soit je gagne, soit j",
+   "\"I never lose: either I win or I"
+  ],
+  "29": [
+   "'apprends. » Nelson Mandela, mais aussi",
+   "learn.\" Nelson Mandela, but also"
+  ],
+  "30": [
+   "Gilbert, agent d'assurance vaudois. Oh,",
+   "Gilbert, insurance agent from Vaud. Oh,"
+  ],
+  "31": [
+   "ok.",
+   "ok."
+  ],
+  "36": [
+   "L'autre jour je suis tombé sur une",
+   "The other day I saw a"
+  ],
+  "37": [
+   "citation : « Travaille en silence et",
+   "quote: \"Work in silence and"
+  ],
+  "38": [
+   "laisse ta réussite faire du bruit.",
+   "let your success make the noise.\""
+  ],
+  "39": [
+   "» Ouh, ça a l'air important, on va le",
+   "Ooh, sounds important, let's"
+  ],
+  "40": [
+   "laisser bosser, lui.",
+   "let him work."
+  ],
+  "41": [
+   "Après j'ai cliqué : c'est mon pote qui",
+   "Then I clicked: it's my mate who"
+  ],
+  "42": [
+   "vend des chauffages qui a mis ça.",
+   "sells heaters who posted it."
+  ],
+  "43": [
+   "Si ça fait du bruit, c'est que t'as mal",
+   "If it makes noise, you didn't"
+  ],
+  "44": [
+   "serré un boulon.",
+   "tighten a bolt."
+  ],
+  "45": [
+   "Retourne-y peut-être.",
+   "Maybe go back."
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "triste",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.18
+  },
+  {
+   "type": "sfx",
+   "word": "Gilbert",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "boulon",
+   "nth": 1,
+   "offset": -0.8,
+   "dur": 2.2,
+   "scale": 1.2
+  }
+ ]
+}

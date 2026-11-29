@@ -1,0 +1,196 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian), show 'Travaille': the Chief Happiness Officer.",
+ "ranges": [
+  [
+   3,
+   27
+  ],
+  [
+   33,
+   37
+  ],
+  [
+   39,
+   44
+  ]
+ ],
+ "end_pad": 2.5,
+ "hook": "Le métier le plus inutile en entreprise ? 😂",
+ "highlight_words": [
+  "Happiness",
+  "trottinette",
+  "augmentation",
+  "WhatsApp"
+ ],
+ "cues": {
+  "3": [
+   "Il y a les nouveaux métiers qu'ils",
+   "There are these new jobs they"
+  ],
+  "4": [
+   "inventent, ça je trouve incroyable, les",
+   "invent, I find it incredible,"
+  ],
+  "5": [
+   "nouveaux métiers genre Chief Happiness",
+   "new jobs like Chief Happiness"
+  ],
+  "6": [
+   "Officer, c'est mon préféré. Le Happiness",
+   "Officer, my favourite. The Happiness"
+  ],
+  "7": [
+   "Manager, gestionnaire de bonheur, ils",
+   "Manager, \"happiness manager\" as they"
+  ],
+  "8": [
+   "appellent ça en français.",
+   "call it in French."
+  ],
+  "9": [
+   "Il n'y en a pas dans toutes les",
+   "Not every company has one."
+  ],
+  "10": [
+   "boîtes. Si vous ne savez pas qui c'est",
+   "If you don't know who it is"
+  ],
+  "11": [
+   "dans votre boîte, c'est la personne qui se",
+   "at your company, it's the person who"
+  ],
+  "12": [
+   "balade en trottinette dans les couloirs.",
+   "rides a scooter down the corridors."
+  ],
+  "13": [
+   "C'est lui,",
+   "That's him,"
+  ],
+  "14": [
+   "il dit pas bonjour, il dit « hello hello »,",
+   "he doesn't say hi, he says \"hello hello\","
+  ],
+  "15": [
+   "voilà, ça c'est le Chief Happiness",
+   "that's the Chief Happiness"
+  ],
+  "16": [
+   "Officer.",
+   "Officer."
+  ],
+  "17": [
+   "Et souvent, c'est dans les entreprises",
+   "And it's usually in companies"
+  ],
+  "18": [
+   "où il y a un climat de travail un peu",
+   "with a slightly"
+  ],
+  "19": [
+   "toxique, où le patron est un pervers",
+   "toxic atmosphere, where the boss is a"
+  ],
+  "20": [
+   "narcissique, où il y a une démission",
+   "narcissist, where someone quits"
+  ],
+  "21": [
+   "toutes les deux semaines, mais",
+   "every two weeks, but"
+  ],
+  "22": [
+   "heureusement le mardi matin il y a colin-",
+   "luckily on Tuesday mornings there's blind"
+  ],
+  "23": [
+   "maillard dans la salle de pause, et ça",
+   "man's buff in the break room, and that"
+  ],
+  "24": [
+   "reboost tout le monde ! Des gens avec",
+   "re-boosts everyone! People with"
+  ],
+  "25": [
+   "un bandeau sur les yeux en train de",
+   "blindfolds on,"
+  ],
+  "26": [
+   "chialer : « Elle est où mon augmentation ?",
+   "crying: \"Where's my raise?"
+  ],
+  "27": [
+   "Elle est là ? Elle est pas là ? »",
+   "Is it here? Is it not?\""
+  ],
+  "33": [
+   "« Nos employés sont malheureux,",
+   "\"Our employees are unhappy,"
+  ],
+  "34": [
+   "qu'est-ce qu'on fait ?",
+   "what do we do?"
+  ],
+  "35": [
+   "Est-ce qu'on améliore les conditions de",
+   "Do we improve working"
+  ],
+  "36": [
+   "travail ou est-ce qu'on engage un ancien G",
+   "conditions or do we hire a former"
+  ],
+  "37": [
+   ".O. du Club Med ? »",
+   "Club Med entertainer?\""
+  ],
+  "39": [
+   "J'ai cliqué sur une annonce pour un Chief",
+   "I clicked on an ad for a Chief"
+  ],
+  "40": [
+   "Happiness Officer l'autre jour, c'était",
+   "Happiness Officer the other day, it said"
+  ],
+  "41": [
+   "marqué « télétravail possible ».",
+   "\"remote work possible\"."
+  ],
+  "42": [
+   "Quoi ? Comment tu remontes le",
+   "What? How do you lift"
+  ],
+  "43": [
+   "moral à distance ? T'envoies des conneries",
+   "morale remotely? You send silly stuff"
+  ],
+  "44": [
+   "sur WhatsApp ?",
+   "on WhatsApp?"
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "trottinette",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.18
+  },
+  {
+   "type": "sfx",
+   "word": "augmentation",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "WhatsApp",
+   "nth": 1,
+   "offset": -0.8,
+   "dur": 2.2,
+   "scale": 1.2
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian), show 'Travaille': passive-aggressive work emails.",
+ "ranges": [
+  [
+   6,
+   26
+  ],
+  [
+   28,
+   33
+  ]
+ ],
+ "end_pad": 2.5,
+ "hook": "« Permettez-moi de réitérer… » 😂",
+ "highlight_words": [
+  "passif-agressif",
+  "réitérer",
+  "jointe",
+  "placebo"
+ ],
+ "cues": {
+  "6": [
+   "On ne peut pas parler dans un",
+   "You can't talk in an"
+  ],
+  "7": [
+   "mail comme on parle dans la vraie vie.",
+   "email like you do in real life."
+  ],
+  "8": [
+   "Il n'y a pas de ton, il n'y a pas d",
+   "There's no tone, no"
+  ],
+  "9": [
+   "'expression du visage.",
+   "facial expression."
+  ],
+  "10": [
+   "Si ton collègue que tu croises a",
+   "If you bump into a colleague who"
+  ],
+  "11": [
+   "fait une connerie, tu peux lui dire : « Ah,",
+   "messed up, you can say: \"Ah,"
+  ],
+  "12": [
+   "t'as merdé, je vais t'expliquer. »",
+   "you screwed up, let me explain.\""
+  ],
+  "13": [
+   "Par mail, tu ne peux pas dire ça.",
+   "By email, you can't say that."
+  ],
+  "14": [
+   "Tu peux pas dire « t'as merdé », tu peux",
+   "You can't say \"you screwed up\", you can't"
+  ],
+  "15": [
+   "pas parler français.",
+   "speak plainly."
+  ],
+  "16": [
+   "Tu dois parler passif-agressif, il faut",
+   "You have to speak passive-aggressive,"
+  ],
+  "17": [
+   "tout traduire.",
+   "translate everything."
+  ],
+  "18": [
+   "Tu dois dire « Permettez-moi de réitérer ce",
+   "You have to say \"Allow me to reiterate"
+  ],
+  "19": [
+   "que je disais dans mon précédent message ».",
+   "what I said in my previous message\"."
+  ],
+  "20": [
+   "Et cet effort de traduction, si tu le fais",
+   "And if you make that translation effort"
+  ],
+  "21": [
+   "15 fois dans la journée, à la fin, il",
+   "15 times a day, by the end"
+  ],
+  "22": [
+   "suffit que quelqu'un oublie une pièce",
+   "all it takes is someone forgetting an"
+  ],
+  "23": [
+   "jointe et tu peux devenir violent.",
+   "attachment and you could turn violent."
+  ],
+  "24": [
+   "Et si c'est toi qui as oublié la pièce",
+   "And if you're the one who forgot the"
+  ],
+  "25": [
+   "jointe et qu'on te répond « Je crois que t",
+   "attachment and they reply \"I think you"
+  ],
+  "26": [
+   "'as oublié quelque chose, hihi »,",
+   "forgot something, hehe\","
+  ],
+  "28": [
+   "évidemment que j'ai oublié quelque chose !",
+   "of course I forgot something!"
+  ],
+  "29": [
+   "Je te parle d'un document pendant 3",
+   "I talk about a document for 3"
+  ],
+  "30": [
+   "paragraphes, il est pas là.",
+   "paragraphs, it's not there."
+  ],
+  "31": [
+   "T'as cru que c'était la pièce jointe",
+   "Did you think it was a placebo"
+  ],
+  "32": [
+   "placebo ? Que c'était pour",
+   "attachment? That it was to"
+  ],
+  "33": [
+   "stimuler ton imagination ?",
+   "stimulate your imagination?"
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "réitérer",
+   "nth": 1,
+   "offset": -0.6,
+   "dur": 2.2,
+   "scale": 1.18
+  },
+  {
+   "type": "sfx",
+   "word": "oublié",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "placebo",
+   "nth": 1,
+   "offset": -0.5,
+   "dur": 2.0,
+   "scale": 1.2
+  }
+ ]
+}

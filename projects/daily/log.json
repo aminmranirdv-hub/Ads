@@ -844,5 +844,38 @@
    "TIKTOK",
    "FACEBOOK_PAGES"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "project": "01_wiesel_happiness",
+  "postId": "163b260c-6249-4ccf-92b3-08e40b8827e1",
+  "publishAt": "2026-11-30T06:00:00Z",
+  "hook": "Chief Happiness Officer",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "project": "02_wiesel_mails",
+  "postId": "04198bdf-7b63-43f9-91dc-78644ae38279",
+  "publishAt": "2026-11-30T07:00:00Z",
+  "hook": "mails passifs-agressifs",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "project": "03_wiesel_linkedin",
+  "postId": "212afbb4-a9e3-403a-91d3-24fcd8274828",
+  "publishAt": "2026-11-30T12:00:00Z",
+  "hook": "slashing / LinkedIn",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ]
  }
 ]
