@@ -1,0 +1,152 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian), show 'Travaille': Kim Kardashian, influencers and Beyoncé's quit song.",
+ "ranges": [
+  [
+   2,
+   28
+  ]
+ ],
+ "end_pad": 2.5,
+ "hook": "« Kim Kardashian, c'est ta faute ! » 😂",
+ "highlight_words": [
+  "Kim",
+  "piscine",
+  "Beyoncé",
+  "McDonald"
+ ],
+ "cues": {
+  "2": [
+   "Kim Kardashian qui dit que les jeunes veulent plus travailler...",
+   "Kim Kardashian saying young people don't want to work..."
+  ],
+  "3": [
+   "Mais c'est ta faute, Kim !",
+   "But that's your fault, Kim!"
+  ],
+  "4": [
+   "Ils ont qui comme exemple, les gamins ?",
+   "Who do kids have as role models?"
+  ],
+  "5": [
+   "Ils ont leurs parents qui bossent tout le",
+   "Their parents who work all the"
+  ],
+  "6": [
+   "temps, qui sont pas riches.",
+   "time and aren't rich."
+  ],
+  "7": [
+   "Ils ont les influenceurs qui sont au bord",
+   "Influencers lounging by"
+  ],
+  "8": [
+   "de la piscine, qui sont blindés.",
+   "the pool, loaded."
+  ],
+  "9": [
+   "Tu crois qu'ils vont faire quoi ?",
+   "What do you think they'll do?"
+  ],
+  "10": [
+   "Charpentier ?",
+   "Carpentry?"
+  ],
+  "11": [
+   "Mais non ! Kim qui dit « les gamins veulent",
+   "No way! Kim saying \"kids don't"
+  ],
+  "12": [
+   "plus travailler », c'est Ronald McDonald qui",
+   "want to work\" is Ronald McDonald"
+  ],
+  "13": [
+   "dit « les gosses sont gras » !",
+   "saying \"kids are fat\"!"
+  ],
+  "14": [
+   "C'est fou ! Heureusement, il n'y a pas",
+   "Crazy! Luckily not"
+  ],
+  "15": [
+   "toutes les célébrités qui ont le même",
+   "every celebrity says the"
+  ],
+  "16": [
+   "discours. Beyoncé a fait une",
+   "same thing. Beyoncé made a"
+  ],
+  "17": [
+   "chanson où elle dit aux gens de",
+   "song telling people to"
+  ],
+  "18": [
+   "démissionner si leur travail ne leur plaît",
+   "quit if they don't like"
+  ],
+  "19": [
+   "plus, et aux États-Unis il y a eu une vague de",
+   "their job, and in the US there was a wave of"
+  ],
+  "20": [
+   "démissions suite à la chanson de Beyoncé.",
+   "resignations after Beyoncé's song."
+  ],
+  "21": [
+   "Je trouve ça formidable, j'ai envie de",
+   "I think it's great, I want to"
+  ],
+  "22": [
+   "dire bravo à ces gens. J'ai peut-être",
+   "say well done. I'd maybe"
+  ],
+  "23": [
+   "juste envie de leur dire : à l",
+   "just tell them: at"
+  ],
+  "24": [
+   "'entretien d'embauche suivant, dites pas",
+   "the next job interview, don't say"
+  ],
+  "25": [
+   "pourquoi vous êtes partis du",
+   "why you left your"
+  ],
+  "26": [
+   "job d'avant. Parce que le nouveau",
+   "last job. Because the new"
+  ],
+  "27": [
+   "patron, il va flipper : « Oulala,",
+   "boss will freak out: \"Uh-oh,"
+  ],
+  "28": [
+   "lui il fait tout ce que dit Beyoncé... »",
+   "he does everything Beyoncé says...\""
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "Charpentier",
+   "nth": 1,
+   "offset": -0.3,
+   "dur": 1.8,
+   "scale": 1.18
+  },
+  {
+   "type": "sfx",
+   "word": "gras",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "flipper",
+   "nth": 1,
+   "offset": -0.5,
+   "dur": 2.2,
+   "scale": 1.2
+  }
+ ]
+}

@@ -877,5 +877,27 @@
    "TIKTOK",
    "FACEBOOK_PAGES"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "project": "04_wiesel_beyonce",
+  "postId": "82986a7d-1a4b-470b-83bd-6c0e03e1089a",
+  "publishAt": "2026-11-30T14:30:00Z",
+  "hook": "Kim/Beyoncé",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "project": "05_wiesel_sommeil",
+  "postId": "f6a0227a-d7f4-4601-b5c5-147bae0e4734",
+  "publishAt": "2026-11-30T17:00:00Z",
+  "hook": "sommeil/téléphone",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ]
  }
 ]

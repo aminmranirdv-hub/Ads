@@ -1,0 +1,152 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian), show 'Travaille': phones vs sleep.",
+ "ranges": [
+  [
+   1,
+   27
+  ]
+ ],
+ "end_pad": 2.5,
+ "hook": "4 pages de livre = 8h de sommeil 😴😂",
+ "highlight_words": [
+  "téléphone",
+  "bougie",
+  "Burundi",
+  "ennemi"
+ ],
+ "cues": {
+  "1": [
+   "On a désormais établi",
+   "We've now established"
+  ],
+  "2": [
+   "que les écrans sont mauvais",
+   "that screens are bad"
+  ],
+  "3": [
+   "pour le sommeil, et pourtant on est encore",
+   "for sleep, and yet many of us"
+  ],
+  "4": [
+   "nombreux à en consommer avant d'aller au",
+   "still use them before"
+  ],
+  "5": [
+   "lit : le téléphone dans la main, l'ordi sur",
+   "bed: phone in hand, laptop on"
+  ],
+  "6": [
+   "les genoux, la télé dans la chambre.",
+   "your knees, TV in the bedroom."
+  ],
+  "7": [
+   "Je pense que c'est pour ça qu'on dormait",
+   "I think that's why we slept"
+  ],
+  "8": [
+   "mieux à une certaine époque. Il y avait",
+   "better back in the day. There were"
+  ],
+  "9": [
+   "moins de distractions. T'allais",
+   "fewer distractions. You went"
+  ],
+  "10": [
+   "au lit, tu soufflais la bougie : « Est",
+   "to bed, blew out the candle: \"Do"
+  ],
+  "11": [
+   "-ce que je repense à toutes les erreurs",
+   "I think about all the mistakes"
+  ],
+  "12": [
+   "que j'ai commises dans ma vie, ou est-ce",
+   "I've made in my life, or do"
+  ],
+  "13": [
+   "que je dors ? On va dormir, je crois, c'est",
+   "I sleep? Let's sleep, I think it's"
+  ],
+  "14": [
+   "mieux. » Moi je sais que si je prends un",
+   "better.\" I know that if I take a"
+  ],
+  "15": [
+   "livre avec moi au lit, je lis 4 pages, je",
+   "book to bed, I read 4 pages, I"
+  ],
+  "16": [
+   "dors 8 heures.",
+   "sleep 8 hours."
+  ],
+  "17": [
+   "Si je prends mon téléphone, à 2 heures du",
+   "If I take my phone, at 2 in the"
+  ],
+  "18": [
+   "matin je suis là : « Ouh, la capitale du",
+   "morning I'm like: \"Ooh, the capital of"
+  ],
+  "19": [
+   "Burundi a changé, c'est intéressant ça. »",
+   "Burundi changed, interesting.\""
+  ],
+  "20": [
+   "Et tous les soirs, je prends mon",
+   "And every night, I take my"
+  ],
+  "21": [
+   "téléphone. Je suis mon propre pire ennemi.",
+   "phone. I'm my own worst enemy."
+  ],
+  "22": [
+   "Il y a un truc que j'arrive pas à",
+   "There's one thing I don't"
+  ],
+  "23": [
+   "comprendre : aller au lit le",
+   "understand: going to bed at"
+  ],
+  "24": [
+   "soir, c'est un des trucs les plus",
+   "night is one of the hardest"
+  ],
+  "25": [
+   "difficiles à faire.",
+   "things to do."
+  ],
+  "26": [
+   "Rester au lit le matin : le truc le plus",
+   "Staying in bed in the morning: the"
+  ],
+  "27": [
+   "simple au monde. C'est pas normal.",
+   "easiest thing ever. It's not normal."
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "bougie",
+   "nth": 1,
+   "offset": -0.3,
+   "dur": 2.0,
+   "scale": 1.18
+  },
+  {
+   "type": "sfx",
+   "word": "Burundi",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "ennemi",
+   "nth": 1,
+   "offset": -0.6,
+   "dur": 2.0,
+   "scale": 1.2
+  }
+ ]
+}
