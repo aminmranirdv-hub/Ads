@@ -911,5 +911,32 @@
    "FACEBOOK_PAGES"
   ],
   "uploadId": "faab9ab4-328f-4ceb-b6f4-40eb6a203a4f"
+ },
+ {
+  "date": "2026-11-30-yt",
+  "project": "wiesel_data",
+  "postId": "614a0ead-5b22-45d3-b2aa-fe4ae4665213",
+  "publishAt": "2026-11-30T08:10:00Z",
+  "platforms": [
+   "YOUTUBE"
+  ]
+ },
+ {
+  "date": "2026-11-30-yt",
+  "project": "wiesel_coloscopie",
+  "postId": "02e18e0e-2061-4785-bf2d-fc9244b63bd5",
+  "publishAt": "2026-11-30T17:00:00Z",
+  "platforms": [
+   "YOUTUBE"
+  ]
+ },
+ {
+  "date": "2026-11-30-yt",
+  "project": "waly_tigre",
+  "postId": "caf60928-ea12-4207-8294-c9c19be3e943",
+  "publishAt": "2026-11-30T19:00:00Z",
+  "platforms": [
+   "YOUTUBE"
+  ]
  }
 ]
