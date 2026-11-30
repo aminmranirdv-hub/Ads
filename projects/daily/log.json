@@ -899,5 +899,17 @@
    "TIKTOK",
    "FACEBOOK_PAGES"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "project": "06_waly_tigre",
+  "postId": "caf60928-ea12-4207-8294-c9c19be3e943",
+  "publishAt": "2026-11-30T19:00:00Z",
+  "hook": "Waly Dia tigre",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ],
+  "uploadId": "faab9ab4-328f-4ceb-b6f4-40eb6a203a4f"
  }
 ]
