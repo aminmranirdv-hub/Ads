@@ -1,0 +1,33 @@
+import json
+c={
+95:["Figurez-vous qu'ils veulent mettre","Apparently they want to put"],
+96:["sur toutes les bouteilles d'alcool des","on every alcohol bottle"],
+97:["messages sanitaires, voire des photos","health warnings, even"],
+98:["dissuasives.","shock photos."],
+106:["Ils veulent faire l'équivalent sur","They want the same thing on"],
+107:["les bouteilles d'alcool. Alors un conseil :","alcohol bottles. So a tip:"],
+108:["profitez bien de vos bouteilles de","enjoy your bottles of"],
+109:["Saint-Émilion, parce que bientôt sur l","Saint-Émilion, because soon on the"],
+110:["'étiquette, au lieu d'un beau château","label, instead of a beautiful"],
+111:["bordelais, vous aurez une gueule de","Bordeaux château, you'll get the face of a"],
+112:["clochard édenté, comme si les","toothless tramp, as if"],
+113:["clochards vivaient de Saint-Émilion.","tramps lived on Saint-Émilion."],
+123:["Alors, à ça, j'ai envie de dire deux","To that, I'd say two"],
+124:["choses.","things."],
+125:["Tout d'abord, sans abus d'alcool, il y a","First, without alcohol abuse, there are"],
+126:["beaucoup de femmes qui ne seraient jamais","a lot of women who would never"],
+127:["tombées enceintes.","have got pregnant."],
+140:["Moi, je serais d'accord si je voyais","I'd agree if I saw"],
+141:["sur une bouteille : « Attention, l'abus d","on a bottle: \"Warning, alcohol"],
+142:["'alcool peut provoquer un réveil à côté d","abuse can cause waking up next to"],
+143:["'une personne à l'allure suspecte. »","someone suspicious-looking.\""],
+144:["Pour éviter les réveils du style : « Ah, c'est","To avoid wake-ups like: \"Oh, this isn't"],
+145:["pas ma chambre, ah, c'est pas ma femme, ah,","my room, oh, this isn't my wife, oh,"],
+146:["c'est pas une femme. »","this isn't even a woman.\""],
+147:["C'est vrai, il y a rien de pire.","It's true, nothing's worse."],
+}
+cfg={"trans_lang":"en","context_note":"Walter (Belgian comedian) at Montreux Comedy: health warnings on alcohol bottles.","ranges":[[95,98],[106,113],[123,127],[140,147]],"end_pad":2.2,
+"hook":"Walter : « Alerte sur les bouteilles d'alcool » 🍷😂","highlight_words":["Saint-Émilion","clochard","enceintes","suspecte"],
+"cues":{str(k):v for k,v in c.items()},
+"effects":[{"type":"zoom","word":"clochard","nth":1,"offset":-0.5,"dur":2.0,"scale":1.15},{"type":"sfx","word":"enceintes","file":"boing","gain":-12},{"type":"zoom","word":"suspecte","nth":1,"offset":-0.8,"dur":2.0,"scale":1.15}]}
+json.dump(cfg,open("config.json","w"),ensure_ascii=False,indent=1)

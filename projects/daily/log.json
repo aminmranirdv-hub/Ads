@@ -938,5 +938,18 @@
   "platforms": [
    "YOUTUBE"
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "project": "01_walter",
+  "postId": "cb1caf1d-cd81-46cd-8b96-80dc9b3cf4f5",
+  "publishAt": "2026-12-02T19:00:00Z",
+  "hook": "Walter alcool",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE"
+  ],
+  "uploadId": "e7c21a51-f255-4e01-bfbf-3dc02dd62913"
  }
 ]

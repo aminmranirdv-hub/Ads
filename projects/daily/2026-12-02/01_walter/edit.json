@@ -1,0 +1,109 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.4,
+   "x1": 0.82,
+   "y0": 0.0,
+   "y1": 0.9
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-02_01_walter",
+ "comedian": "Walter",
+ "source": {
+  "file": "source.mp4",
+  "title": "Walter - Belge et Méchant (Montreux Comedy)",
+  "url": "https://www.youtube.com/watch?v=kvmyR2AuQVc",
+  "channel": "Montreux Comedy"
+ },
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "highlight_words": [
+  "Saint-Émilion",
+  "clochard",
+  "enceintes",
+  "suspecte"
+ ],
+ "publishing": {
+  "hooks": [
+   "Quand ton père africain veut te marier à 21 ans 😭",
+   "« J'ai purgé ma peine »",
+   "Lesbienne ? Pire : congolaise"
+  ],
+  "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+  "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+  "youtube_tags": [
+   "sarah lélé",
+   "sarah lele",
+   "namur is a joke",
+   "humour belge",
+   "stand up",
+   "humour",
+   "parents africains",
+   "mariage",
+   "drôle",
+   "shorts",
+   "comedy"
+  ]
+ },
+ "context_note": "Walter (Belgian comedian) at Montreux Comedy: health warnings on alcohol bottles.",
+ "segments": [
+  {
+   "in": 186.3,
+   "out": 194.66
+  },
+  {
+   "in": 201.14,
+   "out": 218.37
+  },
+  {
+   "in": 232.12,
+   "out": 241.24
+  },
+  {
+   "in": 262.73,
+   "out": 271.3
+  },
+  {
+   "in": 271.7,
+   "out": 280.19
+  }
+ ],
+ "zooms": [
+  {
+   "at": 18.69,
+   "dur": 2.0,
+   "scale": 1.15
+  },
+  {
+   "at": 40.38,
+   "dur": 2.0,
+   "scale": 1.15
+  }
+ ],
+ "sfx": [
+  {
+   "file": "../../../../assets/sfx/boing.wav",
+   "at": 32.41,
+   "gain_db": -12
+  }
+ ],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "Walter : « Alerte sur les bouteilles d'alcool » 🍷😂",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}
