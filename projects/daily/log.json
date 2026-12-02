@@ -951,5 +951,18 @@
    "YOUTUBE"
   ],
   "uploadId": "e7c21a51-f255-4e01-bfbf-3dc02dd62913"
+ },
+ {
+  "date": "2026-12-02",
+  "project": "02_pe",
+  "postId": "66c5110c-d5e5-4e77-b8f9-eb0589911c2f",
+  "publishAt": "2026-12-02T20:30:00Z",
+  "hook": "Belge seum Waterloo",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE"
+  ],
+  "uploadId": "16fc2673-d37d-403e-af98-19b00842f8fa"
  }
 ]
