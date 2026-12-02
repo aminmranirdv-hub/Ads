@@ -85,3 +85,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - 2026-11-30: Wiesel used 39:18 Beyoncé, 44:00 sommeil. Wiesel show now mostly used up to 55 min; next sources must be NON-Wiesel.
 - 2026-11-30 owner asked Waly Dia: used Montreux short uwVXUu1H29Y (tigre, burned captions → pre_crop y1 0.62). XKllI-E9m_U = cartoon 'L'instant Vanne' audio (no stage video), mostly religion/LGBT — skip. Other Waly links: YLiCb0ge3kA (Montreux 2017), T8zIW7R5z-I, bkwvC_EJkAU.
 - 2026-12-02: Walter (BE) kvmyR2AuQVc 'Belge et Méchant': used 3:06-4:50 (alcool). REST of set has homophobic/racist/pedophile bits — skip. w-AbivEHdfs (PE, Belge) used 0:09-1:25 (seum/Waterloo); rest of set not scanned.
+- 2026-12-02 Waly Dia YLiCb0ge3kA (Montreux 2017): used 0:44-0:56, 2:37-3:21 (Pagny/Pokora). Rest has religion/terror/sexual bits — skip. Remaining Waly links: T8zIW7R5z-I, bkwvC_EJkAU (not scanned).
