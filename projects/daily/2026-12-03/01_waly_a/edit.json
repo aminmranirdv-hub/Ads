@@ -1,0 +1,97 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.44,
+   "x1": 0.68,
+   "y0": 0.3,
+   "y1": 0.9
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-03_01_waly_a",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Waly Dia - Montreux Comedy (Suisse)",
+  "url": "https://www.youtube.com/watch?v=T8zIW7R5z-I",
+  "channel": "Montreux Comedy"
+ },
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "highlight_words": [
+  "Genève",
+  "millionnaires",
+  "Nutella",
+  "prix"
+ ],
+ "publishing": {
+  "hooks": [
+   "Quand ton père africain veut te marier à 21 ans 😭",
+   "« J'ai purgé ma peine »",
+   "Lesbienne ? Pire : congolaise"
+  ],
+  "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+  "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+  "youtube_tags": [
+   "sarah lélé",
+   "sarah lele",
+   "namur is a joke",
+   "humour belge",
+   "stand up",
+   "humour",
+   "parents africains",
+   "mariage",
+   "drôle",
+   "shorts",
+   "comedy"
+  ]
+ },
+ "context_note": "Waly Dia (French comedian) at Montreux Comedy: Swiss wealth cliches, Geneva millionaires, Nutella and Swiss prices.",
+ "segments": [
+  {
+   "in": 78.65,
+   "out": 116.93
+  },
+  {
+   "in": 431.14,
+   "out": 452.42
+  }
+ ],
+ "zooms": [
+  {
+   "at": 21.41,
+   "dur": 2.0,
+   "scale": 1.15
+  },
+  {
+   "at": 43.55,
+   "dur": 2.0,
+   "scale": 1.15
+  }
+ ],
+ "sfx": [
+  {
+   "file": "../../../../assets/sfx/boing.wav",
+   "at": 28.28,
+   "gain_db": -12
+  }
+ ],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "Waly Dia : « Tous les comptes mènent à Genève » 💰😂",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}

@@ -977,5 +977,17 @@
    "YOUTUBE"
   ],
   "uploadId": "c60288f5-727d-49f4-b186-65fc4ab7592f"
+ },
+ {
+  "date": "2026-12-03",
+  "project": "03_short_a",
+  "postId": "0c375242-1e16-46b9-93be-e4566c2b624c",
+  "publishAt": "2026-12-03T07:00:00Z",
+  "hook": "Waly Dia Mordor",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ],
+  "uploadId": "dd6a0dbf-54b6-462a-9b8e-2991d19c89c1"
  }
 ]
