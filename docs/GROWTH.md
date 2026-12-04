@@ -1,3 +1,9 @@
+## 2026-12-04 Légendes Facebook (owner + conseil Creator « légende plus claire »)
+- RÈGLE (remplace le format long <400 car.) : **une seule ligne**, courte, **sans majuscules** (minuscules, sauf sigles inévitables), sans « tague ton pote », sans crédit en 2e ligne.
+- Format : `<phrase-clé en minuscules> <emoji> #<nom> #pourtoi #creatorsearchinsights #reel` (les 3 hashtags obligatoires restent, +1 hashtag nom max, pas de #humour/#travail en plus).
+- Ex. : keynes avait prédit qu'on travaillerait 15 heures par semaine 😂 #thomaswiesel #pourtoi #creatorsearchinsights #reel
+- Déjà publié (anciennes légendes longues) : inchangé.
+
 ## 2026-12-04 Facebook: durée du contenu (écran Creator, vues par durée)
 - >60 s : 11 196 vues · 30-45 s : 6 003 · 15-30 s : 3 618 · 45-60 s : 2 695. Facebook : « +86 % de vues avec les reels de plus de 60 s ».
 - RÈGLE (remplace 45-60 s) : clips Facebook **60-90 s** (cible 65-80 s), jamais <45 s. Garder le meilleur gag en premier, pas de remplissage. TikTok/YouTube : même montage ou version 45-60 s si besoin.
