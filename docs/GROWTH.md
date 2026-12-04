@@ -1,3 +1,8 @@
+## 2026-12-04 Facebook: durée du contenu (écran Creator, vues par durée)
+- >60 s : 11 196 vues · 30-45 s : 6 003 · 15-30 s : 3 618 · 45-60 s : 2 695. Facebook : « +86 % de vues avec les reels de plus de 60 s ».
+- RÈGLE (remplace 45-60 s) : clips Facebook **60-90 s** (cible 65-80 s), jamais <45 s. Garder le meilleur gag en premier, pas de remplissage. TikTok/YouTube : même montage ou version 45-60 s si besoin.
+- Les chiffres sont des totaux par tranche, pas des moyennes par vidéo : vérifier dans 1 semaine la moyenne de vues par vidéo >60 s vs 30-45 s.
+
 ## ⏰ OWNER 2026-11-28: add an 08:00 Paris post → 7 posts/day: 07:00, 08:00, 13:00, 15:30, 18:00, 20:00, 21:30 (06:00Z, 07:00Z, 12:00Z, 14:30Z, 17:00Z, 19:00Z, 20:30Z). Build the next day's 07:00 + 08:00 shorts the evening before.
 
 ## #️⃣ OWNER 2026-11-27: EVERY caption ends with #pourtoi #creatorsearchinsights #reel (plus 3-4 specific tags). Every video carries the @the_punchlinelab watermark.
