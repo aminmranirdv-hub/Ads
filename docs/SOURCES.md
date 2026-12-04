@@ -87,3 +87,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - 2026-12-02: Walter (BE) kvmyR2AuQVc 'Belge et Méchant': used 3:06-4:50 (alcool). REST of set has homophobic/racist/pedophile bits — skip. w-AbivEHdfs (PE, Belge) used 0:09-1:25 (seum/Waterloo); rest of set not scanned.
 - 2026-12-02 Waly Dia YLiCb0ge3kA (Montreux 2017): used 0:44-0:56, 2:37-3:21 (Pagny/Pokora). Rest has religion/terror/sexual bits — skip. Remaining Waly links: T8zIW7R5z-I, bkwvC_EJkAU (not scanned).
 - 2026-12-03 Waly: T8zIW7R5z-I = wide stage + audience cutaways (bad crop; cues in 2026-12-03/01_waly_a, Geneva/Nutella clip unusable) and has nazi/pedo/racist bits. bkwvC_EJkAU (18min 360p) not scanned. Vertical shorts VCQLpeJQMDk used (Mordor); Jx-O2bmdE4M = other comedian, sexual — skip.
+- 2026-12-04: Wiesel 33:36-35:15 (Keynes 15h) used. Remaining Wiesel: désinformation 31:20-32:40, burn-out/robots 41:00-42:00.
