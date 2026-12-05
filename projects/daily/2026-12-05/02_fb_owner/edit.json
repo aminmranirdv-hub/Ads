@@ -1,0 +1,105 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-05_02_bentalha",
+  "comedian": "Malik Bentalha",
+  "source": {
+    "file": "source.mp4",
+    "title": "Malik Bentalha - Marrakech du Rire",
+    "url": "https://www.facebook.com/share/v/1AEWG7XymT/",
+    "channel": "owner-supplied"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "smoking",
+    "Marrakech",
+    "Huguette",
+    "brushing"
+  ],
+  "publishing": {
+    "hooks": [
+      "Quand ton père africain veut te marier à 21 ans 😭",
+      "« J'ai purgé ma peine »",
+      "Lesbienne ? Pire : congolaise"
+    ],
+    "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+    "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+    "youtube_tags": [
+      "sarah lélé",
+      "sarah lele",
+      "namur is a joke",
+      "humour belge",
+      "stand up",
+      "humour",
+      "parents africains",
+      "mariage",
+      "drôle",
+      "shorts",
+      "comedy"
+    ]
+  },
+  "context_note": "Malik Bentalha (French comedian) at Marrakech du Rire: begging to be added to the programme.",
+  "segments": [
+    {
+      "in": 0.07,
+      "out": 18.56
+    },
+    {
+      "in": 19.72,
+      "out": 41.09
+    },
+    {
+      "in": 43.3,
+      "out": 54.17
+    },
+    {
+      "in": 66.68,
+      "out": 105.24
+    }
+  ],
+  "zooms": [
+    {
+      "at": 6.87,
+      "dur": 2.0,
+      "scale": 1.1
+    },
+    {
+      "at": 65.38,
+      "dur": 2.0,
+      "scale": 1.1
+    }
+  ],
+  "sfx": [
+    {
+      "file": "../../../../assets/sfx/boing.wav",
+      "at": 20.56,
+      "gain_db": -12
+    }
+  ],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Malik Bentalha : « Je suis pas dans la programmation » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

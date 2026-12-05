@@ -89,3 +89,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - 2026-12-03 Waly: T8zIW7R5z-I = wide stage + audience cutaways (bad crop; cues in 2026-12-03/01_waly_a, Geneva/Nutella clip unusable) and has nazi/pedo/racist bits. bkwvC_EJkAU (18min 360p) not scanned. Vertical shorts VCQLpeJQMDk used (Mordor); Jx-O2bmdE4M = other comedian, sexual — skip.
 - 2026-12-04: Wiesel 33:36-35:15 (Keynes 15h) used. Remaining Wiesel: désinformation 31:20-32:40, burn-out/robots 41:00-42:00.
 - 2026-12-05: Wiesel 40:55-42:35 (burn-out/robots) used. Wiesel 0-55 min mostly exhausted; next: new sources.
+- 2026-12-05 owner FB link 1AEWG7XymT = Malik Bentalha sketch at Marrakech du Rire (186s vertical, wide shot). Posted 0:00-0:52 + 1:06-1:45 as 89s with EN/FR subs.
