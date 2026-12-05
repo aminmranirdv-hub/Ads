@@ -1,0 +1,180 @@
+{
+ "trans_lang": "en",
+ "context_note": "Thomas Wiesel (Swiss comedian): burnout statistics and the robot war.",
+ "ranges": [
+  [
+   8,
+   14
+  ],
+  [
+   20,
+   23
+  ],
+  [
+   29,
+   49
+  ]
+ ],
+ "end_pad": 2.4,
+ "hook": "Un Suisse sur trois en burn-out 😳",
+ "highlight_words": [
+  "burn-out",
+  "robots",
+  "Roomba",
+  "varicelle"
+ ],
+ "cues": {
+  "8": [
+   "J'ai vu une statistique : 30 % des gens",
+   "I saw a statistic: 30% of people"
+  ],
+  "9": [
+   "qui travaillent en Suisse ont des symptômes de burn-out et",
+   "who work in Switzerland have symptoms of burnout and"
+  ],
+  "10": [
+   "de pré-burn-out. Une personne sur trois,",
+   "pre-burnout. One person in three,"
+  ],
+  "11": [
+   "c'est quand même effrayant. Si une personne",
+   "that's pretty scary. If one person"
+  ],
+  "12": [
+   "sur trois avait la varicelle, on en",
+   "in three had chickenpox, we'd"
+  ],
+  "13": [
+   "parlerait au 19h30 tous les soirs.",
+   "talk about it on the evening news every night."
+  ],
+  "14": [
+   "Le burn-out, ça passe inaperçu.",
+   "Burnout goes unnoticed."
+  ],
+  "20": [
+   "Mais non, le burn-out, ça a lieu au",
+   "But no, burnout happens at"
+  ],
+  "21": [
+   "travail, c'est lié au travail.",
+   "work, it's linked to work."
+  ],
+  "22": [
+   "Quand tu arrêtes de travailler, ça va",
+   "When you stop working, you"
+  ],
+  "23": [
+   "mieux. Pas besoin de déranger Sherlock Holmes.",
+   "feel better. No need to call Sherlock Holmes."
+  ],
+  "29": [
+   "Et là, on est en train de se demander :",
+   "And now we're wondering:"
+  ],
+  "30": [
+   "est-ce que les robots vont nous voler",
+   "are robots going to steal"
+  ],
+  "31": [
+   "notre travail ?",
+   "our jobs?"
+  ],
+  "32": [
+   "Mais filez-leur notre travail, aux robots",
+   "Just give them our jobs, the robots"
+  ],
+  "33": [
+   "qui s'éclatent, franchement.",
+   "who'd have a blast, honestly."
+  ],
+  "34": [
+   "Pourquoi on veut faire la guerre contre",
+   "Why do we want to go to war with"
+  ],
+  "35": [
+   "les robots ? On va perdre.",
+   "robots? We'll lose."
+  ],
+  "36": [
+   "Et ça durerait pas 100 ans, la guerre",
+   "And the war against the robots"
+  ],
+  "37": [
+   "contre les robots, ça durerait 3 jours.",
+   "wouldn't last 100 years, it'd last 3 days."
+  ],
+  "38": [
+   "Les robots, ils attendraient qu'on dorme,",
+   "The robots would wait for us to sleep,"
+  ],
+  "39": [
+   "parce qu'ils attaqueraient à ce moment-là.",
+   "because they'd attack then."
+  ],
+  "40": [
+   "En plus, pendant qu'on dort, on fait un",
+   "Plus, while we sleep we make a"
+  ],
+  "41": [
+   "bruit avec le nez qui indique où on se",
+   "noise with our nose that shows where we"
+  ],
+  "42": [
+   "trouve. Ce serait facile pour les robots.",
+   "are. It would be easy for the robots."
+  ],
+  "43": [
+   "Aux États-Unis, j'ai vu qu'un de ces",
+   "In the US, I saw one of those"
+  ],
+  "44": [
+   "robots aspirateurs, un Roomba, a",
+   "robot vacuums, a Roomba, started"
+  ],
+  "45": [
+   "commencé à aspirer les cheveux d'une fille",
+   "vacuuming a girl's hair"
+  ],
+  "46": [
+   "pendant qu'elle dormait.",
+   "while she slept."
+  ],
+  "47": [
+   "Ça commencera comme ça, vous verrez. Ce ne",
+   "It'll start like that, you'll see. It won't"
+  ],
+  "48": [
+   "sera pas spectaculaire, mais ce sera",
+   "be spectacular, but it will be"
+  ],
+  "49": [
+   "efficace.",
+   "effective."
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "varicelle",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.15
+  },
+  {
+   "type": "sfx",
+   "word": "Roomba",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "efficace",
+   "nth": 1,
+   "offset": -0.8,
+   "dur": 2.0,
+   "scale": 1.15
+  }
+ ]
+}
