@@ -6,13 +6,14 @@ import json, os, sys, subprocess
 def main(script, video):
     url = os.environ["ZOOMOUT_MAKE_WEBHOOK"]; sc = json.load(open(script))
     title = sc["title"][:95]
-    tags = "#space #science #facts #toscale #zoomout"
+    tags = {"space":"#space #universe #science #toscale #zoomout","ocean":"#ocean #deepsea #science #toscale #zoomout","time":"#time #history #mindblown #facts #zoomout","money":"#money #wealth #facts #toscale #zoomout"}[sc.get("theme","space")]
     meta = {
         "yt_title": f"{title} #shorts",
         "yt_description": f"{sc.get('cover', title)}\n\nThe world, to scale. New perspective-shifting Shorts every day.\n{tags}\n\nVisuals, narration and music generated with ZOOM OUT's own software.",
         "fb_description": f"{title} 🤯 Did you know this? Tag someone who needs to zoom out.\n{tags}",
         "ig_caption": f"{title} 🤯\nFollow for daily perspective shifts.\n{tags} #sciencefacts #mindblown",
         "file_name": os.path.basename(video),
+        "yt_privacy": os.environ.get("YT_PRIVACY", "public"),
     }
     args = ["curl", "-sS", "--max-time", "600", "-F", f"file=@{video};type=video/mp4"]
     for k, v in meta.items(): args += ["--form-string", f"{k}={v}"]
