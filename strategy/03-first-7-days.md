@@ -1,30 +1,39 @@
-# First 7-day publishing plan (all 4 platforms unless noted)
+# First 10 content ideas
+1. ✅ If Earth were a grain of sand, the nearest star would be 3,140 km away (rendered)
+2. ✅ Drop Everest into the Mariana Trench (rendered)
+3. ✅ How long is a trillion seconds? (rendered)
+4. If the Sun were a front door, how big is the biggest star? (UY Scuti / Stephenson 2-18 class)
+5. Spend $1M a day since Jesus was born, and you still haven't spent Elon-scale money (use the current published net worth on render day)
+6. All humans fit inside a 1 km cube (8.2B people, ~0.07 m³ each, roughly 0.6 km³)
+7. A blue whale's heart vs a car
+8. If Earth's history were one day, humans show up at 11:58:43 PM
+9. Light from the Sun is 8 minutes old; light from Andromeda left before Homo sapiens existed
+10. How deep humans have ever dug (Kola borehole, 12.26 km) vs Earth's radius (0.2%)
 
-| Day | Date | Posts | Mix | Test variable |
-|---|---|---|---|---|
-| 1 | Dec 5 | 3 | Twist #1, #2, Punchline Fact #1 | baseline |
-| 2 | Dec 6 | 3 | Twist #3, Riddle #1, Fact #2 | riddle engagement |
-| 3 | Dec 7 | 3 | Twist #4, #5, Fact #3 | 25s vs 40s length |
-| 4 | Dec 8 | 4 | Twist #6–7, Riddle #2, Fact #4 | hook style: question vs statement |
-| 5 | Dec 9 | 4 | Twist #8–9, Fact #5, Riddle #3 | narration vs text-only |
-| 6 | Dec 10 | 4 | 2 sequels to the day 1–4 winner + 2 new | sequel lift |
-| 7 | Dec 11 | 4 | best formats only + weekly review | — (vidIQ credits reset → full analytics pull) |
-
-Total: 25 videos in week 1.
-
-# Estimated monetization timeline (honest)
-| Milestone | Optimistic | Realistic |
+# 7-day plan
+| Day | Posts | Test |
 |---|---|---|
-| First 10k-view Short | Day 5 | Day 14 |
-| 500 YouTube subs | Day 21 | Day 45–60 |
-| YPP lower tier (500 subs + 3M Shorts views/90d) | Day 30 | Day 60–90 |
-| Full YPP ad revenue (1k subs + 10M views/90d) | Day 45 | Day 90+ |
-| FB Content Monetization invite | Day 20 | depends on Meta |
-| First revenue (any) | Day 30 | Day 60+ |
+| 1 | #1, #2, #3 | baseline |
+| 2 | #4, #5, #6 | money vs space topics |
+| 3 | #7, #8, #9 | 15s vs 30s |
+| 4 | #10 + 3 new | "???" fake-out vs none |
+| 5 | 4 | hook as a question vs a statement |
+| 6 | 4, incl. sequels to the top performer | sequel lift |
+| 7 | 4 + first long-form "Everything to scale" (8 min, built from week's renders) | long-form watch hours |
+
+Per-platform adaptation: YouTube title ends in a curiosity gap, plus #shorts. TikTok gets an on-screen question as the cover. IG: carousel-style cover and 5 hashtags. FB: share prompt ("tag someone who thinks space is small").
+
+# Monetization timeline (honest)
+- First 10k-view video: day 5–14
+- 1k followers on the best platform: day 20–40
+- YPP lower tier: day 45–90
+- First revenue: realistically day 45–90; within 30 days only if a video breaks out to millions of views
 
 # Required tools and permissions
-- ✅ vidIQ publishing to The_Punchlinelab on YouTube, FB Page, IG and TikTok (connected)
-- ⚠️ **Confirmation that I may post to The_Punchlinelab.** An earlier standing instruction limited me to @waitfor.thetwist, which is no longer connected.
-- ⚠️ vidIQ credits: only 25 left until Dec 11. Analytics pulls cost 5 each, so daily reports will be thin until the reset.
-- Optional: Pexels API key (free stock footage), ElevenLabs credits for narration
-- Manual (you): toggle YouTube's "altered or synthetic content" label whenever AI visuals or voice are used; check the FB Page Monetization tab.
+✅ Built myself: script → TTS (Piper, offline, free) → procedural visuals → captions → MP4, all in `tools/`.
+❗ Needed from you (one-time, about 30 min):
+1. Create the 4 new accounts (YouTube channel, TikTok, Instagram Professional, Facebook Page) named "ZOOM OUT".
+2. Give API access so I can post: YouTube Data API OAuth client + refresh token (scope youtube.upload, yt-analytics.readonly); Meta app with instagram_content_publish + pages_manage_posts tokens; TikTok Content Posting API app (needs TikTok's audit before public posting; until then posts are private-only).
+   Alternative: connect the new accounts to a posting tool already in this session.
+3. Store the tokens as environment secrets, never in chat or the repo.
+Until then, every video is rendered daily and queued in `content/` with titles and captions ready.

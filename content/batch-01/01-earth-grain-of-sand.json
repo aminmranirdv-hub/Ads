@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT","title":"If Earth were a grain of sand, the nearest star would be HERE",
+"scenes":[
+{"say":"Shrink Earth down to a single grain of sand.","big":"1 mm","sub":"Earth, shrunk to a grain of sand","circles":[["Earth",1,[60,140,255]]]},
+{"say":"The Sun becomes a grapefruit, eleven centimeters wide.","big":"11 cm","sub":"The Sun is 109 times wider than Earth","circles":[["Sun",109,[255,190,40]],["Earth",1,[60,140,255]]]},
+{"say":"And it sits almost twelve meters away from your grain of sand.","big":"11.7 m","sub":"1 astronomical unit, to scale"},
+{"say":"So where is the next nearest star? Next door? Across town?","big":"???","sub":"Proxima Centauri, 4.24 light years away"},
+{"say":"No. It is three thousand kilometers away. And that is the closest one.","big":"3,140 km","sub":"Grain of sand to grapefruit to 3,140 km. Space is mostly nothing."}]}

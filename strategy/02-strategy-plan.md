@@ -1,34 +1,32 @@
-# The Punchline Lab: 30-day plan
+# ZOOM OUT: 30-day operating plan
 
-## 1. Niche
-Original 25–45s **twist-ending micro-stories, punchline facts and 1-line riddles**. Language: English (global; core audience US/UK/CA/IN/PH).
+## Brand
+- **Name:** ZOOM OUT. **Tagline:** "The world, to scale." **Proposed handle:** @zoomout.toscale (or the closest available on each platform)
+- **Look:** deep-space navy background, drifting starfield, cyan headline number, yellow karaoke captions, procedural circles/bars. Every video opens on a familiar thing and ends on a mind-bending number.
+- **Voice:** calm male narrator (Piper "ryan", offline), short sentences, and the twist line always last.
+- **Series:** To Scale #N · Number Shock · Deep Ocean · Time Machine
 
-## 2. Target audience
-Ages 16–34, on their phones and scrolling. They like dark-ish humor, "wait for it" content and short fiction (fans of Twilight Zone, two-sentence horror, Black Mirror).
-Watch motive: "I need to see how it ends." Share motive: "tag someone who'd fall for this."
+## Audience
+English-speaking, ages 14–35, curious scrollers (fans of space/ocean/science-fact content), mainly in the US, UK, CA, AU and IN. They watch for a "whoa" moment and share to say "you have to see this."
 
-## 3. Brand identity
-- **Name:** The Punchline Lab. **Tagline:** "Every story has a punchline."
-- **Visual:** black background, one bold yellow (#FFD400) highlight word per line, white sans-serif text, a lab-flask emoji ⚗️ as the logo mark. The last frame always shows "⚗️ TWIST #N".
-- **Voice:** deadpan narrator with calm delivery. The twist lands in the last 3 seconds, followed by a silent 1s loop point.
-- **Series:** `Twist #N` (stories), `Punchline Facts` (true facts), `Lab Riddle` (answer pinned in comments; drives engagement).
+## Monetization requirements (as known end of 2026; re-verify in each dashboard)
+| Platform | Program | Requirement | Time from zero |
+|---|---|---|---|
+| YouTube | YPP lower tier (memberships, Super Thanks) | 500 subs + 3 uploads/90d + 3M Shorts views/90d | 45–90 days |
+| YouTube | YPP ads | 1k subs + 10M Shorts views/90d OR 4k long-form watch hours | 60–120 days |
+| Facebook | Content Monetization | invite/eligibility via Professional Mode | unpredictable |
+| TikTok | Creator Rewards | 10k followers, 100k views/30d, videos over 1 min, age 18+ | 60+ days |
+| Instagram | gifts/bonuses | limited and invite-based | n/a |
+**Primary target:** YouTube (Shorts for reach + weekly long-form compilations for watch hours). Facebook is secondary.
 
-## 4. Strategic reasoning
-- **Closest to monetization:** YouTube. The YPP lower tier needs 500 subs + 3 public uploads in 90 days + 3M Shorts views in 90 days. The full tier needs 1,000 subs + 10M Shorts views in 90 days, or 4,000 watch hours. *(Thresholds as I know them as of late 2026; re-verify in YouTube Studio → Earn.)*
-- **Facebook Content Monetization** is invite/eligibility based and Reels from a Page can qualify. I'll check the Page's Monetization tab once data exists (I can't read it through the current API scopes).
-- **TikTok Creator Rewards** needs 10k followers + 100k views/30 days + videos over 1 min. Unlikely in 30 days, so TikTok is used for reach.
-- **Instagram:** no native ad payout. It's for audience and brand building, with gifts/subscriptions later.
-- Honest view: starting from 4 subscribers, **full monetization within 30 days is unlikely.** Realistic goal: a breakout Short or two, 500+ subs, and the YPP lower tier within 60–90 days if one format catches on.
+## Production system (built, in repo)
+`tools/render_short.py`: JSON script → narrated, captioned 1080x1920 MP4 in about 1 min of compute.
+Pipeline: idea → fact-check (sources noted in the script) → JSON → render → QA frames → publish → log metrics.
 
-## 5. Production pipeline (repeatable, about $0 per video)
-1. Write the script (hook in under 2s, twist in the last 3s) → `content/batch-NN/scripts.md`
-2. Render locally: `tools/render_short.py` (ffmpeg + PIL kinetic text, 1080x1920, burned-in captions)
-3. Optional narration: ElevenLabs TTS (low credits, one take) or text-only with a music bed
-4. Publish: YouTube Short + FB Reel + IG Reel + TikTok (caption and hashtags adapted per platform)
-5. Daily: pull analytics → `reports/daily/YYYY-MM-DD.md`
+## Cadence
+- **Days 1–3:** 3 videos/day
+- **Days 4–10:** 4 videos/day (test hook style, 15s vs 30s vs 55s, with or without "???" fake-out)
+- **Day 11+:** 5 videos/day of the winners + 1 long-form per week
 
-## 6. Cadence
-Days 1–3: 3/day · Days 4–10: 4/day (test hooks/lengths) · Day 11+: scale the winners to 5/day and kill the bottom 50%.
-
-## 7. KPIs (not just views)
-Average % viewed (target above 85%), swipe-away rate, subs per 1k views (target above 2), shares per 1k views, comments on riddles.
+## Hard limitation: publishing
+I cannot create accounts myself. Sign-up needs a phone/email that you own plus CAPTCHA, and the platforms forbid automated account creation. Once you create the 4 accounts and give API access, publishing and analytics run autonomously from here (see `03-first-7-days.md` → permissions).

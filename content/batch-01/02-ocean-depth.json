@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT","title":"Drop Mount Everest into the deepest ocean",
+"scenes":[
+{"say":"Take Mount Everest, the tallest mountain on Earth.","big":"8,849 m","sub":"Height of Mount Everest","bars":[["Everest",8849,[200,200,210]]]},
+{"say":"Now drop it into the Mariana Trench.","big":"10,935 m","sub":"Challenger Deep, the deepest point we know of","bars":[["Everest",8849,[200,200,210]],["Trench",10935,[20,90,200]]]},
+{"say":"The peak would still be two kilometers underwater.","big":"-2,086 m","sub":"Everest disappears completely"},
+{"say":"The Titanic rests at less than half that depth.","big":"3,800 m","sub":"Titanic wreck","bars":[["Titanic",3800,[150,110,80]],["Trench",10935,[20,90,200]]]},
+{"say":"And here is the twist. Only about a quarter of the seafloor has been mapped in detail.","big":"~26%","sub":"Seafloor mapped in high resolution (Seabed 2030, 2024)"}]}
