@@ -1,7 +1,7 @@
-{"brand":"ZOOM OUT","title":"How long is a TRILLION seconds?",
+{"brand":"ZOOM OUT · TIME MACHINE #1","theme":"time","cover":"How long is a TRILLION seconds?","title":"How long is a TRILLION seconds?",
 "scenes":[
-{"say":"One million seconds is about eleven and a half days.","big":"11.6 days","sub":"1,000,000 seconds"},
-{"say":"One billion seconds? Almost thirty two years.","big":"31.7 years","sub":"1,000,000,000 seconds"},
-{"say":"So a trillion seconds must be a few centuries, right?","big":"???","sub":"1,000,000,000,000 seconds"},
-{"say":"Thirty one thousand, seven hundred years.","big":"31,700 years","sub":"1,000,000,000,000 seconds"},
+{"say":"One million seconds is about eleven and a half days.","big":"11.6 days","count":true,"sub":"1,000,000 seconds","visual":"clock","speed":1},
+{"say":"One billion seconds? Almost thirty two years.","big":"31.7 years","count":true,"sub":"1,000,000,000 seconds","visual":"clock","speed":4},
+{"say":"So a trillion seconds must be a few centuries, right?","big":"Centuries?","sub":"1,000,000,000,000 seconds","visual":"fakeout"},
+{"say":"Thirty one thousand, seven hundred years.","big":"31,700 years","count":true,"sub":"1,000,000,000,000 seconds","visual":"clock","speed":20},
 {"say":"A trillion seconds ago, humans had not even invented writing. That came only fifty two hundred years ago.","big":"Before writing","sub":"Writing appeared about 5,200 years ago"}]}
