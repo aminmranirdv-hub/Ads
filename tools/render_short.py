@@ -26,6 +26,11 @@ THEMES = {
 }
 WHITE, YEL = (245, 245, 245), (255, 214, 0)
 
+_wm = []
+def WM():
+    if not _wm: _wm.append(Image.open(os.path.join(HERE, "..", "brand", "watermark-110.png")).resize((70, 70)))
+    return _wm[0]
+
 def ease(t): t = max(0., min(1., t)); return 1 - (1 - t) ** 3
 def back(t):  # overshoot pop
     t = max(0., min(1., t)); c = 1.7; return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2
@@ -166,7 +171,8 @@ def frame(bg, s, t, dur, words, th, brand, gt, gdur, twist):
                 d.text((x, 1660 - (8 if on else 0)), w_[2], font=f, fill=YEL if on else WHITE, stroke_width=7, stroke_fill=(0, 0, 0))
                 x += d.textlength(w_[2] + " ", font=f)
     d.rectangle((0, 0, W * gt / gdur, 12), fill=th["acc"])  # progress bar
-    d.text((W/2, 80), brand, font=F(38), fill=th["sub"], anchor="mm")
+    d.text((W/2 + 40, 80), brand, font=F(38), fill=th["sub"], anchor="mm")
+    wm = WM(); im.paste(wm, (int(W/2 - d.textlength(brand, font=F(38))/2 - 50), 45), wm)
     if twist and t < 0.25:  # flash on the twist
         a = 1 - t / 0.25; im = Image.blend(im, Image.new("RGB", (W, H), WHITE), 0.6 * a)
     # camera: slow push-in + shake on twist
