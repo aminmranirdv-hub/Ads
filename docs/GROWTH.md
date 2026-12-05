@@ -1,3 +1,10 @@
+## 2026-12-05 LISTE DES HUMORISTES (owner) — remplace toutes les listes précédentes
+- **NE PLUS PUBLIER Thomas Wiesel** (peu de portée), ni Walter/PE/humoristes suisses-belges de niche.
+- **Ce qui touche beaucoup (à publier en priorité)** : Gad Elmaleh, Jamel Debbouze, Ilyes Djadel, Malik Bentalha, Alban Ivanov, Ahmed Sylla, Sarah Lélé, Redouane Bougheraba, Florence Foresti, Inès Reg, Cyprien, Waly Dia, Lolo, Fullshs, Shayvise, Simon Incroyable, Wissem, Mouguiz, Akim Omiri, Kev Adams, Just Riadh, + « n'importe qui » (tout humoriste/créateur connu en France).
+- Les règles de contenu restent : pas de sexe, pas de moquerie religion/terrorisme/homophobie/racisme/corps. Éviter les passages centrés sur l'Afrique (audience FR/CA/BE/CH) ; les comédiens eux-mêmes sont OK.
+- Sources prêtes : Malik Bentalha (Marrakech du Rire, lien owner FB 1AEWG7XymT), Waly Dia (Montreux, bkwvC_EJkAU non scanné), Djadel Show ZYDv3uIiXcI, Ahmed Sylla scan_sylla (2026-11-24). Chercher de nouvelles sources via WebSearch pour les noms de la liste.
+- Format : 60-90 s, légende 1 ligne minuscules + #nom #pourtoi #creatorsearchinsights #reel.
+
 ## 2026-12-04 Légendes Facebook (owner + conseil Creator « légende plus claire »)
 - RÈGLE (remplace le format long <400 car.) : **une seule ligne**, courte, **sans majuscules** (minuscules, sauf sigles inévitables), sans « tague ton pote », sans crédit en 2e ligne.
 - Format : `<phrase-clé en minuscules> <emoji> #<nom> #pourtoi #creatorsearchinsights #reel` (les 3 hashtags obligatoires restent, +1 hashtag nom max, pas de #humour/#travail en plus).
