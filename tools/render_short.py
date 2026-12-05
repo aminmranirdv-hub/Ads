@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE = os.path.join(HERE, "voices", "en_US-ryan-high.onnx")
+VOICES = {"space":"en_US-ryan-high","ocean":"en_GB-alan-medium","time":"en_US-lessac-high","money":"en_US-amy-medium"}
 FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 _fc = {}
 def F(s):
@@ -154,14 +155,16 @@ def frame(bg, s, t, dur, words, th, brand, gt, gdur, twist):
         f = F(46); y = 1470 if s.get("visual") else 1080
         for i, ln in enumerate(wrap(d, s["sub"], f, W - 160)):
             d.text((W/2, y + i * 60), ln, font=f, fill=th["sub"], anchor="mm")
-    if words:  # karaoke captions
-        idx = min(len(words) - 1, int(len(words) * t / dur)); c0 = idx - idx % 3
-        chunk = words[c0:c0 + 3]; f = F(78)
-        tot = sum(d.textlength(w_ + " ", font=f) for w_ in chunk); x = (W - tot) / 2
-        for j, w_ in enumerate(chunk):
-            on = c0 + j == idx
-            d.text((x, 1660 - (8 if on else 0)), w_, font=f, fill=YEL if on else WHITE, stroke_width=7, stroke_fill=(0, 0, 0))
-            x += d.textlength(w_ + " ", font=f)
+    if words and words[0]:  # karaoke captions timed by Whisper
+        WT, now = words
+        idx = max([k for k, w_ in enumerate(WT) if w_[0] <= now + 0.05] or [0])
+        if now <= WT[idx][1] + 0.6:
+            c0 = idx - idx % 3; chunk = WT[c0:c0 + 3]; f = F(78)
+            tot = sum(d.textlength(w_[2] + " ", font=f) for w_ in chunk); x = (W - tot) / 2
+            for j, w_ in enumerate(chunk):
+                on = c0 + j == idx
+                d.text((x, 1660 - (8 if on else 0)), w_[2], font=f, fill=YEL if on else WHITE, stroke_width=7, stroke_fill=(0, 0, 0))
+                x += d.textlength(w_[2] + " ", font=f)
     d.rectangle((0, 0, W * gt / gdur, 12), fill=th["acc"])  # progress bar
     d.text((W/2, 80), brand, font=F(38), fill=th["sub"], anchor="mm")
     if twist and t < 0.25:  # flash on the twist
@@ -176,10 +179,7 @@ def ff(*a): subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *a], check=Tru
 
 def make_audio(tmp, durs, th):
     total = sum(durs); c = th["chord"]
-    ff("-f", "lavfi", "-i", f"sine=f={c[0]}:d={total}", "-f", "lavfi", "-i", f"sine=f={c[1]}:d={total}",
-       "-f", "lavfi", "-i", f"sine=f={c[2]}:d={total}", "-f", "lavfi", "-i", f"anoisesrc=d={total}:c=pink:a=0.02",
-       "-filter_complex", f"[0][1][2][3]amix=4,lowpass=f=900,tremolo=f=0.15:d=0.6,volume=0.5,afade=in:d=1.5,afade=out:st={max(0,total-1.5)}:d=1.5",
-       "-ar", "22050", "-ac", "1", f"{tmp}/music.wav")
+    subprocess.run([sys.executable, os.path.join(HERE, "music_gen.py"), th["name"], str(total + 1), f"{tmp}/music.wav"], check=True)
     ff("-f", "lavfi", "-i", "anoisesrc=d=0.45:c=white", "-af", "highpass=f=400,lowpass=f=3500,afade=in:d=0.3,afade=out:st=0.3:d=0.15,volume=0.35", "-ar", "22050", "-ac", "1", f"{tmp}/whoosh.wav")
     ff("-f", "lavfi", "-i", "sine=f=55:d=0.9", "-af", "afade=out:st=0.05:d=0.85,volume=2.5", "-ar", "22050", "-ac", "1", f"{tmp}/boom.wav")
     inputs, filt, t0 = [], [], 0.0
@@ -189,10 +189,16 @@ def make_audio(tmp, durs, th):
         filt.append(f"[{i+2}]adelay={ms}[s{i}]"); t0 += dur
     mix = "".join(f"[s{i}]" for i in range(len(durs)))
     ff("-i", f"{tmp}/voice.wav", "-i", f"{tmp}/music.wav", *inputs, "-filter_complex",
-       ";".join(filt) + f";[0]volume=1.7[v];[v][1]{mix}amix={len(durs)+2}:duration=first:normalize=0[a]", "-map", "[a]", f"{tmp}/mix.wav")
+       ";".join(filt) + f";[0]volume=1.7[v];[1]volume=0.35[m];[v][m]{mix}amix={len(durs)+2}:duration=first:normalize=0,alimiter=limit=0.89[a]", "-map", "[a]", f"{tmp}/mix.wav")
+
+def load16k(path):
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 
 def main(src, out):
-    sc = json.load(open(src)); th = THEMES[sc.get("theme", "space")]; brand = sc.get("brand", "ZOOM OUT")
+    global VOICE
+    sc = json.load(open(src)); th = dict(THEMES[sc.get("theme", "space")], name=sc.get("theme", "space"))
+    VOICE = os.path.join(HERE, "voices", sc.get("voice", VOICES[th["name"]]) + ".onnx"); brand = sc.get("brand", "ZOOM OUT")
     tmp = tempfile.mkdtemp(); durs = []
     with open(f"{tmp}/list.txt", "w") as fh:
         ff("-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono", "-t", "0.25", f"{tmp}/pad.wav")
@@ -201,6 +207,9 @@ def main(src, out):
             fh.write(f"file '{p}'\nfile '{tmp}/pad.wav'\n")
     ff("-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt", "-ar", "22050", "-ac", "1", f"{tmp}/voice.wav")
     make_audio(tmp, durs, th)
+    from faster_whisper import WhisperModel
+    segs, _ = WhisperModel("base.en", device="cpu", compute_type="int8").transcribe(load16k(f"{tmp}/voice.wav"), word_timestamps=True)
+    WT = [(w.start, w.end, w.word.strip()) for sg in segs for w in sg.words]
     bg = gradient(th["top"], th["bot"]); gdur = sum(durs); gt = 0.0
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
         "-i", "-", "-i", f"{tmp}/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -210,11 +219,11 @@ def main(src, out):
         words = s["say"].split()
         for k in range(int(dur * FPS)):
             t = k / FPS
-            enc.stdin.write(frame(bg, s, t, dur - 0.25, words, th, brand, gt + t, gdur, i == n - 1).tobytes())
+            enc.stdin.write(frame(bg, s, t, dur - 0.25, (WT, gt + t), th, brand, gt + t, gdur, i == n - 1).tobytes())
         gt += dur
     enc.stdin.close(); enc.wait()
     # cover: hook frame + big hook text
-    c = frame(bg, sc["scenes"][0], 1.0, 2, [], th, brand, 0.1, 1, False); d = ImageDraw.Draw(c)
+    c = frame(bg, sc["scenes"][0], 1.0, 2, None, th, brand, 0.1, 1, False); d = ImageDraw.Draw(c)
     for i, ln in enumerate(wrap(d, sc.get("cover", sc["title"]).upper(), F(96), W - 120)):
         d.text((W/2, 1600 + i * 110), ln, font=F(96), fill=YEL, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
     c.convert("RGB").save(out.replace(".mp4", "-cover.jpg"), quality=90)
