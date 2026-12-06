@@ -1025,5 +1025,17 @@
    "FACEBOOK_PAGES"
   ],
   "uploadId": "bbfc52e0-126f-4698-a61b-590a1eb1acfb"
+ },
+ {
+  "date": "2026-12-06",
+  "project": "01_sylla_rentree",
+  "postId": "05fa598b-a45b-4c43-8e35-31a087cdd2de",
+  "publishAt": "now",
+  "hook": "Sylla fil aspirateur + rentrée",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ],
+  "uploadId": "4fd4dc8c-45cf-427b-8b61-942d3e38f64b"
  }
 ]

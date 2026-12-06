@@ -1,0 +1,117 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.3,
+      "x1": 0.72,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-06_01_sylla_rentree",
+  "comedian": "Ahmed Sylla",
+  "source": {
+    "file": "source.mp4",
+    "title": "Ahmed Sylla - YouHumour 2015",
+    "url": "https://www.youtube.com/watch?v=rrb7djpKjnA",
+    "channel": "YouHumour"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "fil",
+    "aspirateur",
+    "rentrée",
+    "équerre"
+  ],
+  "publishing": {
+    "hooks": [
+      "Quand ton père africain veut te marier à 21 ans 😭",
+      "« J'ai purgé ma peine »",
+      "Lesbienne ? Pire : congolaise"
+    ],
+    "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+    "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+    "youtube_tags": [
+      "sarah lélé",
+      "sarah lele",
+      "namur is a joke",
+      "humour belge",
+      "stand up",
+      "humour",
+      "parents africains",
+      "mariage",
+      "drôle",
+      "shorts",
+      "comedy"
+    ]
+  },
+  "context_note": "Ahmed Sylla (French comedian): dad and cables, back-to-school day.",
+  "segments": [
+    {
+      "in": 51.28,
+      "out": 75.51
+    },
+    {
+      "in": 76.63,
+      "out": 82.68
+    },
+    {
+      "in": 192.6,
+      "out": 222.34
+    },
+    {
+      "in": 222.98,
+      "out": 223.89
+    },
+    {
+      "in": 223.53,
+      "out": 234.37
+    },
+    {
+      "in": 234.44,
+      "out": 242.07
+    },
+    {
+      "in": 242.99,
+      "out": 251.76
+    }
+  ],
+  "zooms": [
+    {
+      "at": 19.23,
+      "dur": 2.0,
+      "scale": 1.15
+    },
+    {
+      "at": 48.13,
+      "dur": 2.0,
+      "scale": 1.15
+    }
+  ],
+  "sfx": [
+    {
+      "file": "../../../../assets/sfx/impact.wav",
+      "at": 14.68,
+      "gain_db": -11
+    }
+  ],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Ahmed Sylla : « Le fil de l'aspirateur, bam ! » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

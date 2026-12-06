@@ -90,3 +90,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - 2026-12-04: Wiesel 33:36-35:15 (Keynes 15h) used. Remaining Wiesel: désinformation 31:20-32:40, burn-out/robots 41:00-42:00.
 - 2026-12-05: Wiesel 40:55-42:35 (burn-out/robots) used. Wiesel 0-55 min mostly exhausted; next: new sources.
 - 2026-12-05 owner FB link 1AEWG7XymT = Malik Bentalha sketch at Marrakech du Rire (186s vertical, wide shot). Posted 0:00-0:52 + 1:06-1:45 as 89s with EN/FR subs.
+- 2026-12-06: Ahmed Sylla rrb7djpKjnA used 0:51-1:26 (fil à retordre) + 3:12-4:09 (rentrée). Skipped bulletin bit 1:51-3:10 (racist-teacher/« noir » lines).
