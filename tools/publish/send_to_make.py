@@ -3,6 +3,7 @@
 The webhook URL is read from env ZOOMOUT_MAKE_WEBHOOK (never committed).
 Usage: send_to_make.py script.json video.mp4"""
 import json, os, sys, subprocess
+RAW = "https://raw.githubusercontent.com/aminmranirdv-hub/Ads/claude/media-monetization-30day-bxrm4w/media/"
 def main(script, video):
     url = os.environ["ZOOMOUT_MAKE_WEBHOOK"]; sc = json.load(open(script))
     title = sc["title"][:95]
@@ -11,9 +12,11 @@ def main(script, video):
         "yt_title": f"{title} #shorts",
         "yt_description": f"{sc.get('cover', title)}\n\nThe world, to scale. New perspective-shifting Shorts every day.\n{tags}\n\nVisuals, narration and music generated with ZOOM OUT's own software.",
         "fb_description": f"{title} 🤯 Did you know this? Tag someone who needs to zoom out.\n{tags}",
-        "ig_caption": f"{title} 🤯\nFollow for daily perspective shifts.\n{tags} #sciencefacts #mindblown",
+        "ig_caption": f"{title} 🤯\nFollow for daily perspective shifts.\n{tags} #sciencefacts",
         "file_name": os.path.basename(video),
         "yt_privacy": os.environ.get("YT_PRIVACY", "public"),
+        "platforms": os.environ.get("PLATFORMS", "fb,ig,yt"),
+        "video_url": os.environ.get("VIDEO_URL") or RAW + os.path.basename(script).replace(".json", ".mp4"),
     }
     args = ["curl", "-sS", "--max-time", "600", "-F", f"file=@{video};type=video/mp4"]
     for k, v in meta.items(): args += ["--form-string", f"{k}={v}"]
