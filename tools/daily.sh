@@ -20,7 +20,7 @@ for js in $(ls content/queue/*.json 2>/dev/null | sort); do
   for i in 1 2 3 4 5 6; do curl -sf -o /dev/null -I "https://raw.githubusercontent.com/aminmranirdv-hub/Ads/claude/media-monetization-30day-bxrm4w/media/$name.mp4" && break; sleep 10; done
   res=$(python3 tools/publish/send_to_make.py "$js" "media/$name.mp4")
   echo "$(date -u +%F),$name,$res" >> reports/publish-runs.log
-  git mv "$js" "content/published/$name.json"
+  git add "$js" && git mv "$js" "content/published/$name.json"
   n=$((n+1))
 done
 git add -A && git commit -qm "Daily run $(date -u +%F): $n videos" && git push -q origin HEAD || true
