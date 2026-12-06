@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #3","theme":"ocean","cover":"Every human alive… in ONE cube?","title":"Every human on Earth fits in this cube",
+"scenes":[
+{"say":"There are about eight billion people on Earth.","big":"8.2 billion","sub":"World population, 2025 estimate"},
+{"say":"An average person takes up about seventy liters of space.","big":"70 liters","sub":"Roughly 0.07 cubic meters per person"},
+{"say":"So how big a box would fit all of humanity? A country? A continent?","big":"How big?","sub":"Every single human, packed together","visual":"fakeout"},
+{"say":"A cube just eight hundred and thirty meters on each side.","big":"830 m","count":true,"sub":"Shorter than the Burj Khalifa (828 m) is tall... almost exactly"},
+{"say":"The Grand Canyon could hold that cube more than seven thousand times.","big":"7,000x","sub":"Grand Canyon volume ~4.2 trillion cubic meters"}]}

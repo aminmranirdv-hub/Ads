@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · NUMBER SHOCK #1","theme":"money","cover":"Spend $1M a day. When do you hit $1 TRILLION?","title":"Spend $1 million a day. How long until a trillion?",
+"scenes":[
+{"say":"You get one million dollars every single day.","big":"$1,000,000","count":true,"sub":"per day","visual":"clock","speed":2},
+{"say":"After one year, you have spent three hundred sixty five million.","big":"$365M","sub":"1 year"},
+{"say":"So how long to spend one trillion dollars? A hundred years? A thousand?","big":"$1 trillion?","sub":"1,000,000,000,000 dollars","visual":"fakeout"},
+{"say":"Two thousand seven hundred and thirty eight years.","big":"2,738 years","count":true,"sub":"1,000,000 days","visual":"clock","speed":20},
+{"say":"To finish today, you would have started around seven hundred B C, just after Rome was founded.","big":"~712 BC","sub":"Rome was founded around 753 BC"}]}
