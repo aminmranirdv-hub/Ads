@@ -1037,5 +1037,18 @@
    "FACEBOOK_PAGES"
   ],
   "uploadId": "4fd4dc8c-45cf-427b-8b61-942d3e38f64b"
+ },
+ {
+  "date": "2026-12-06",
+  "project": "02_diot_noel",
+  "postId": "f66e6812-af5c-49a5-a477-fb99e83a5441",
+  "publishAt": "now",
+  "hook": "Pierre Diot Père Noël",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE"
+  ],
+  "uploadId": "8b99cf86-ea72-4c31-a5a1-9ce2d2093458"
  }
 ]

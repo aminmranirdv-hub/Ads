@@ -1,3 +1,4 @@
+- 2026-12-06: PRIORITÉ CONTENU NOËL (owner) jusqu'au 25/12 : privilégier les extraits sur Noël (repas de famille, cadeaux, Père Noël, réveillon, sapin).
 ## 2026-12-05 LISTE DES HUMORISTES (owner) — remplace toutes les listes précédentes
 - **NE PLUS PUBLIER Thomas Wiesel** (peu de portée), ni Walter/PE/humoristes suisses-belges de niche.
 - **Ce qui touche beaucoup (à publier en priorité)** : Gad Elmaleh, Jamel Debbouze, Ilyes Djadel, Malik Bentalha, Alban Ivanov, Ahmed Sylla, Sarah Lélé, Redouane Bougheraba, Florence Foresti, Inès Reg, Cyprien, Waly Dia, Lolo, Fullshs, Shayvise, Simon Incroyable, Wissem, Mouguiz, Akim Omiri, Kev Adams, Just Riadh, + « n'importe qui » (tout humoriste/créateur connu en France).

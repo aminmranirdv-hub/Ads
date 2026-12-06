@@ -1,0 +1,113 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.32,
+   "x1": 0.64,
+   "y0": 0.2,
+   "y1": 0.95
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-06_02_diot_noel",
+ "comedian": "Pierre Diot",
+ "source": {
+  "file": "source.mp4",
+  "title": "Pierre Diot - Le Père Noël",
+  "url": "https://www.youtube.com/watch?v=KlcD4mYo4-4",
+  "channel": "Pierre Diot"
+ },
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "highlight_words": [
+  "Noël",
+  "milliards",
+  "822",
+  "rennes"
+ ],
+ "publishing": {
+  "hooks": [
+   "Quand ton père africain veut te marier à 21 ans 😭",
+   "« J'ai purgé ma peine »",
+   "Lesbienne ? Pire : congolaise"
+  ],
+  "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+  "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+  "youtube_tags": [
+   "sarah lélé",
+   "sarah lele",
+   "namur is a joke",
+   "humour belge",
+   "stand up",
+   "humour",
+   "parents africains",
+   "mariage",
+   "drôle",
+   "shorts",
+   "comedy"
+  ]
+ },
+ "context_note": "Pierre Diot (French comedian): the mathematical impossibility of Santa Claus.",
+ "segments": [
+  {
+   "in": 28.47,
+   "out": 51.09
+  },
+  {
+   "in": 53.15,
+   "out": 62.86
+  },
+  {
+   "in": 72.41,
+   "out": 81.8
+  },
+  {
+   "in": 85.65,
+   "out": 107.14
+  },
+  {
+   "in": 128.85,
+   "out": 140.24
+  },
+  {
+   "in": 213.15,
+   "out": 218.49
+  }
+ ],
+ "zooms": [
+  {
+   "at": 8.91,
+   "dur": 2.0,
+   "scale": 1.12
+  },
+  {
+   "at": 64.2,
+   "dur": 2.0,
+   "scale": 1.12
+  }
+ ],
+ "sfx": [
+  {
+   "file": "../../../../assets/sfx/boing.wav",
+   "at": 58.32,
+   "gain_db": -12
+  }
+ ],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "Pierre Diot : « Le Père Noël n'existe pas » 🎅😂",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}
