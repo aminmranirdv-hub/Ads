@@ -1,0 +1,323 @@
+1
+00:00:00,620 --> 00:00:02,440
+Allô ? Oui bonjour madame.
+
+2
+00:00:02,440 --> 00:00:05,400
+Bonjour. C'est bien le château hôtel de...
+
+3
+00:00:05,400 --> 00:00:08,400
+? Oui. Oui bonjour, monsieur Robert
+
+4
+00:00:08,400 --> 00:00:10,260
+de La Place à l'Appareil, maire de
+
+5
+00:00:10,260 --> 00:00:11,300
+Deauville. Oui.
+
+6
+00:00:11,300 --> 00:00:13,240
+Je voudrais parler à mon ami Robert
+
+7
+00:00:13,240 --> 00:00:15,760
+Ledoux, et je ne connais pas le numéro de
+
+8
+00:00:15,760 --> 00:00:16,370
+sa chambre.
+
+9
+00:00:17,380 --> 00:00:19,060
+Ah, attendez, vous ne quittez pas s'il
+
+10
+00:00:19,060 --> 00:00:20,350
+vous plaît ? Je vous en prie de rien.
+
+11
+00:00:28,100 --> 00:00:30,520
+Oui, allô ? Oui, docteur Ledoux à l
+
+12
+00:00:30,520 --> 00:00:33,500
+'Appareil. Oui, c'est
+
+13
+00:00:33,500 --> 00:00:34,800
+pourquoi monsieur ?
+
+14
+00:00:34,800 --> 00:00:36,520
+Ben je sais pas si c'est vous qui venez d
+
+15
+00:00:36,520 --> 00:00:37,890
+'appeler ma chambre.
+
+16
+00:00:37,920 --> 00:00:39,410
+C'est monsieur Robert Ledoux.
+
+17
+00:00:41,100 --> 00:00:42,080
+Je ne comprends pas bien, monsieur.
+
+18
+00:00:42,080 --> 00:00:43,650
+Ben ça a sonné dans ma chambre.
+
+19
+00:00:43,760 --> 00:00:44,960
+Dans quelle chambre, monsieur ?
+
+20
+00:00:44,960 --> 00:00:45,730
+La 23.
+
+21
+00:00:46,300 --> 00:00:48,860
+Alors là, je ne comprends pas parce que je
+
+22
+00:00:48,860 --> 00:00:50,340
+n'ai pas de monsieur Ledoux chez moi.
+
+23
+00:00:50,340 --> 00:00:51,880
+C'est moi, mais vous venez de sonner dans
+
+24
+00:00:51,880 --> 00:00:54,000
+ma chambre. Ah moi je n'ai rien fait, je n
+
+25
+00:00:54,000 --> 00:00:55,480
+'ai pas sonné du tout dans votre chambre.
+
+26
+00:00:55,480 --> 00:00:57,060
+Ben écoutez, ça vient de sonner dans ma
+
+27
+00:00:57,060 --> 00:00:59,030
+chambre. Alors là, je ne comprends pas.
+
+28
+00:00:59,320 --> 00:01:01,140
+Et j'ai décroché, puis je tombe sur vous,
+
+29
+00:01:01,140 --> 00:01:02,220
+mais vous êtes où, vous ?
+
+30
+00:01:02,220 --> 00:01:03,810
+Ben moi, moi je suis à la réception,
+
+31
+00:01:04,280 --> 00:01:06,500
+moi quelqu'un m'a appelé, Mais moi je ne
+
+32
+00:01:06,500 --> 00:01:07,080
+vous ai pas...
+
+33
+00:01:07,080 --> 00:01:08,600
+je ne vous ai pas sonné dans votre chambre
+
+34
+00:01:08,600 --> 00:01:10,340
+du tout. Ah bah, mais qu'est-ce qui a
+
+35
+00:01:10,340 --> 00:01:11,710
+sonné, hein ?
+
+36
+00:01:12,060 --> 00:01:13,640
+Mais... Non, je ne comprends pas.
+
+37
+00:01:13,640 --> 00:01:14,720
+Qu'est-ce qui se passe ?
+
+38
+00:01:14,720 --> 00:01:17,280
+Eh bien voilà, je suis réductionniste,
+
+39
+00:01:17,280 --> 00:01:18,890
+moi. Eh oui, je vous connais.
+
+40
+00:01:19,300 --> 00:01:20,500
+Oui ? Mais oui ?
+
+41
+00:01:20,500 --> 00:01:23,660
+J'ai eu un appel d'un monsieur qui est
+
+42
+00:01:23,660 --> 00:01:24,350
+de Deauville.
+
+43
+00:01:25,000 --> 00:01:26,010
+Mais c'est de la place.
+
+44
+00:01:26,100 --> 00:01:26,870
+Oui, voilà, c'est ça.
+
+45
+00:01:26,920 --> 00:01:28,480
+Ah, bah oui, alors vous pouvez me le
+
+46
+00:01:28,480 --> 00:01:29,900
+passer. Eh oui, mais le problème, c'est
+
+47
+00:01:29,900 --> 00:01:31,480
+que moi je ne vous ai pas transpéré dans
+
+48
+00:01:31,480 --> 00:01:33,160
+votre chambre, et ça fait que tout seul,
+
+49
+00:01:33,160 --> 00:01:34,350
+je ne sais pas ce qui s'est passé.
+
+50
+00:01:34,540 --> 00:01:35,300
+Attendez, allô ?
+
+51
+00:01:35,300 --> 00:01:38,080
+Oui ? Allo ?
+
+52
+00:01:38,080 --> 00:01:40,240
+Allo ? Allo ?
+
+53
+00:01:40,240 --> 00:01:41,200
+Oui ? Oui, monsieur de la place
+
+54
+00:01:41,200 --> 00:01:42,360
+appareilleble, j'attends depuis 5 minutes
+
+55
+00:01:42,360 --> 00:01:42,850
+madame.
+
+56
+00:01:43,640 --> 00:01:45,510
+Alors là, je ne comprends plus.
+
+57
+00:01:45,880 --> 00:01:47,260
+Il y a quelque chose, il y a un problème
+
+58
+00:01:47,260 --> 00:01:50,020
+là, parce que je vous ai en ligne, alors
+
+59
+00:01:50,020 --> 00:01:51,760
+que je n'ai manipulé aucunement mon
+
+60
+00:01:51,760 --> 00:01:53,840
+appareil. Alors, vous ne quittez pas, je
+
+61
+00:01:53,840 --> 00:01:55,490
+vais vous passer la chambre 23.
+
+62
+00:01:56,160 --> 00:01:58,300
+Allo ? Oui ? On a été coupé, hein ?
+
+63
+00:01:58,300 --> 00:02:00,190
+Oui. C'est toujours monsieur Ledoux, là.
+
+64
+00:02:01,220 --> 00:02:02,400
+Alors là, je ne comprends pas, monsieur.
+
+65
+00:02:02,400 --> 00:02:03,960
+Mais ça vient de sonner, je viens de
+
+66
+00:02:03,960 --> 00:02:05,860
+décrocher. mais non je viens de reprendre
+
+67
+00:02:05,860 --> 00:02:08,880
+en ligne allô oui oui monsieur de la place
+
+68
+00:02:08,880 --> 00:02:10,370
+appareils oui mais
+
+69
+00:02:11,340 --> 00:02:13,800
+allô allô madame oui monsieur
+
+70
+00:02:13,800 --> 00:02:16,420
+je comprends pas moi non plus je viens de
+
+71
+00:02:16,420 --> 00:02:18,640
+voir monsieur la place à l'instant et je
+
+72
+00:02:18,640 --> 00:02:20,620
+vous ai eu aussitôt je n'ai touché à rien
+
+73
+00:02:20,620 --> 00:02:22,520
+il y a un problème avec notre téléphone
+
+74
+00:02:22,520 --> 00:02:23,670
+oui
+
+75
+00:02:25,090 --> 00:02:27,140
+j'endormirai de Rouen à l'appareil
+
+76
+00:02:29,290 --> 00:02:31,910
+comment c'est la gendarmerie de Rouen
+
+77
+00:02:31,910 --> 00:02:32,280
+madame
+
+78
+00:02:32,790 --> 00:02:33,500
+Mais,
+
+79
+00:02:34,110 --> 00:02:35,280
+j'ai touché à rien.
+
+80
+00:02:36,230 --> 00:02:37,480
+Je n'ai touché à rien.
+
+81
+00:02:39,760 --> 00:02:41,570
+La fesse, t'es un salaud !

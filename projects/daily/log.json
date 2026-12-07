@@ -1074,5 +1074,17 @@
    "FACEBOOK_PAGES"
   ],
   "uploadId": "bda9bed4-502b-4ea9-8c33-1373fb89578c"
+ },
+ {
+  "date": "2026-12-08",
+  "project": "01_lafesse_transfert",
+  "postId": "85a57e35-2135-4be5-a325-85023ca0b748",
+  "publishAt": "2026-12-08T07:00:00Z",
+  "hook": "Lafesse transfert d'appel Deauville",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ],
+  "uploadId": "9088faec-969e-4913-b5c8-17e0ccc8ab24"
  }
 ]
