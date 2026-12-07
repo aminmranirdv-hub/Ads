@@ -1050,5 +1050,17 @@
    "YOUTUBE"
   ],
   "uploadId": "8b99cf86-ea72-4c31-a5a1-9ce2d2093458"
+ },
+ {
+  "date": "2026-12-06",
+  "project": "03_lafesse_lezard",
+  "postId": "64c5cf29-2608-4bd1-bb42-488efbb78d25",
+  "publishAt": "now",
+  "hook": "Lafesse lézard",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ],
+  "uploadId": "5b126a40-b576-40d0-af90-4b04818256de"
  }
 ]

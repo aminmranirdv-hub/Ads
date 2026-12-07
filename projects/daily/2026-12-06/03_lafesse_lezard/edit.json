@@ -1,0 +1,101 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.12,
+      "x1": 0.52,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-06_03_lafesse_lezard",
+  "comedian": "Jean-Yves Lafesse",
+  "source": {
+    "file": "source.mp4",
+    "title": "Jean-Yves Lafesse - Mr Ledoux et le Lézard",
+    "url": "https://www.youtube.com/watch?v=dxBxCvF4_yE",
+    "channel": "Souvenir du Rire"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "lézard",
+    "crocodile",
+    "fenêtre",
+    "gardien"
+  ],
+  "publishing": {
+    "hooks": [
+      "Quand ton père africain veut te marier à 21 ans 😭",
+      "« J'ai purgé ma peine »",
+      "Lesbienne ? Pire : congolaise"
+    ],
+    "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+    "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+    "youtube_tags": [
+      "sarah lélé",
+      "sarah lele",
+      "namur is a joke",
+      "humour belge",
+      "stand up",
+      "humour",
+      "parents africains",
+      "mariage",
+      "drôle",
+      "shorts",
+      "comedy"
+    ]
+  },
+  "context_note": "Jean-Yves Lafesse (French prank caller): the lizard on the wallpaper prank for Europe 1.",
+  "segments": [
+    {
+      "in": 8.79,
+      "out": 56.07
+    },
+    {
+      "in": 66.19,
+      "out": 79.99
+    },
+    {
+      "in": 82.37,
+      "out": 92.67
+    }
+  ],
+  "zooms": [
+    {
+      "at": 33.41,
+      "dur": 2.0,
+      "scale": 1.1
+    },
+    {
+      "at": 63.49,
+      "dur": 2.0,
+      "scale": 1.1
+    }
+  ],
+  "sfx": [
+    {
+      "file": "../../../../assets/sfx/boing.wav",
+      "at": 51.94,
+      "gain_db": -12
+    }
+  ],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Lafesse : « Il y a une bestiole sur mon mur » 🦎😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

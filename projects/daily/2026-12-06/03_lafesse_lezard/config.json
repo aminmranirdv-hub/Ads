@@ -1,0 +1,208 @@
+{
+ "trans_lang": "en",
+ "context_note": "Jean-Yves Lafesse (French prank caller): the lizard on the wallpaper prank for Europe 1.",
+ "ranges": [
+  [
+   5,
+   27
+  ],
+  [
+   36,
+   47
+  ],
+  [
+   50,
+   55
+  ]
+ ],
+ "end_pad": 2.0,
+ "hook": "Lafesse : « Il y a une bestiole sur mon mur » 🦎😂",
+ "highlight_words": [
+  "lézard",
+  "crocodile",
+  "fenêtre",
+  "gardien"
+ ],
+ "cues": {
+  "5": [
+   "Oui, bonjour, je suis venu acheter de la",
+   "Hello, I came to buy"
+  ],
+  "6": [
+   "tapisserie chez vous il y a 15 jours.",
+   "wallpaper at your shop 15 days ago."
+  ],
+  "7": [
+   "Le problème, c'est que, voyez-vous, il",
+   "The problem is, you see, there's"
+  ],
+  "8": [
+   "y a une espèce de bestiole qui est sur le",
+   "some kind of critter on the"
+  ],
+  "9": [
+   "mur, au milieu du mur, posée sur le papier",
+   "wall, in the middle of the wall, sitting on the"
+  ],
+  "10": [
+   "peint.",
+   "wallpaper."
+  ],
+  "11": [
+   "Ça fait quoi ?",
+   "How big is it?"
+  ],
+  "12": [
+   "Ça fait moche.",
+   "It looks ugly."
+  ],
+  "13": [
+   "Ben oui, parce que ça fait à peu près 20",
+   "Well yes, because it's about 20"
+  ],
+  "14": [
+   "centimètres, elle a 4 pattes, 2 de chaque",
+   "centimetres, it has 4 legs, 2 on each"
+  ],
+  "15": [
+   "côté, puis une langue qu'on dirait un",
+   "side, and a tongue like a"
+  ],
+  "16": [
+   "serpent, mais avec...",
+   "snake, but with..."
+  ],
+  "17": [
+   "des pattes. C'est collé sur la tapisserie ?",
+   "legs. It's stuck on the wallpaper?"
+  ],
+  "18": [
+   "Oui, il bouge pas.",
+   "Yes, it doesn't move."
+  ],
+  "19": [
+   "Mais il est vivant ?",
+   "But is it alive?"
+  ],
+  "20": [
+   "Il est vivant, oui.",
+   "It's alive, yes."
+  ],
+  "22": [
+   "Un lézard.",
+   "A lizard."
+  ],
+  "23": [
+   "Qu'est-ce que c'est que ça, un lézard ?",
+   "What's that, a lizard?"
+  ],
+  "24": [
+   "C'est parce que c'est un lézard, ça a une",
+   "Well, it's a lizard, it has a"
+  ],
+  "25": [
+   "tête de serpent, et c'est petit, ça a",
+   "snake's head, and it's small, it has"
+  ],
+  "26": [
+   "quatre pattes, ça ressemble à un tout petit",
+   "four legs, it looks like a tiny"
+  ],
+  "27": [
+   "crocodile, mais c'est tout petit.",
+   "crocodile, but really small."
+  ],
+  "36": [
+   "Ledoux ? Eh bien, avec un balai, vous le",
+   "Ledoux? Well, with a broom, you can"
+  ],
+  "37": [
+   "chassez facilement, hein !",
+   "easily chase it off!"
+  ],
+  "38": [
+   "Attendez, je vais l'attraper, je vais le",
+   "Wait, I'll catch it, I'll"
+  ],
+  "39": [
+   "balancer par la fenêtre !",
+   "throw it out the window!"
+  ],
+  "40": [
+   "Mais oui, je crois que c'est la seule",
+   "Yes, I think that's the only"
+  ],
+  "41": [
+   "solution...",
+   "solution..."
+  ],
+  "43": [
+   "Attendez ! Hop !",
+   "Wait! Hop!"
+  ],
+  "44": [
+   "Je l'ai attrapé !",
+   "I got it!"
+  ],
+  "45": [
+   "Voilà ! Hop !",
+   "There! Hop!"
+  ],
+  "46": [
+   "Ça y est !",
+   "Done!"
+  ],
+  "47": [
+   "Par la fenêtre !",
+   "Out the window!"
+  ],
+  "50": [
+   "Vous l'avez balancé ?",
+   "Did you throw it?"
+  ],
+  "51": [
+   "Oui, mais il y avait quelqu'un dessous !",
+   "Yes, but someone was underneath!"
+  ],
+  "52": [
+   "C'est le gardien de l'immeuble.",
+   "It's the caretaker of the building."
+  ],
+  "53": [
+   "Eh bien, si le gardien de l'immeuble l'a",
+   "Well, if the caretaker got it"
+  ],
+  "54": [
+   "reçu dessus, il n'a qu'à lui dire : empêchez-",
+   "on top of him, he can just say: stop"
+  ],
+  "55": [
+   "le de rentrer.",
+   "him from coming in."
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "lézard",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.1
+  },
+  {
+   "type": "sfx",
+   "word": "fenêtre",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "gardien",
+   "nth": 1,
+   "offset": -0.5,
+   "dur": 2.0,
+   "scale": 1.1
+  }
+ ]
+}
