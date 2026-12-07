@@ -1,0 +1,167 @@
+1
+00:00:09,620 --> 00:00:10,910
+Yes, hello sir,
+
+2
+00:00:11,220 --> 00:00:12,430
+this is the Italian embassy.
+
+3
+00:00:12,460 --> 00:00:13,300
+Yes, what is it, sir?
+
+4
+00:00:13,300 --> 00:00:14,700
+Hello sir, I'd like to have
+
+5
+00:00:14,700 --> 00:00:17,630
+a pizza delivered, please.
+
+6
+00:00:17,660 --> 00:00:18,450
+Sorry?
+
+7
+00:00:18,960 --> 00:00:20,930
+I'd like a pizza delivered.
+
+8
+00:00:27,460 --> 00:00:28,170
+Sorry?
+
+9
+00:00:28,540 --> 00:00:29,870
+This isn't a restaurant, sir. It's an embassy.
+
+10
+00:00:30,420 --> 00:00:31,520
+I'm at the embassy.
+
+11
+00:00:31,520 --> 00:00:34,540
+Yes, so? I'd like an anchovy
+
+12
+00:00:34,540 --> 00:00:35,470
+pizza.
+
+13
+00:00:38,520 --> 00:00:39,390
+I don't know who you...
+
+14
+00:00:42,250 --> 00:00:43,120
+Well,
+
+15
+00:00:43,630 --> 00:00:44,600
+very well.
+
+16
+00:00:45,030 --> 00:00:46,160
+Are you sure?
+
+17
+00:00:48,210 --> 00:00:49,850
+Oh okay, you don't do
+
+18
+00:00:49,850 --> 00:00:51,670
+deliveries? No, sir, sorry.
+
+19
+00:00:51,670 --> 00:00:52,730
+So, there's no pizza?
+
+20
+00:00:52,730 --> 00:00:53,190
+No, sir.
+
+21
+00:00:53,190 --> 00:00:55,530
+Well then, in that case I'd like
+
+22
+00:00:55,530 --> 00:00:56,500
+lasagna.
+
+23
+00:01:01,580 --> 00:01:03,620
+You don't do lasagna either?
+
+24
+00:01:03,620 --> 00:01:04,440
+No, sir.
+
+25
+00:01:04,440 --> 00:01:04,910
+Well,
+
+26
+00:01:05,320 --> 00:01:07,970
+okay. Then, scampi fritti,
+
+27
+00:01:08,380 --> 00:01:10,100
+how much would that be?
+
+28
+00:01:10,100 --> 00:01:10,910
+Listen, sir,
+
+29
+00:01:16,570 --> 00:01:17,990
+I... But wait, I was told that at the
+
+30
+00:01:17,990 --> 00:01:19,250
+Italian embassy they have the best
+
+31
+00:01:19,250 --> 00:01:19,910
+pizzas in Paris.
+
+32
+00:01:19,910 --> 00:01:21,450
+But who said that? Who?
+
+33
+00:01:21,450 --> 00:01:22,920
+The Italian ambassador.
+
+34
+00:01:23,330 --> 00:01:24,070
+Not at all, sir.
+
+35
+00:01:24,070 --> 00:01:25,590
+And I'm telling you the
+
+36
+00:01:25,590 --> 00:01:27,080
+Italian embassy doesn't deliver pizza,
+
+37
+00:01:27,630 --> 00:01:29,220
+or lasagna, or spaghetti.
+
+38
+00:01:29,550 --> 00:01:31,150
+Listen, sir, since there's no
+
+39
+00:01:31,150 --> 00:01:32,910
+pizza, since there's no lasagna,
+
+40
+00:01:32,910 --> 00:01:34,830
+since... There's no pineapple, no
+
+41
+00:01:34,830 --> 00:01:36,600
+salad, no cappuccino.
+
+42
+00:01:36,650 --> 00:01:37,320
+Okay?

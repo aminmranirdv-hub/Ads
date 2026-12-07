@@ -1,0 +1,117 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.05,
+      "x1": 0.6,
+      "y0": 0.18,
+      "y1": 0.88
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-07_01_lafesse_ambassade",
+  "comedian": "Jean-Yves Lafesse",
+  "source": {
+    "file": "source.mp4",
+    "title": "Lafesse: Ambassade (canular)",
+    "url": "https://www.youtube.com/watch?v=zI8h-sA43u4",
+    "channel": "Rire & Chansons"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "pizza",
+    "lasagnes",
+    "spaghettis",
+    "ambassade"
+  ],
+  "publishing": {
+    "hooks": [
+      "Quand ton père africain veut te marier à 21 ans 😭",
+      "« J'ai purgé ma peine »",
+      "Lesbienne ? Pire : congolaise"
+    ],
+    "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+    "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+    "youtube_tags": [
+      "sarah lélé",
+      "sarah lele",
+      "namur is a joke",
+      "humour belge",
+      "stand up",
+      "humour",
+      "parents africains",
+      "mariage",
+      "drôle",
+      "shorts",
+      "comedy"
+    ]
+  },
+  "context_note": "Jean-Yves Lafesse (French prank caller): ordering pizza from the Italian embassy.",
+  "segments": [
+    {
+      "in": 9.37,
+      "out": 21.58
+    },
+    {
+      "in": 26.66,
+      "out": 36.12
+    },
+    {
+      "in": 37.72,
+      "out": 40.04
+    },
+    {
+      "in": 41.45,
+      "out": 46.81
+    },
+    {
+      "in": 47.41,
+      "out": 57.15
+    },
+    {
+      "in": 60.78,
+      "out": 71.56
+    },
+    {
+      "in": 75.77,
+      "out": 99.32
+    }
+  ],
+  "zooms": [
+    {
+      "at": 19.59,
+      "dur": 2.0,
+      "scale": 1.1
+    },
+    {
+      "at": 69.45,
+      "dur": 2.0,
+      "scale": 1.1
+    }
+  ],
+  "sfx": [
+    {
+      "file": "../../../../assets/sfx/boing.wav",
+      "at": 45.16,
+      "gain_db": -12
+    }
+  ],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Lafesse commande une pizza à l'ambassade d'Italie 🍕😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
