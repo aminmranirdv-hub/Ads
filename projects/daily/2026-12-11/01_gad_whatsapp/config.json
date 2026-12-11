@@ -1,0 +1,220 @@
+{
+ "trans_lang": "en",
+ "context_note": "Gad Elmaleh (French comedian) on WhatsApp groups: family group, parents of pupils, poetry alert.",
+ "ranges": [
+  [
+   1,
+   25
+  ],
+  [
+   29,
+   46
+  ]
+ ],
+ "end_pad": 2.2,
+ "hook": "Gad Elmaleh : « Alerte poésie » 😂",
+ "highlight_words": [
+  "WhatsApp",
+  "family",
+  "poésie",
+  "parents"
+ ],
+ "cues": {
+  "1": [
+   "Aujourd'hui, pour la moindre petite",
+   "Nowadays, for the tiniest"
+  ],
+  "2": [
+   "occasion, le moindre petit dîner entre",
+   "occasion, the smallest dinner between"
+  ],
+  "3": [
+   "potes, on monte un groupe WhatsApp, comme",
+   "friends, we create a WhatsApp group, as"
+  ],
+  "4": [
+   "si on allait gérer un truc de fou.",
+   "if we were running something huge."
+  ],
+  "5": [
+   "Tu montes un groupe ?",
+   "You're making a group?"
+  ],
+  "6": [
+   "Ok, tu crées un groupe WhatsApp, c'est",
+   "Ok, you create a WhatsApp group, it's"
+  ],
+  "7": [
+   "bon, on va dîner ?",
+   "fine, are we having dinner?"
+  ],
+  "8": [
+   "Ok, t'avertis Mathilde ?",
+   "Ok, can you tell Mathilde?"
+  ],
+  "9": [
+   "D'accord. Tu m'ajoutes dans le groupe, c'",
+   "Alright. You add me to the group, it's"
+  ],
+  "10": [
+   "est parti, ok.",
+   "on, ok."
+  ],
+  "11": [
+   "Je peux plus, je sors des groupes, j'en ai",
+   "I can't anymore, I'm leaving groups, I'm"
+  ],
+  "12": [
+   "marre. Je veux plus être dans des groupes.",
+   "fed up. I don't want to be in groups."
+  ],
+  "13": [
+   "En plus, c'est chaud, quand",
+   "Plus, it's awkward, when"
+  ],
+  "14": [
+   "tu sors d'un groupe, c'est écrit en grand,",
+   "you leave a group, it's written in big letters,"
+  ],
+  "15": [
+   "t'es cramé : « Gad a quitté le",
+   "you're busted: \"Gad left the"
+  ],
+  "16": [
+   "groupe. » Il y en a, je peux plus, les",
+   "group.\" Some of them, I can't, guys."
+  ],
+  "17": [
+   "amis. Le groupe WhatsApp le plus",
+   "The most unbearable WhatsApp group"
+  ],
+  "18": [
+   "insupportable, pour moi, c'est celui des",
+   "for me is the one for"
+  ],
+  "19": [
+   "parents d'élèves.",
+   "parents of schoolchildren."
+  ],
+  "20": [
+   "Non, pas la famille, je le connais,",
+   "No, not the family one, I know that one,"
+  ],
+  "21": [
+   "famille. Tu l'as, famille ?",
+   "family. Do you have it, \"family\"?"
+  ],
+  "22": [
+   "« Family », hein ?",
+   "\"Family\", right?"
+  ],
+  "23": [
+   "Vous l'avez, « family » ?",
+   "Do you have it, \"family\"?"
+  ],
+  "24": [
+   "On l'a mis en anglais, ça fait plus",
+   "We put it in English, it feels"
+  ],
+  "25": [
+   "cool, « family ».",
+   "cooler, \"family\"."
+  ],
+  "29": [
+   "Non, le groupe WhatsApp qui me dérange",
+   "No, the WhatsApp group that really"
+  ],
+  "30": [
+   "vraiment, les amis, c'est celui des",
+   "bothers me, guys, is the one for"
+  ],
+  "31": [
+   "parents d'élèves.",
+   "parents of schoolchildren."
+  ],
+  "32": [
+   "Je peux plus.",
+   "I can't anymore."
+  ],
+  "33": [
+   "Qui sont ces gens surinvestis dans la",
+   "Who are these people so invested in their"
+  ],
+  "34": [
+   "scolarité de leurs enfants ?",
+   "kids' schooling?"
+  ],
+  "35": [
+   "Ils ont pas de vie, ces gens, c'est",
+   "They have no life, these people, it's"
+  ],
+  "36": [
+   "spécial.",
+   "special."
+  ],
+  "37": [
+   "L'autre jour, à 23h15 carrément, groupe",
+   "The other day, at 11:15 p.m., no less, the"
+  ],
+  "38": [
+   "WhatsApp",
+   "WhatsApp group"
+  ],
+  "39": [
+   "du CE2, bing, Maman Bérénice",
+   "of Year 4, ding, Mum Bérénice"
+  ],
+  "40": [
+   "écrit :",
+   "writes:"
+  ],
+  "41": [
+   "« Alerte poésie. »",
+   "\"Poetry alert.\""
+  ],
+  "42": [
+   "Alerte poésie, bordel.",
+   "Poetry alert, for God's sake."
+  ],
+  "43": [
+   "Alerte attentat, oui, ça m'inquiète,",
+   "Terror alert, yes, that worries me,"
+  ],
+  "44": [
+   "alerte enlèvement, je suis soucieux,",
+   "abduction alert, I'm concerned,"
+  ],
+  "45": [
+   "même alerte à Malibu, ça m'amuse, mais",
+   "even Baywatch alert, that amuses me, but"
+  ],
+  "46": [
+   "alerte poésie.",
+   "poetry alert."
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "WhatsApp",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.1
+  },
+  {
+   "type": "sfx",
+   "word": "Bérénice",
+   "file": "boing",
+   "gain": -12
+  },
+  {
+   "type": "zoom",
+   "word": "poésie",
+   "nth": 2,
+   "offset": -0.6,
+   "dur": 2.0,
+   "scale": 1.12
+  }
+ ]
+}

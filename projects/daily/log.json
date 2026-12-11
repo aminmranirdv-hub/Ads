@@ -1100,5 +1100,18 @@
    "YOUTUBE"
   ],
   "uploadId": "000da53d-8b08-4523-93f5-0c3fa1384ca6"
+ },
+ {
+  "date": "2026-12-11",
+  "project": "01_gad_whatsapp",
+  "postId": "e9be62bb-51fc-4af9-8e38-c3fedd81cfff",
+  "publishAt": "2026-12-11T10:00:00Z",
+  "hook": "Gad WhatsApp alerte poésie",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE"
+  ],
+  "uploadId": "57382c72-a7e1-4f63-8dc7-00764f568d52"
  }
 ]
