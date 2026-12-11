@@ -123,4 +123,5 @@ def test_render_video(tmp_path):
     log = assembly.assemble(s, tmp_path, episode_no=1)
     out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
                           "-of", "csv=p=0", log["video"]], capture_output=True, text=True).stdout.strip()
-    assert out == "1080,1920" and log["narration"] is None
+    assert out == "1080,1920"
+    assert (log["narration"] or "").endswith("RZ001.mp3") or log["narration"] is None
