@@ -49,7 +49,10 @@ def cover(path, line1="EVERY WORLD HAS", line2="ONE IMPOSSIBLE RULE."):
     W, H = 1080, 1920
     img = Image.new("RGB", (W, H), VOID)
     d = ImageDraw.Draw(img)
-    mark(d, W / 2, 700, 260, 60)
+    if OFFICIAL_LOGO.exists():
+        b = _circle(OFFICIAL_LOGO, 640); img.paste(b, ((W - 640) // 2, 380), b)
+    else:
+        mark(d, W / 2, 700, 260, 60)
     for i, (txt, col) in enumerate(((line1, BONE), (line2, SIGNAL))):
         f = _f("display", 78)
         d.text(((W - d.textlength(txt, font=f)) / 2, 1120 + i * 100), txt, font=f, fill=col)
@@ -59,9 +62,45 @@ def cover(path, line1="EVERY WORLD HAS", line2="ONE IMPOSSIBLE RULE."):
     img.save(path)
 
 
+OFFICIAL_LOGO = config.BRAND_DIR / "official_logo.png"      # owner-supplied master logo
+OFFICIAL_BANNER = config.BRAND_DIR / "official_banner.png"  # owner-supplied banner
+
+
+def _circle(src, size):
+    im = Image.open(src).convert("RGBA").resize((size, size), Image.LANCZOS)
+    m = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(m).ellipse([0, 0, size - 1, size - 1], fill=255)
+    im.putalpha(m)
+    return im
+
+
+def end_card_still(path):
+    """9:16 end card built from the official logo: circular badge + tagline on void."""
+    W, H = 1080, 1920
+    img = Image.new("RGB", (W, H), VOID)
+    d = ImageDraw.Draw(img)
+    for r in range(620, 0, -8):  # red glow behind the badge
+        t = 1 - r / 620
+        d.ellipse([W / 2 - r, 820 - r, W / 2 + r, 820 + r], fill=(int(11 + 110 * t ** 3), 11, 16))
+    badge = _circle(OFFICIAL_LOGO, 820)
+    img.paste(badge, ((W - 820) // 2, 820 - 410), badge)
+    for i, (txt, col, size) in enumerate((("EVERY WORLD HAS ONE IMPOSSIBLE RULE.", BONE, 44), ("Follow for the next one.", SIGNAL, 54))):
+        f = _f("display" if i else "bold", size)
+        d.text(((W - d.textlength(txt, font=f)) / 2, 1330 + i * 90), txt, font=f, fill=col)
+    img.save(path)
+
+
 def build_all():
     config.BRAND_DIR.mkdir(exist_ok=True)
-    logo(config.BRAND_DIR / "logo.png")
-    profile(config.BRAND_DIR / "profile.png")
+    out = []
+    if OFFICIAL_LOGO.exists():
+        Image.open(OFFICIAL_LOGO).convert("RGB").resize((1080, 1080), Image.LANCZOS).save(config.BRAND_DIR / "profile.png")
+        _circle(OFFICIAL_LOGO, 1080).save(config.BRAND_DIR / "logo_badge.png")
+        end_card_still(config.BRAND_DIR / "end_card.png")
+        out += ["profile.png", "logo_badge.png", "end_card.png"]
+    else:  # fallback: generated broken-ring mark
+        logo(config.BRAND_DIR / "logo.png"); profile(config.BRAND_DIR / "profile.png")
+        out += ["logo.png", "profile.png"]
     cover(config.BRAND_DIR / "pinned_cover.png")
-    return [str(config.BRAND_DIR / n) for n in ("logo.png", "profile.png", "pinned_cover.png")]
+    out.append("pinned_cover.png")
+    return [str(config.BRAND_DIR / n) for n in out]

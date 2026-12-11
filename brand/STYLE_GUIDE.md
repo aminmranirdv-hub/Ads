@@ -3,17 +3,20 @@
 **Positioning:** an original fiction universe where every episode is one impossible rule.
 **Bio (TikTok, 80 chars):** `Every world has one impossible rule.` ⏎ `Would you survive? 🔴 Original fiction.`
 
-## Logo & mark
-- **The Broken Ring:** a signal-red zero with a gap at the top right, plus a bone-white dot in the centre. A rule (the circle) that can be broken once (the gap). The dot is the viewer.
-- Files: `brand/logo.png` (horizontal lockup, transparent), `brand/profile.png` (1080², profile picture, reads at 40px), `brand/pinned_cover.png` (9:16 cover for the intro pin). Regenerate with `python -m rulezero brand`.
-- Clear space = half the ring's radius. Never recolour the ring, add gradients, or rotate it.
+## Logo & mark (official)
+- **Master logo:** `brand/official_logo.png` (owner-supplied). A hooded wanderer faces a glowing red portal ring among floating citadels, with brush-stroke "RULE" in white and "ZERO" in red, framed by a red neon circle.
+- **Banner:** `brand/official_banner.png` (1983×793) for YouTube, Facebook and X headers. Tagline: *Every world has one impossible rule. Would you survive?*
+- **Derived files** (`python -m rulezero brand`, regenerated from the master): `profile.png` (1080² profile picture), `logo_badge.png` (circular, transparent), `end_card.png` (9:16 end screen used by every render), `pinned_cover.png`.
+- The red portal ring is the brand's motif. Echo it as a ring of light at the hook or the twist, without pasting the logo into scenes.
+- Use it as supplied: don't recrop through the lettering or recolour it. The earlier generated broken-ring mark is kept in `brand/legacy/` as an alternate.
+- **The Wanderer:** the hooded figure in the logo can serve as the channel's host silhouette (intro pin, mini-series transitions). Always seen from behind, never with a face.
 
 ## Colour palette
 | Name | Hex | Use |
 |---|---|---|
 | Void Black | `#0B0B10` | Backgrounds, shadows (70%+ of every frame) |
 | Bone | `#EDE6D6` | Captions, skin highlights, main text |
-| Signal Red | `#E5242B` | The rule itself: rule cards, counters, the mark. **Only one red element per frame.** |
+| Signal Red | `#E5242B` (matches the logo's neon red) | The rule itself: rule cards, counters, the mark. **Only one red element per frame.** |
 | Cold Teal | `#3FA7A3` | Mystery / melancholy accent |
 | Amber | `#F2A93B` | Warmth, memory, love, payoff scenes |
 | Muted Violet | `#5C46A0` | Surreal / dark-comedy accent |

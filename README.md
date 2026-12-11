@@ -12,7 +12,7 @@ It takes a concept through a script, visual prompts, narration, subtitles and FF
 | First 10 full scripts (scene-by-scene, timed) | `data/scripts/*.json` |
 | Reusable characters with consistency locks | `data/characters.json` |
 | 10-day calendar, 4 videos a day | `rulezero/calendar.py` → `docs/CALENDAR.md` |
-| Brand assets and style guide | `brand/` |
+| Brand assets (official logo and banner) and style guide | `brand/` |
 | Scoring engine (0–100, 8 criteria) | `rulezero/scoring.py` |
 | Generation (LLM, or labelled offline drafts) | `rulezero/generator.py` |
 | Prompts, subtitles (SRT/ASS), EDL, metadata | `rulezero/production.py` |

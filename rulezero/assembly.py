@@ -40,8 +40,12 @@ def normalize_clip(src: Path, out: Path, duration: float):
 
 def end_card(out: Path, seconds: float = 1.5):
     W, H = config.settings.width, config.settings.height
+    still = config.BRAND_DIR / "end_card.png"
     logo = config.BRAND_DIR / "logo.png"
-    if logo.exists():
+    if still.exists():
+        _run(["ffmpeg", "-y", "-loop", "1", "-i", str(still), "-vf", f"scale={W}:{H},fade=t=in:d=0.25,format=yuv420p",
+              "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-r", str(config.settings.fps), str(out)])
+    elif logo.exists():
         _run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0B0B10:s={W}x{H}:d={seconds}", "-i", str(logo),
               "-filter_complex", f"[1]scale=760:-1[l];[0][l]overlay=(W-w)/2:(H-h)/2,format=yuv420p",
               "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-r", str(config.settings.fps), str(out)])
@@ -75,7 +79,7 @@ def assemble(script: dict, out_dir: Path, concept: dict | None = None, episode_n
         log["scenes"].append({"scene": sc["n"], "source": kind})
         clips.append(clip)
     card = work / "end_card.mp4"
-    end_card(card)
+    end_card(card, 2.0)
     clips.append(card)
 
     lst = work / "concat.txt"
