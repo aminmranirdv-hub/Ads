@@ -1,0 +1,139 @@
+{
+  "concept_id": "RZ037",
+  "title": "The Clerk: File a Rule",
+  "rule": "Somewhere, a grey office stamps a new rule onto the world every night.",
+  "category": "D",
+  "hook_type": "interactive",
+  "duration": 34,
+  "voice_style": "calm",
+  "characters": [
+    "clerk"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "Every night, somewhere, a new rule is stamped onto the world.",
+      "on_screen_text": "SOMEONE WRITES THE RULES",
+      "visual": {
+        "shot": "extreme close-up",
+        "setting": "grey office, single green lamp",
+        "action": "a brass stamp lifts from a red ink pad",
+        "camera": "slow push-in",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 0,
+        "characters": [
+          "clerk"
+        ]
+      },
+      "sfx": "stamp thud",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 9,
+      "narration": "The one who stamps them is called the Clerk. Nobody has seen his face.",
+      "on_screen_text": "THE CLERK",
+      "visual": {
+        "shot": "medium wide",
+        "setting": "endless filing cabinets",
+        "action": "a tall thin figure in a grey suit, face lost in hat-shadow, sorting cards",
+        "camera": "slow lateral dolly",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "clerk"
+        ]
+      },
+      "sfx": "paper rustle, clock tick",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 9,
+      "end": 16,
+      "narration": "Every rule you've seen on this channel came from his desk. Tonight he has two cards left.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "top-down",
+        "setting": "the desk",
+        "action": "two cards slide into frame side by side, face down",
+        "camera": "locked top-down",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 0,
+        "characters": [
+          "clerk"
+        ]
+      },
+      "sfx": "card slide",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 16,
+      "end": 24,
+      "narration": "Card A: Everyone hears their own thoughts out loud for one hour a day. Card B: Every hug you give, you can never get back.",
+      "on_screen_text": "A: THOUGHTS OUT LOUD   B: HUGS RUN OUT",
+      "visual": {
+        "shot": "insert",
+        "setting": "desk",
+        "action": "cards flip; the Clerk's long fingers hover between them",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 0,
+        "characters": [
+          "clerk"
+        ]
+      },
+      "sfx": "two soft hits",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 24,
+      "end": 30,
+      "narration": "He looks up \u2014 at you. 'You decide,' he says. And the stamp waits.",
+      "on_screen_text": "'YOU DECIDE.'",
+      "visual": {
+        "shot": "low angle",
+        "setting": "office",
+        "action": "the stamp hangs in mid-air, glowing red",
+        "camera": "slow push-in, freeze",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "clerk"
+        ]
+      },
+      "sfx": "silence, held note",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 30,
+      "end": 34,
+      "narration": "Comment A or B. The rule with the most votes becomes the next episode.",
+      "on_screen_text": "A OR B? COMMENT.",
+      "visual": {
+        "shot": "wide",
+        "setting": "office",
+        "action": "the lamp flickers off",
+        "camera": "static",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}

@@ -1,0 +1,114 @@
+"""Video assembly with FFmpeg: per-scene clips (generated video if available, else animated stills
+with slow push-in), concatenation, narration + synthesized ambience mix, burned-in brand subtitles,
+end card. Output: 1080x1920 H.264/AAC MP4."""
+from __future__ import annotations
+
+import json
+import shutil
+import subprocess
+from pathlib import Path
+
+from . import config, production
+from .providers.registry import get_image, get_sfx, get_tts, get_video
+
+
+def _run(cmd):
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def _dur(path: Path) -> float:
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip() or 0)
+
+
+def still_to_clip(img: Path, out: Path, duration: float, idx: int):
+    W, H, fps = config.settings.width, config.settings.height, config.settings.fps
+    frames = int(duration * fps)
+    zoom = "min(zoom+0.0009,1.12)" if idx % 2 == 0 else "if(eq(on,0),1.12,max(zoom-0.0009,1.0))"
+    _run(["ffmpeg", "-y", "-loop", "1", "-i", str(img), "-vf",
+          f"scale={W * 2}:{H * 2},zoompan=z='{zoom}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={fps},format=yuv420p",
+          "-t", f"{duration:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-r", str(fps), str(out)])
+
+
+def normalize_clip(src: Path, out: Path, duration: float):
+    W, H, fps = config.settings.width, config.settings.height, config.settings.fps
+    _run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", str(src), "-t", f"{duration:.3f}", "-an", "-vf",
+          f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={fps},format=yuv420p",
+          "-c:v", "libx264", "-preset", "veryfast", str(out)])
+
+
+def end_card(out: Path, seconds: float = 1.5):
+    W, H = config.settings.width, config.settings.height
+    logo = config.BRAND_DIR / "logo.png"
+    if logo.exists():
+        _run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0B0B10:s={W}x{H}:d={seconds}", "-i", str(logo),
+              "-filter_complex", f"[1]scale=760:-1[l];[0][l]overlay=(W-w)/2:(H-h)/2,format=yuv420p",
+              "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-r", str(config.settings.fps), str(out)])
+    else:
+        _run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0B0B10:s={W}x{H}:d={seconds}", "-vf", "format=yuv420p",
+              "-c:v", "libx264", str(out)])
+
+
+def assemble(script: dict, out_dir: Path, concept: dict | None = None, episode_no: int | None = None) -> dict:
+    out_dir = Path(out_dir)
+    work = out_dir / "work"
+    work.mkdir(parents=True, exist_ok=True)
+    pack = production.write_production_pack(script, out_dir, concept, episode_no)
+    prompts = {p["scene"]: p for p in production.all_visual_prompts(script)}
+    img_p, vid_p, tts, sfx = get_image(), get_video(), get_tts(), get_sfx()
+    log = {"providers": {"image": img_p.name, "video": vid_p.name, "tts": tts.name, "sfx": sfx.name}, "scenes": []}
+
+    clips = []
+    for sc in script["scenes"]:
+        dur = sc["end"] - sc["start"]
+        clip = work / f"scene_{sc['n']:02d}.mp4"
+        src = vid_p.clip_for_scene(script["concept_id"], sc, clip)
+        if src:
+            normalize_clip(src, clip, dur)
+            kind = "video"
+        else:
+            existing = config.ROOT / "assets" / "images" / script["concept_id"] / f"{sc['n']:02d}.png"
+            img = existing if existing.exists() else img_p.generate(prompts[sc["n"]]["image_prompt"], work / f"scene_{sc['n']:02d}", sc["visual"])
+            still_to_clip(img, clip, dur, sc["n"])
+            kind = "still:" + ("imported" if existing.exists() else img_p.name)
+        log["scenes"].append({"scene": sc["n"], "source": kind})
+        clips.append(clip)
+    card = work / "end_card.mp4"
+    end_card(card)
+    clips.append(card)
+
+    lst = work / "concat.txt"
+    lst.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
+    silent = work / "picture.mp4"
+    _run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)])
+    total = _dur(silent)
+
+    # Audio: narration (if a TTS provider is configured) over original synthesized ambience.
+    mood = {"urgent": "urgent", "playful": "playful", "emotional": "warm"}.get(script.get("voice_style"), "mystery")
+    amb = sfx.ambience(work / "ambience", total, mood)
+    narration = None
+    try:
+        narration = tts.synthesize(" ".join(s["narration"] for s in script["scenes"]), work / "narration", script.get("voice_style", "calm"))
+    except Exception as e:  # provider configured but failed: report, don't hide
+        log["tts_error"] = str(e)
+    log["narration"] = str(narration) if narration else None
+    if narration and _dur(narration) > total - 1.5:
+        log["warning"] = f"narration ({_dur(narration):.1f}s) is longer than picture ({total:.1f}s): retime scenes"
+
+    ass = Path(pack["subtitles.ass"]).resolve()
+    final = out_dir / f"{script['concept_id']}_final.mp4"
+    inputs = ["-i", str(silent), "-i", str(amb)]
+    if narration:
+        inputs += ["-i", str(narration)]
+        amix = "[1]volume=0.35[a];[2]volume=1.0,adelay=150|150[n];[a][n]amix=inputs=2:normalize=0:duration=first[aout]"
+    else:
+        amix = "[1]volume=0.6[aout]"
+    fontsdir = str(Path(config.font("display") or "/usr/share/fonts").parent)
+    vf = f"[0]subtitles='{ass}':fontsdir='{fontsdir}'[vout]"
+    _run(["ffmpeg", "-y", *inputs, "-filter_complex", f"{vf};{amix}", "-map", "[vout]", "-map", "[aout]",
+          "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+          "-movflags", "+faststart", "-shortest", str(final)])
+    log.update(video=str(final), duration=round(_dur(final), 2))
+    (out_dir / "render_log.json").write_text(json.dumps(log, indent=2))
+    return log

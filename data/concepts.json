@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "RZ001",
+    "category": "A",
+    "hook_type": "curiosity",
+    "title": "The Lie Tax",
+    "rule": "Every lie removes one year from your life.",
+    "logline": "A groom rehearses his wedding vows in a mirror while the number above his head keeps falling.",
+    "twist": "Every line of his vows costs him years \u2014 except one: 'I'll love you forever.' It's the only thing he said that was true.",
+    "question": "Would you still say 'I'm fine'?",
+    "scores": {
+      "hook": 20,
+      "curiosity": 14,
+      "emotion": 13,
+      "originality": 12,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 10,
+      "follow": 4
+    },
+    "tags": [
+      "lie",
+      "lifespan",
+      "romance"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ002",
+    "category": "A",
+    "hook_type": "consequence",
+    "title": "The Shadow Bank",
+    "rule": "Every promise you break becomes a shadow that follows you.",
+    "logline": "A politician walks into a sunny square and the crowd goes quiet \u2014 he casts four hundred shadows.",
+    "twist": "A little girl in the crowd casts one shadow too. It's the promise he made her father.",
+    "question": "How many shadows would follow you?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 13,
+      "emotion": 11,
+      "originality": 12,
+      "visual": 10,
+      "shareability": 8,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "promise",
+      "politics",
+      "visual"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ003",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "The Memory Market",
+    "rule": "You can buy any memory \u2014 but you must sell one of yours.",
+    "logline": "A woman sells the memory of her mother's voice to afford 'seeing the ocean for the first time'.",
+    "twist": "The buyer of her mother's voice is her mother \u2014 who forgot it years ago to dementia and wanted it back.",
+    "question": "Which memory would you never sell?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 13,
+      "visual": 8,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "memory",
+      "family",
+      "market"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ004",
+    "category": "A",
+    "hook_type": "fear",
+    "title": "The Midnight Swap",
+    "rule": "At midnight, everyone swaps memories with a stranger.",
+    "logline": "A man wakes up remembering how it feels to love his own wife \u2014 from someone else's point of view.",
+    "twist": "The stranger whose memories he got has been meeting his wife every Tuesday.",
+    "question": "Whose memories would you want to wake up with?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 15,
+      "emotion": 12,
+      "originality": 11,
+      "visual": 7,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "memory",
+      "betrayal",
+      "night"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ005",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "The Last Word",
+    "rule": "Every person is born with a fixed number of words. When they run out, you go silent forever.",
+    "logline": "A grandfather has spoken almost nothing for sixty years. His family thinks he never cared.",
+    "twist": "He saved one word for the day his grandson was born. He uses it: the boy's name.",
+    "question": "What would you save your last word for?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 13,
+      "visual": 8,
+      "shareability": 10,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "words",
+      "family",
+      "silence"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ006",
+    "category": "A",
+    "hook_type": "comedy",
+    "title": "Heavy Secrets",
+    "rule": "Every secret you keep makes you physically heavier.",
+    "logline": "A small town where the mayor needs a forklift and the priest can't climb the stairs.",
+    "twist": "The lightest man in town floats away on a windy day. Nobody ever told him anything.",
+    "question": "How much would you weigh?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 13,
+      "emotion": 10,
+      "originality": 13,
+      "visual": 10,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 3
+    },
+    "tags": [
+      "secret",
+      "dark-comedy",
+      "visual"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ007",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "Weather of the Saddest",
+    "rule": "The weather in every city matches the mood of the saddest person living there.",
+    "logline": "A girl tracks the endless rain to one lighthouse keeper and visits him every day until the sun comes out.",
+    "twist": "When he passes away, it rains for a week. The saddest person in the city is her now.",
+    "question": "Would you find them?",
+    "scores": {
+      "hook": 16,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 14,
+      "visual": 10,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "weather",
+      "grief",
+      "kindness"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ008",
+    "category": "A",
+    "hook_type": "curiosity",
+    "title": "The Other Door",
+    "rule": "Everyone gets one door that opens onto the life they didn't choose.",
+    "logline": "After a bad year, Mara finally turns the handle of the door in her hallway.",
+    "twist": "Standing on the other side is the other Mara \u2014 hand on the same handle, about to open hers.",
+    "question": "Would you open it?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 15,
+      "emotion": 12,
+      "originality": 11,
+      "visual": 10,
+      "shareability": 8,
+      "clarity": 9,
+      "follow": 5
+    },
+    "tags": [
+      "door",
+      "choice",
+      "series",
+      "mara"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ009",
+    "category": "A",
+    "hook_type": "fear",
+    "title": "Ten Years in the Glass",
+    "rule": "Every mirror shows you exactly ten years from now.",
+    "logline": "A woman avoids mirrors for a month. When she finally looks, her reflection is holding a baby.",
+    "twist": "The ring on her reflection's hand isn't from the man she's about to marry.",
+    "question": "Would you look?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 15,
+      "emotion": 12,
+      "originality": 10,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "mirror",
+      "future",
+      "romance"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ010",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "Golden Threads",
+    "rule": "You can see a golden thread connecting you to everyone thinking about you right now.",
+    "logline": "A lonely man hasn't seen a single thread in eleven years. Tonight, one appears.",
+    "twist": "He follows it across the city to a stranger he pulled from a river twenty years ago \u2014 who has thought about him every single day.",
+    "question": "How many threads would you have right now?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 12,
+      "visual": 10,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "kindness",
+      "visual",
+      "loneliness"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ011",
+    "category": "A",
+    "hook_type": "curiosity",
+    "title": "The Price Above Your Head",
+    "rule": "Everyone sees a price above your head: what the world would pay to keep you alive.",
+    "logline": "Executives with modest prices walk past a homeless man with the highest number in the city.",
+    "twist": "He's the last living donor for a rare blood type. He's been selling it for bread.",
+    "question": "What would your number be?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 14,
+      "emotion": 12,
+      "originality": 11,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "value",
+      "society",
+      "numbers"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ012",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "1,000 Sunrises",
+    "rule": "Everyone is born with exactly 1,000 sunrises. After that, you live in permanent night.",
+    "logline": "A boy notices his mother never goes outside before noon. She says she just likes the dark.",
+    "twist": "She ran out years ago. She's been spending his childhood in the dark so he could have hers.",
+    "question": "Who would you give your sunrises to?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 13,
+      "visual": 10,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "mother",
+      "light",
+      "sacrifice"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ013",
+    "category": "A",
+    "hook_type": "comedy",
+    "title": "The Dead Can Vote",
+    "rule": "Once every four years, the dead get to vote.",
+    "logline": "Candidates campaign in cemeteries, promising better flowers and quieter lawnmowers.",
+    "twist": "The election is decided by one grave \u2014 a man who's been dead 200 years and votes against everyone out of spite.",
+    "question": "Who would your ancestors vote for?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 13,
+      "emotion": 7,
+      "originality": 14,
+      "visual": 9,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 3
+    },
+    "tags": [
+      "dark-comedy",
+      "election",
+      "society"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ014",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "Say My Name",
+    "rule": "If nobody says your name for seven days, you disappear.",
+    "logline": "A man with no friends, no family and no phone has somehow survived forty years.",
+    "twist": "His parrot says his name every morning. Today the parrot is sick.",
+    "question": "Who says your name every day?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 14,
+      "emotion": 14,
+      "originality": 12,
+      "visual": 8,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "name",
+      "loneliness",
+      "pet"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ015",
+    "category": "A",
+    "hook_type": "moral",
+    "title": "The Rewind Tax",
+    "rule": "You can rewind time ten seconds \u2014 but someone else loses a year of their life.",
+    "logline": "A woman rewinds to stop a car from hitting a child. Then again. Then again.",
+    "twist": "The years aren't taken from strangers. Her phone shows where they went: her future daughter.",
+    "question": "Would you rewind?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 15,
+      "emotion": 13,
+      "originality": 11,
+      "visual": 8,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "time",
+      "sacrifice",
+      "moral"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ016",
+    "category": "A",
+    "hook_type": "comedy",
+    "title": "Love Gravity",
+    "rule": "You fall toward whoever you love most.",
+    "logline": "At his wedding, the groom grips the altar as he starts sliding sideways.",
+    "twist": "He slides past the bride, past the best man, and lands on the buffet table.",
+    "question": "Who \u2014 or what \u2014 would you fall toward?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 12,
+      "emotion": 9,
+      "originality": 12,
+      "visual": 10,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 3
+    },
+    "tags": [
+      "dark-comedy",
+      "wedding",
+      "gravity"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ017",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "The Dream Market",
+    "rule": "People can sell their dreams to strangers.",
+    "logline": "A teenage girl sells all her dreams to an anonymous buyer for rent money.",
+    "twist": "The buyer is her father in prison. He doesn't want the dreams \u2014 he just wants to see her face again.",
+    "question": "Would you sell your dreams?",
+    "scores": {
+      "hook": 16,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 12,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "dreams",
+      "father",
+      "market"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ018",
+    "category": "A",
+    "hook_type": "fear",
+    "title": "The Invisible Day",
+    "rule": "Every day, one random person becomes invisible for 24 hours.",
+    "logline": "Office workers joke about whose turn it is. Nobody notices the empty desk by the window.",
+    "twist": "She's been invisible for three years. The rule only lasted one day \u2014 nobody looked for her.",
+    "question": "Would anyone notice you were gone?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 15,
+      "emotion": 14,
+      "originality": 11,
+      "visual": 9,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "invisible",
+      "loneliness",
+      "office"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ019",
+    "category": "A",
+    "hook_type": "emotional",
+    "title": "Unspoken Birds",
+    "rule": "Every compliment you never say out loud becomes a bird that follows you.",
+    "logline": "A quiet man walks through life trailed by a flock nobody understands.",
+    "twist": "At his funeral, every bird flies to his wife.",
+    "question": "How many birds would follow you?",
+    "scores": {
+      "hook": 16,
+      "curiosity": 13,
+      "emotion": 15,
+      "originality": 14,
+      "visual": 10,
+      "shareability": 10,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "love",
+      "visual",
+      "birds"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ020",
+    "category": "A",
+    "hook_type": "comedy",
+    "title": "The Volume Rule",
+    "rule": "The louder you speak, the faster you age.",
+    "logline": "Libraries are fountains of youth. Football stadiums are retirement homes.",
+    "twist": "The oldest woman in the city is 31. She's a kindergarten teacher.",
+    "question": "How old would you be?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 11,
+      "emotion": 7,
+      "originality": 12,
+      "visual": 8,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 3
+    },
+    "tags": [
+      "dark-comedy",
+      "age",
+      "sound"
+    ],
+    "experimental": true
+  },
+  {
+    "id": "RZ021",
+    "category": "B",
+    "hook_type": "curiosity",
+    "title": "Four Words From the Future",
+    "rule": "Everyone receives one message from their future self. It's only four words.",
+    "logline": "Daniel's message says: 'Don't answer her call.' That night, his mother calls.",
+    "twist": "He doesn't answer. Ten years later he understands: future him knew he never listens to advice. It was meant to make him pick up.",
+    "question": "Would you have answered?",
+    "scores": {
+      "hook": 19,
+      "curiosity": 15,
+      "emotion": 14,
+      "originality": 12,
+      "visual": 7,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "future-self",
+      "mother",
+      "regret"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ022",
+    "category": "B",
+    "hook_type": "moral",
+    "title": "Choose Who to Forget",
+    "rule": "By midnight, everyone must choose one person to forget forever.",
+    "logline": "Mara writes names on a list: her ex, her father, her best friend. None feel right.",
+    "twist": "At 11:59 she writes a name nobody expected: her own. She keeps everyone she loves \u2014 and loses herself.",
+    "question": "Who would you choose?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 12,
+      "visual": 8,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 5
+    },
+    "tags": [
+      "memory",
+      "identity",
+      "series",
+      "mara"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ023",
+    "category": "B",
+    "hook_type": "emotional",
+    "title": "Borrowed Heartbeats",
+    "rule": "You can lend your heartbeats to someone you love.",
+    "logline": "A grandson notices his heart feels tired every time he visits his grandmother.",
+    "twist": "On his 18th birthday she gives every heartbeat back with interest \u2014 and a note: 'Just borrowing time to meet you.'",
+    "question": "Who would you lend your heartbeats to?",
+    "scores": {
+      "hook": 16,
+      "curiosity": 13,
+      "emotion": 15,
+      "originality": 12,
+      "visual": 8,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "grandmother",
+      "heart",
+      "time"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ024",
+    "category": "B",
+    "hook_type": "emotional",
+    "title": "The Apology Delivery",
+    "rule": "Every apology someone owed you is delivered on your 40th birthday.",
+    "logline": "A man opens his mailbox expecting nothing.",
+    "twist": "There's one letter \u2014 from his father, who died when he was nine. It was written the night before.",
+    "question": "Whose apology are you still waiting for?",
+    "scores": {
+      "hook": 16,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 12,
+      "visual": 7,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "father",
+      "apology",
+      "birthday"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ025",
+    "category": "B",
+    "hook_type": "moral",
+    "title": "The Other Me",
+    "rule": "Once in your life, you can talk to the version of you who made the other choice.",
+    "logline": "A tired nurse meets the version of herself who became a famous singer.",
+    "twist": "The singer asks to swap lives. The nurse says no. The singer smiles: 'Good. I needed to hear that one of us is happy.'",
+    "question": "Would you swap?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 14,
+      "emotion": 14,
+      "originality": 11,
+      "visual": 8,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "choice",
+      "identity",
+      "career"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ026",
+    "category": "B",
+    "hook_type": "emotional",
+    "title": "Promises Weigh",
+    "rule": "Every promise becomes an object you must carry until you keep it.",
+    "logline": "A father has carried a tiny paper boat in his coat for thirty years: 'I'll take you sailing.'",
+    "twist": "His daughter is in a hospital bed. He fills the bathtub. They finally sail.",
+    "question": "What promise are you still carrying?",
+    "scores": {
+      "hook": 15,
+      "curiosity": 12,
+      "emotion": 15,
+      "originality": 13,
+      "visual": 10,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "promise",
+      "father",
+      "daughter"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ027",
+    "category": "B",
+    "hook_type": "curiosity",
+    "title": "The Kindness Receipt",
+    "rule": "Everyone can see the last kind thing you did, floating above your head.",
+    "logline": "A crowd boos the most hated CEO in the country as he leaves court.",
+    "twist": "Above his head: 'Gave a kidney to a stranger, 2011.' The loudest protester has a scar on her side.",
+    "question": "What would float above your head?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 14,
+      "emotion": 13,
+      "originality": 11,
+      "visual": 8,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "kindness",
+      "judgment",
+      "society"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ028",
+    "category": "B",
+    "hook_type": "emotional",
+    "title": "Once in a Lifetime",
+    "rule": "You can only say 'I love you' once in your entire life.",
+    "logline": "A grandson resents his grandmother. She never said it. Not once.",
+    "twist": "She did. The day he was born, to a sleeping baby. She's been waiting for him to remember.",
+    "question": "Who would you say it to?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 13,
+      "emotion": 15,
+      "originality": 10,
+      "visual": 7,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "love",
+      "grandmother",
+      "words"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ029",
+    "category": "B",
+    "hook_type": "emotional",
+    "title": "Inherited Fear",
+    "rule": "When your parents die, you inherit their fears.",
+    "logline": "After the funeral, a man is suddenly terrified of the sea. He has never even been near it.",
+    "twist": "He learns his father lost a brother to the ocean. So he walks into the waves \u2014 to finish his father's grief.",
+    "question": "Which fear would you inherit?",
+    "scores": {
+      "hook": 15,
+      "curiosity": 13,
+      "emotion": 14,
+      "originality": 12,
+      "visual": 9,
+      "shareability": 8,
+      "clarity": 7,
+      "follow": 4
+    },
+    "tags": [
+      "fear",
+      "father",
+      "ocean"
+    ],
+    "experimental": true
+  },
+  {
+    "id": "RZ030",
+    "category": "B",
+    "hook_type": "comedy",
+    "title": "The 3 A.M. Edit",
+    "rule": "Every night at 3 a.m., you get two minutes to rewrite one sentence you said that day.",
+    "logline": "Everyone wakes up to fix arguments, typos and bad jokes.",
+    "twist": "One man has used it every night for nine years on the same sentence: 'We can talk tomorrow.'",
+    "question": "Which sentence would you rewrite?",
+    "scores": {
+      "hook": 15,
+      "curiosity": 12,
+      "emotion": 13,
+      "originality": 12,
+      "visual": 6,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "regret",
+      "night",
+      "words"
+    ],
+    "experimental": true
+  },
+  {
+    "id": "RZ031",
+    "category": "C",
+    "hook_type": "interactive",
+    "title": "Three Doors, Ten Seconds",
+    "rule": "You have ten seconds to choose one of three doors.",
+    "logline": "Door 1: home. Door 2: your best day, forever. Door 3: the person you lost \u2014 but you can never come back.",
+    "twist": "The camera shows what's behind each door after the timer \u2014 none of them are what you expect.",
+    "question": "Which door do you choose?",
+    "scores": {
+      "hook": 20,
+      "curiosity": 14,
+      "emotion": 13,
+      "originality": 11,
+      "visual": 10,
+      "shareability": 10,
+      "clarity": 10,
+      "follow": 4
+    },
+    "tags": [
+      "door",
+      "choice",
+      "timer"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ032",
+    "category": "C",
+    "hook_type": "fear",
+    "title": "The Air Auction",
+    "rule": "Every morning there's only enough air for nine out of ten people. You bid with memories.",
+    "logline": "A teenager watches adults bid weddings and graduations.",
+    "twist": "She wins with one memory nobody else has: the last time the sky was blue.",
+    "question": "What memory would you bid?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 14,
+      "emotion": 12,
+      "originality": 13,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "air",
+      "survival",
+      "memory"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ033",
+    "category": "C",
+    "hook_type": "moral",
+    "title": "Save One, Forget One",
+    "rule": "You can save one person from the fire \u2014 but you'll forget the other one ever existed.",
+    "logline": "A man stands between two doors: his wife and his brother.",
+    "twist": "He saves his wife. Years later he finds a photo of himself laughing beside a stranger.",
+    "question": "Who would you save?",
+    "scores": {
+      "hook": 19,
+      "curiosity": 13,
+      "emotion": 15,
+      "originality": 11,
+      "visual": 9,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "fire",
+      "moral",
+      "family"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ034",
+    "category": "C",
+    "hook_type": "fear",
+    "title": "The Elevator of Years",
+    "rule": "Every floor this elevator climbs adds ten years to your age. The only exit is on floor seven.",
+    "logline": "A 19-year-old is trapped with the doors sealed and the cable groaning.",
+    "twist": "Going down costs years too \u2014 but it gives them to whoever is waiting in the lobby: her dying grandfather.",
+    "question": "Up or down?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 14,
+      "emotion": 12,
+      "originality": 12,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 4
+    },
+    "tags": [
+      "elevator",
+      "age",
+      "choice"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ035",
+    "category": "C",
+    "hook_type": "moral",
+    "title": "The Countdown Building",
+    "rule": "When anyone in your building hits zero, the person with the most time left must give them a year.",
+    "logline": "Everyone keeps their countdown hidden. Then a baby is born on the fourth floor.",
+    "twist": "The baby has eighty years. Every neighbour suddenly wants to babysit.",
+    "question": "Would you hide your countdown?",
+    "scores": {
+      "hook": 16,
+      "curiosity": 14,
+      "emotion": 12,
+      "originality": 13,
+      "visual": 8,
+      "shareability": 9,
+      "clarity": 7,
+      "follow": 4
+    },
+    "tags": [
+      "countdown",
+      "neighbours",
+      "dark-comedy"
+    ],
+    "experimental": true
+  },
+  {
+    "id": "RZ036",
+    "category": "C",
+    "hook_type": "comedy",
+    "title": "The Honest Hour",
+    "rule": "For one hour a day, nobody can lie \u2014 and yours starts in the middle of a job interview.",
+    "logline": "'Why should we hire you?' 'Honestly? Rent.'",
+    "twist": "The interviewer's hour starts too. 'Honestly? We already hired my nephew.'",
+    "question": "Would you survive the Honest Hour?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 12,
+      "emotion": 8,
+      "originality": 11,
+      "visual": 7,
+      "shareability": 10,
+      "clarity": 10,
+      "follow": 3
+    },
+    "tags": [
+      "honesty",
+      "dark-comedy",
+      "work"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ037",
+    "category": "D",
+    "hook_type": "interactive",
+    "title": "The Clerk: File a Rule",
+    "rule": "Somewhere, a grey office stamps a new rule onto the world every night.",
+    "logline": "We meet THE CLERK, a faceless official with a rubber stamp and two rule cards on the desk.",
+    "twist": "The stamp hovers between two cards. The camera cuts before it lands.",
+    "question": "Which rule gets stamped? A or B \u2014 comment.",
+    "scores": {
+      "hook": 17,
+      "curiosity": 14,
+      "emotion": 9,
+      "originality": 13,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 8,
+      "follow": 5
+    },
+    "tags": [
+      "clerk",
+      "series",
+      "vote"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ038",
+    "category": "D",
+    "hook_type": "interactive",
+    "title": "Mara's Door: You Decide",
+    "rule": "Mara has one chance to open the door to the life she didn't choose.",
+    "logline": "Last episode Mara met herself. Now both of them hear someone knocking from a third door.",
+    "twist": "The episode freezes on both Maras reaching for the handle.",
+    "question": "Should she open it? Yes or no \u2014 majority decides the next episode.",
+    "scores": {
+      "hook": 16,
+      "curiosity": 15,
+      "emotion": 11,
+      "originality": 11,
+      "visual": 9,
+      "shareability": 8,
+      "clarity": 7,
+      "follow": 5
+    },
+    "tags": [
+      "mara",
+      "series",
+      "vote",
+      "door"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ039",
+    "category": "D",
+    "hook_type": "interactive",
+    "title": "Who Keeps Their Shadow?",
+    "rule": "The Clerk can only return one stolen shadow tonight.",
+    "logline": "Three people stand in a grey corridor: a liar, a coward and a thief \u2014 each with a reason.",
+    "twist": "Each pleads in one sentence. Viewers vote who gets their shadow back.",
+    "question": "Who keeps their shadow? 1, 2 or 3.",
+    "scores": {
+      "hook": 15,
+      "curiosity": 14,
+      "emotion": 11,
+      "originality": 12,
+      "visual": 9,
+      "shareability": 8,
+      "clarity": 7,
+      "follow": 5
+    },
+    "tags": [
+      "clerk",
+      "series",
+      "vote",
+      "shadow"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ040",
+    "category": "D",
+    "hook_type": "curiosity",
+    "title": "Rule Zero",
+    "rule": "Beneath every impossible rule is one more: every rule can be broken once \u2014 by someone willing to pay.",
+    "logline": "Mara finds the Clerk's office and the first rule ever written.",
+    "twist": "She breaks it \u2014 erasing every rule from the series. Her shadow, her words and her sunrises are the price.",
+    "question": "What would you pay to break a rule?",
+    "scores": {
+      "hook": 17,
+      "curiosity": 15,
+      "emotion": 14,
+      "originality": 13,
+      "visual": 10,
+      "shareability": 9,
+      "clarity": 7,
+      "follow": 5
+    },
+    "tags": [
+      "finale",
+      "series",
+      "clerk",
+      "mara"
+    ],
+    "experimental": false
+  }
+]
