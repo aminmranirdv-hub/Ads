@@ -1,0 +1,109 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.24,
+      "x1": 0.58,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-11_03_gad_monaco",
+  "comedian": "Gad Elmaleh",
+  "source": {
+    "file": "source.mp4",
+    "title": "Gad Elmaleh amène sa maman au Palais de Monaco (D'ailleurs, Canal+)",
+    "url": "https://www.youtube.com/watch?v=nPmc5tpVPZE",
+    "channel": "CANAL+"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "palais",
+    "maman",
+    "franquette",
+    "Monaco"
+  ],
+  "publishing": {
+    "hooks": [
+      "Quand ton père africain veut te marier à 21 ans 😭",
+      "« J'ai purgé ma peine »",
+      "Lesbienne ? Pire : congolaise"
+    ],
+    "youtube_title": "Sarah Lélé : son père veut la marier à 21 ans 😭 « J'ai purgé ma peine » #shorts",
+    "caption": "« Ça fait 21 ans que je vis avec toi, j'ai purgé ma peine ! » 😭 Sarah Lélé, son père et le mariage… et pourquoi elle n'est PAS congolaise.\n\n🎤 Sarah Lélé, Gala d'ouverture Namur is a Joke 2024\n🎬 Original : Tipik / Namur is a Joke (YouTube)\n🇬🇧 English subtitles: translation by @the_punchlinelab\n\nTague ta pote dont les parents demandent « c'est pour quand ? » 👇\n\n#sarahlele #humour #standup #namurisajoke #humourbelge #belgique #drole #mdr #reels #pourtoi #fyp #comedy",
+    "youtube_tags": [
+      "sarah lélé",
+      "sarah lele",
+      "namur is a joke",
+      "humour belge",
+      "stand up",
+      "humour",
+      "parents africains",
+      "mariage",
+      "drôle",
+      "shorts",
+      "comedy"
+    ]
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 0.0,
+      "out": 9.03
+    },
+    {
+      "in": 21.06,
+      "out": 27.19
+    },
+    {
+      "in": 29.93,
+      "out": 63.22
+    },
+    {
+      "in": 64.46,
+      "out": 68.79
+    },
+    {
+      "in": 72.19,
+      "out": 89.07
+    }
+  ],
+  "zooms": [
+    {
+      "at": 5.68,
+      "dur": 2.0,
+      "scale": 1.1
+    },
+    {
+      "at": 64.41,
+      "dur": 2.0,
+      "scale": 1.12
+    }
+  ],
+  "sfx": [
+    {
+      "file": "../../../../assets/sfx/boing.wav",
+      "at": 17.64,
+      "gain_db": -12
+    }
+  ],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Gad Elmaleh : « Ma mère dans un palais » 👑😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

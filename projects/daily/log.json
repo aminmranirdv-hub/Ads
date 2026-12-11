@@ -1113,5 +1113,18 @@
    "YOUTUBE"
   ],
   "uploadId": "57382c72-a7e1-4f63-8dc7-00764f568d52"
+ },
+ {
+  "date": "2026-12-11",
+  "project": "03_gad_monaco",
+  "postId": "09b59ea7-0a13-4e84-88a4-be5028d32f17",
+  "publishAt": "2026-12-11T12:00:00Z",
+  "hook": "Gad Elmaleh maman au palais de Monaco",
+  "platforms": [
+   "tiktok",
+   "facebook",
+   "youtube"
+  ],
+  "uploadId": "8af98d0a-6fd4-408c-a496-70bb4733309a"
  }
 ]
