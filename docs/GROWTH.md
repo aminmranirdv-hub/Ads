@@ -1,3 +1,9 @@
+## 2026-12-11 STICKMAN « PUNCHY » (owner: Go)
+- Personnage original validé : projects/daily/stickman/character (Magnific ids 0eyBhMyTfW + fiche 5jBlOx1Kxe ; écharpe rouge, 3 boucles, sourcil, dent). Toujours utiliser comme référence image.
+- Format : voix FR (voix Magnific 134, vitesse 0.9) + sous-titres FR (noir) + EN (bleu) + @the_punchlinelab, rythme lent, 15-40 s ; script build : projects/daily/stickman/t01/build.py.
+- INSTAGRAM autorisé UNIQUEMENT pour le stickman original (owner 2026-12-04 + Go 2026-12-11), pas pour les extraits d'humoristes.
+- Coût : ~135 crédits/image, ~46/voix.
+
 - 2026-12-06: PRIORITÉ CONTENU NOËL (owner) jusqu'au 25/12 : privilégier les extraits sur Noël (repas de famille, cadeaux, Père Noël, réveillon, sapin).
 ## 2026-12-05 LISTE DES HUMORISTES (owner) — remplace toutes les listes précédentes
 - **NE PLUS PUBLIER Thomas Wiesel** (peu de portée), ni Walter/PE/humoristes suisses-belges de niche.

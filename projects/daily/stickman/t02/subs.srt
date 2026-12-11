@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,100
+Mon patron m'a dit, il faut être plus
+
+2
+00:00:02,100 --> 00:00:02,930
+productif.
+
+3
+00:00:03,260 --> 00:00:05,240
+Alors, j'ai installé une appli de
+
+4
+00:00:05,240 --> 00:00:06,130
+productivité.
+
+5
+00:00:06,500 --> 00:00:09,360
+Depuis, je passe 8 heures par jour à la
+
+6
+00:00:09,360 --> 00:00:10,070
+configurer.
+
+7
+00:00:10,460 --> 00:00:12,070
+Je suis très productif.
+
+8
+00:00:12,460 --> 00:00:13,950
+Je n'ai juste rien produit.

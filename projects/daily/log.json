@@ -1086,5 +1086,19 @@
    "FACEBOOK_PAGES"
   ],
   "uploadId": "9088faec-969e-4913-b5c8-17e0ccc8ab24"
+ },
+ {
+  "date": "2026-12-11",
+  "project": "stickman_t02_punchy",
+  "postId": "47b4f63e-2bd5-466b-bc41-941c5f451be1",
+  "publishAt": "now",
+  "hook": "Punchy appli productivité",
+  "platforms": [
+   "INSTAGRAM",
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE"
+  ],
+  "uploadId": "000da53d-8b08-4523-93f5-0c3fa1384ca6"
  }
 ]
