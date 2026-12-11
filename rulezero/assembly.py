@@ -4,6 +4,7 @@ end card. Output: 1080x1920 H.264/AAC MP4."""
 from __future__ import annotations
 
 import json
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -54,10 +55,60 @@ def end_card(out: Path, seconds: float = 1.5):
               "-c:v", "libx264", str(out)])
 
 
+def voice_file(concept_id: str) -> Path | None:
+    """Pre-recorded / externally generated narration: assets/voice/<concept_id>.mp3|wav"""
+    for ext in (".mp3", ".wav", ".m4a"):
+        p = config.ROOT / "assets" / "voice" / f"{concept_id}{ext}"
+        if p.exists():
+            return p
+    return None
+
+
+def pauses(audio: Path, min_gap: float = 0.3) -> list[float]:
+    r = subprocess.run(["ffmpeg", "-i", str(audio), "-af", f"silencedetect=n=-35dB:d={min_gap}", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    starts, out = None, []
+    for line in r.stderr.splitlines():
+        if "silence_start" in line:
+            starts = float(line.split("silence_start:")[1].split()[0])
+        elif "silence_end" in line and starts is not None:
+            end = float(line.split("silence_end:")[1].split()[0])
+            out.append(((starts + end) / 2, end - starts))
+            starts = None
+    return out
+
+
+def retime_to_voice(script: dict, audio: Path, lead: float = 0.15, tail: float = 0.9) -> dict:
+    """Move scene boundaries onto the narrator's real pauses so picture, captions and voice stay in sync."""
+    s = json.loads(json.dumps(script))
+    total = _dur(audio)
+    found = [(g, d) for g, d in pauses(audio, 0.2) if d >= 0.35 and g < total - 0.5]
+    chars = [max(1, len(sc["narration"])) for sc in s["scenes"]]
+    sents = [max(1, len(re.findall(r"[.?!]['\u2019\"]?(?=\s|$)", sc["narration"]))) for sc in s["scenes"]]
+    P = 0.7  # typical pause after a sentence
+    rate = max(0.02, (total - P * sum(sents)) / sum(chars))
+    bounds, c, n = [], 0, 0
+    for i in range(len(chars) - 1):
+        c += chars[i]; n += sents[i]
+        target = rate * c + P * n
+        cands = [g for g, _ in found if not bounds or g > bounds[-1] + 0.8]
+        g = min(cands, key=lambda x: abs(x - target)) if cands else target
+        bounds.append(round((g if abs(g - target) < 2.0 else target) + lead, 2))
+    edges = [0.0] + bounds + [round(total + lead + tail, 2)]
+    for sc, a, b in zip(s["scenes"], edges, edges[1:]):
+        sc["start"], sc["end"] = a, b
+    s["duration"] = edges[-1]
+    s["retimed_to_voice"] = str(audio.name)
+    return s
+
+
 def assemble(script: dict, out_dir: Path, concept: dict | None = None, episode_no: int | None = None) -> dict:
     out_dir = Path(out_dir)
     work = out_dir / "work"
     work.mkdir(parents=True, exist_ok=True)
+    recorded = voice_file(script["concept_id"])
+    if recorded:
+        script = retime_to_voice(script, recorded)
     pack = production.write_production_pack(script, out_dir, concept, episode_no)
     prompts = {p["scene"]: p for p in production.all_visual_prompts(script)}
     img_p, vid_p, tts, sfx = get_image(), get_video(), get_tts(), get_sfx()
@@ -91,9 +142,11 @@ def assemble(script: dict, out_dir: Path, concept: dict | None = None, episode_n
     # Audio: narration (if a TTS provider is configured) over original synthesized ambience.
     mood = {"urgent": "urgent", "playful": "playful", "emotional": "warm"}.get(script.get("voice_style"), "mystery")
     amb = sfx.ambience(work / "ambience", total, mood)
-    narration = None
+    narration = recorded
+    if recorded:
+        log["providers"]["tts"] = f"voice file ({recorded.name})"
     try:
-        narration = tts.synthesize(" ".join(s["narration"] for s in script["scenes"]), work / "narration", script.get("voice_style", "calm"))
+        narration = narration or tts.synthesize(" ".join(s["narration"] for s in script["scenes"]), work / "narration", script.get("voice_style", "calm"))
     except Exception as e:  # provider configured but failed: report, don't hide
         log["tts_error"] = str(e)
     log["narration"] = str(narration) if narration else None
@@ -105,7 +158,7 @@ def assemble(script: dict, out_dir: Path, concept: dict | None = None, episode_n
     inputs = ["-i", str(silent), "-i", str(amb)]
     if narration:
         inputs += ["-i", str(narration)]
-        amix = "[1]volume=0.35[a];[2]volume=1.0,adelay=150|150[n];[a][n]amix=inputs=2:normalize=0:duration=first[aout]"
+        amix = "[1]volume=0.22[a];[2]volume=1.0,adelay=150|150,acompressor=threshold=-18dB:ratio=3[n];[a][n]amix=inputs=2:normalize=0:duration=first[aout]"
     else:
         amix = "[1]volume=0.6[aout]"
     fontsdir = str(Path(config.font("display") or "/usr/share/fonts").parent)

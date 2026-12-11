@@ -18,6 +18,7 @@ Selectors: `RZ_LLM_PROVIDER` (`auto|anthropic|openai|none`), `RZ_TTS_PROVIDER` (
 Paths: `RZ_OUTPUT_DIR` (default `output/`), `RZ_DB_PATH` (default `output/rulezero.db`).
 
 ## Importing assets from other tools
+- **Narration:** `assets/voice/<concept_id>.mp3` (or `.wav`/`.m4a`). It is used ahead of any TTS provider, and scenes are **retimed to the narrator's real pauses** so cuts, captions and voice stay in sync. The first 10 episodes are voiced with the owner's ElevenLabs voice **"Amine M'rani Alaoui"** (`ELEVENLABS_VOICE_ID=QvttfacesCT0OTAo3Px0`, model `eleven_multilingual_v2`). Write numbers in words in the TTS text (e.g. "twenty-five").
 - Video: `assets/clips/<concept_id>/<NN>.mp4` (scene number, 2 digits). It is cropped to 9:16 and trimmed or looped to scene length.
 - Stills: `assets/images/<concept_id>/<NN>.png`.
 Use `python -m rulezero prompts <id>` to get the exact image and video prompts, with character locks, for each scene.
