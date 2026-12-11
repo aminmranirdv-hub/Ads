@@ -6,7 +6,7 @@
     "title": "The Lie Tax",
     "rule": "Every lie removes one year from your life.",
     "logline": "A groom rehearses his wedding vows in a mirror while the number above his head keeps falling.",
-    "twist": "Every line of his vows costs him years \u2014 except one: 'I'll love you forever.' It's the only thing he said that was true.",
+    "twist": "Every line of his vows costs him years — except one: 'I'll love you forever.' It's the only thing he said that was true.",
     "question": "Would you still say 'I'm fine'?",
     "scores": {
       "hook": 20,
@@ -31,7 +31,7 @@
     "hook_type": "consequence",
     "title": "The Shadow Bank",
     "rule": "Every promise you break becomes a shadow that follows you.",
-    "logline": "A politician walks into a sunny square and the crowd goes quiet \u2014 he casts four hundred shadows.",
+    "logline": "A politician walks into a sunny square and the crowd goes quiet — he casts four hundred shadows.",
     "twist": "A little girl in the crowd casts one shadow too. It's the promise he made her father.",
     "question": "How many shadows would follow you?",
     "scores": {
@@ -56,9 +56,9 @@
     "category": "A",
     "hook_type": "emotional",
     "title": "The Memory Market",
-    "rule": "You can buy any memory \u2014 but you must sell one of yours.",
+    "rule": "You can buy any memory — but you must sell one of yours.",
     "logline": "A woman sells the memory of her mother's voice to afford 'seeing the ocean for the first time'.",
-    "twist": "The buyer of her mother's voice is her mother \u2014 who forgot it years ago to dementia and wanted it back.",
+    "twist": "The buyer of her mother's voice is her mother — who forgot it years ago to dementia and wanted it back.",
     "question": "Which memory would you never sell?",
     "scores": {
       "hook": 18,
@@ -83,7 +83,7 @@
     "hook_type": "fear",
     "title": "The Midnight Swap",
     "rule": "At midnight, everyone swaps memories with a stranger.",
-    "logline": "A man wakes up remembering how it feels to love his own wife \u2014 from someone else's point of view.",
+    "logline": "A man wakes up remembering how it feels to love his own wife — from someone else's point of view.",
     "twist": "The stranger whose memories he got has been meeting his wife every Tuesday.",
     "question": "Whose memories would you want to wake up with?",
     "scores": {
@@ -188,7 +188,7 @@
     "title": "The Other Door",
     "rule": "Everyone gets one door that opens onto the life they didn't choose.",
     "logline": "After a bad year, Mara finally turns the handle of the door in her hallway.",
-    "twist": "Standing on the other side is the other Mara \u2014 hand on the same handle, about to open hers.",
+    "twist": "Standing on the other side is the other Mara — hand on the same handle, about to open hers.",
     "question": "Would you open it?",
     "scores": {
       "hook": 18,
@@ -241,7 +241,7 @@
     "title": "Golden Threads",
     "rule": "You can see a golden thread connecting you to everyone thinking about you right now.",
     "logline": "A lonely man hasn't seen a single thread in eleven years. Tonight, one appears.",
-    "twist": "He follows it across the city to a stranger he pulled from a river twenty years ago \u2014 who has thought about him every single day.",
+    "twist": "He follows it across the city to a stranger he pulled from a river twenty years ago — who has thought about him every single day.",
     "question": "How many threads would you have right now?",
     "scores": {
       "hook": 17,
@@ -319,7 +319,7 @@
     "title": "The Dead Can Vote",
     "rule": "Once every four years, the dead get to vote.",
     "logline": "Candidates campaign in cemeteries, promising better flowers and quieter lawnmowers.",
-    "twist": "The election is decided by one grave \u2014 a man who's been dead 200 years and votes against everyone out of spite.",
+    "twist": "The election is decided by one grave — a man who's been dead 200 years and votes against everyone out of spite.",
     "question": "Who would your ancestors vote for?",
     "scores": {
       "hook": 18,
@@ -369,7 +369,7 @@
     "category": "A",
     "hook_type": "moral",
     "title": "The Rewind Tax",
-    "rule": "You can rewind time ten seconds \u2014 but someone else loses a year of their life.",
+    "rule": "You can rewind time ten seconds — but someone else loses a year of their life.",
     "logline": "A woman rewinds to stop a car from hitting a child. Then again. Then again.",
     "twist": "The years aren't taken from strangers. Her phone shows where they went: her future daughter.",
     "question": "Would you rewind?",
@@ -398,7 +398,7 @@
     "rule": "You fall toward whoever you love most.",
     "logline": "At his wedding, the groom grips the altar as he starts sliding sideways.",
     "twist": "He slides past the bride, past the best man, and lands on the buffet table.",
-    "question": "Who \u2014 or what \u2014 would you fall toward?",
+    "question": "Who — or what — would you fall toward?",
     "scores": {
       "hook": 18,
       "curiosity": 12,
@@ -423,7 +423,7 @@
     "title": "The Dream Market",
     "rule": "People can sell their dreams to strangers.",
     "logline": "A teenage girl sells all her dreams to an anonymous buyer for rent money.",
-    "twist": "The buyer is her father in prison. He doesn't want the dreams \u2014 he just wants to see her face again.",
+    "twist": "The buyer is her father in prison. He doesn't want the dreams — he just wants to see her face again.",
     "question": "Would you sell your dreams?",
     "scores": {
       "hook": 16,
@@ -449,7 +449,7 @@
     "title": "The Invisible Day",
     "rule": "Every day, one random person becomes invisible for 24 hours.",
     "logline": "Office workers joke about whose turn it is. Nobody notices the empty desk by the window.",
-    "twist": "She's been invisible for three years. The rule only lasted one day \u2014 nobody looked for her.",
+    "twist": "She's been invisible for three years. The rule only lasted one day — nobody looked for her.",
     "question": "Would anyone notice you were gone?",
     "scores": {
       "hook": 18,
@@ -553,7 +553,7 @@
     "title": "Choose Who to Forget",
     "rule": "By midnight, everyone must choose one person to forget forever.",
     "logline": "Mara writes names on a list: her ex, her father, her best friend. None feel right.",
-    "twist": "At 11:59 she writes a name nobody expected: her own. She keeps everyone she loves \u2014 and loses herself.",
+    "twist": "At 11:59 she writes a name nobody expected: her own. She keeps everyone she loves — and loses herself.",
     "question": "Who would you choose?",
     "scores": {
       "hook": 18,
@@ -580,7 +580,7 @@
     "title": "Borrowed Heartbeats",
     "rule": "You can lend your heartbeats to someone you love.",
     "logline": "A grandson notices his heart feels tired every time he visits his grandmother.",
-    "twist": "On his 18th birthday she gives every heartbeat back with interest \u2014 and a note: 'Just borrowing time to meet you.'",
+    "twist": "On his 18th birthday she gives every heartbeat back with interest — and a note: 'Just borrowing time to meet you.'",
     "question": "Who would you lend your heartbeats to?",
     "scores": {
       "hook": 16,
@@ -606,7 +606,7 @@
     "title": "The Apology Delivery",
     "rule": "Every apology someone owed you is delivered on your 40th birthday.",
     "logline": "A man opens his mailbox expecting nothing.",
-    "twist": "There's one letter \u2014 from his father, who died when he was nine. It was written the night before.",
+    "twist": "There's one letter — from his father, who died when he was nine. It was written the night before.",
     "question": "Whose apology are you still waiting for?",
     "scores": {
       "hook": 16,
@@ -736,7 +736,7 @@
     "title": "Inherited Fear",
     "rule": "When your parents die, you inherit their fears.",
     "logline": "After the funeral, a man is suddenly terrified of the sea. He has never even been near it.",
-    "twist": "He learns his father lost a brother to the ocean. So he walks into the waves \u2014 to finish his father's grief.",
+    "twist": "He learns his father lost a brother to the ocean. So he walks into the waves — to finish his father's grief.",
     "question": "Which fear would you inherit?",
     "scores": {
       "hook": 15,
@@ -787,8 +787,8 @@
     "hook_type": "interactive",
     "title": "Three Doors, Ten Seconds",
     "rule": "You have ten seconds to choose one of three doors.",
-    "logline": "Door 1: home. Door 2: your best day, forever. Door 3: the person you lost \u2014 but you can never come back.",
-    "twist": "The camera shows what's behind each door after the timer \u2014 none of them are what you expect.",
+    "logline": "Door 1: home. Door 2: your best day, forever. Door 3: the person you lost — but you can never come back.",
+    "twist": "The camera shows what's behind each door after the timer — none of them are what you expect.",
     "question": "Which door do you choose?",
     "scores": {
       "hook": 20,
@@ -838,7 +838,7 @@
     "category": "C",
     "hook_type": "moral",
     "title": "Save One, Forget One",
-    "rule": "You can save one person from the fire \u2014 but you'll forget the other one ever existed.",
+    "rule": "You can save one person from the fire — but you'll forget the other one ever existed.",
     "logline": "A man stands between two doors: his wife and his brother.",
     "twist": "He saves his wife. Years later he finds a photo of himself laughing beside a stranger.",
     "question": "Who would you save?",
@@ -866,7 +866,7 @@
     "title": "The Elevator of Years",
     "rule": "Every floor this elevator climbs adds ten years to your age. The only exit is on floor seven.",
     "logline": "A 19-year-old is trapped with the doors sealed and the cable groaning.",
-    "twist": "Going down costs years too \u2014 but it gives them to whoever is waiting in the lobby: her dying grandfather.",
+    "twist": "Going down costs years too — but it gives them to whoever is waiting in the lobby: her dying grandfather.",
     "question": "Up or down?",
     "scores": {
       "hook": 18,
@@ -916,7 +916,7 @@
     "category": "C",
     "hook_type": "comedy",
     "title": "The Honest Hour",
-    "rule": "For one hour a day, nobody can lie \u2014 and yours starts in the middle of a job interview.",
+    "rule": "For one hour a day, nobody can lie — and yours starts in the middle of a job interview.",
     "logline": "'Why should we hire you?' 'Honestly? Rent.'",
     "twist": "The interviewer's hour starts too. 'Honestly? We already hired my nephew.'",
     "question": "Would you survive the Honest Hour?",
@@ -945,7 +945,7 @@
     "rule": "Somewhere, a grey office stamps a new rule onto the world every night.",
     "logline": "We meet THE CLERK, a faceless official with a rubber stamp and two rule cards on the desk.",
     "twist": "The stamp hovers between two cards. The camera cuts before it lands.",
-    "question": "Which rule gets stamped? A or B \u2014 comment.",
+    "question": "Which rule gets stamped? A or B — comment.",
     "scores": {
       "hook": 17,
       "curiosity": 14,
@@ -971,7 +971,7 @@
     "rule": "Mara has one chance to open the door to the life she didn't choose.",
     "logline": "Last episode Mara met herself. Now both of them hear someone knocking from a third door.",
     "twist": "The episode freezes on both Maras reaching for the handle.",
-    "question": "Should she open it? Yes or no \u2014 majority decides the next episode.",
+    "question": "Should she open it? Yes or no — majority decides the next episode.",
     "scores": {
       "hook": 16,
       "curiosity": 15,
@@ -996,7 +996,7 @@
     "hook_type": "interactive",
     "title": "Who Keeps Their Shadow?",
     "rule": "The Clerk can only return one stolen shadow tonight.",
-    "logline": "Three people stand in a grey corridor: a liar, a coward and a thief \u2014 each with a reason.",
+    "logline": "Three people stand in a grey corridor: a liar, a coward and a thief — each with a reason.",
     "twist": "Each pleads in one sentence. Viewers vote who gets their shadow back.",
     "question": "Who keeps their shadow? 1, 2 or 3.",
     "scores": {
@@ -1022,9 +1022,9 @@
     "category": "D",
     "hook_type": "curiosity",
     "title": "Rule Zero",
-    "rule": "Beneath every impossible rule is one more: every rule can be broken once \u2014 by someone willing to pay.",
+    "rule": "Beneath every impossible rule is one more: every rule can be broken once — by someone willing to pay.",
     "logline": "Mara finds the Clerk's office and the first rule ever written.",
-    "twist": "She breaks it \u2014 erasing every rule from the series. Her shadow, her words and her sunrises are the price.",
+    "twist": "She breaks it — erasing every rule from the series. Her shadow, her words and her sunrises are the price.",
     "question": "What would you pay to break a rule?",
     "scores": {
       "hook": 17,
@@ -1051,8 +1051,8 @@
     "title": "The 60-Second Choice",
     "rule": "At midnight, everyone has 60 seconds to choose one person to forget.",
     "logline": "Daniel can't choose between his mother, his best friend and the woman he loves.",
-    "twist": "He selects no one \u2014 and the next morning nobody remembers he exists.",
-    "question": "Would you choose someone\u2026 or risk being forgotten?",
+    "twist": "He selects no one — and the next morning nobody remembers he exists.",
+    "question": "Would you choose someone… or risk being forgotten?",
     "scores": {
       "hook": 19,
       "curiosity": 15,
@@ -1065,6 +1065,31 @@
     },
     "tags": [
       "memory",
+      "countdown",
+      "owner-written"
+    ],
+    "experimental": false
+  },
+  {
+    "id": "RZ042",
+    "category": "B",
+    "hook_type": "moral",
+    "title": "The Lie Clock",
+    "rule": "Every lie takes one hour off the clock above your head.",
+    "logline": "A father lies to his sick daughter to protect her.",
+    "twist": "The clock punishes the person who believes the lie.",
+    "question": "Would you tell her the truth?",
+    "scores": {
+      "hook": 19,
+      "curiosity": 14,
+      "emotion": 15,
+      "originality": 12,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
       "countdown",
       "owner-written"
     ],

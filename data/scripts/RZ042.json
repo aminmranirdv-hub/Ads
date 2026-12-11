@@ -1,0 +1,149 @@
+{
+  "concept_id": "RZ042",
+  "title": "The Lie Clock",
+  "rule": "Every lie takes one hour off the clock above your head.",
+  "category": "B",
+  "hook_type": "moral",
+  "voice_style": "calm",
+  "characters": [],
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 7,
+      "narration": "Imagine living in a world where lying could kill you. Every human has a digital clock above their head.",
+      "on_screen_text": "EVERY HUMAN HAD A CLOCK.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "city at night",
+        "action": "crowd under a giant red countdown",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "distant futuristic city ambience"
+    },
+    {
+      "n": 2,
+      "phase": "conflict",
+      "start": 7,
+      "end": 13,
+      "narration": "It shows how much time they have left. And every lie... takes away one hour.",
+      "on_screen_text": "EVERY LIE COST ONE HOUR.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "city at night",
+        "action": "Daniel close-up, red countdown above his head",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "subtle digital ticking"
+    },
+    {
+      "n": 3,
+      "phase": "escalation",
+      "start": 13,
+      "end": 18,
+      "narration": "One day, a man walks into a hospital.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "hospital",
+        "action": "Daniel holds his daughter's hand in a hospital room",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "soft music"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 18,
+      "end": 25,
+      "narration": "His daughter looks at him and asks: \"Dad... am I going to be okay?\" He looks into her eyes. He knows the truth.",
+      "on_screen_text": "\"DAD... AM I GOING TO BE OKAY?\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "hospital",
+        "action": "Emma asks her father",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "music softens"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 25,
+      "end": 31,
+      "narration": "But he smiles and says: \"Of course. Everything will be fine.\" Suddenly... his clock loses one hour.",
+      "on_screen_text": "\"OF COURSE. EVERYTHING WILL BE FINE.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "hospital",
+        "action": "Daniel forces a smile",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "brief silence, then the lie"
+    },
+    {
+      "n": 6,
+      "phase": "twist",
+      "start": 31,
+      "end": 38,
+      "narration": "But then something strange happens. His daughter's clock starts counting down too.",
+      "on_screen_text": "BUT SOMETHING WAS WRONG...",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "hospital",
+        "action": "a red countdown appears above Emma",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "deep bass impact, clock glitch"
+    },
+    {
+      "n": 7,
+      "phase": "question",
+      "start": 38,
+      "end": 48,
+      "narration": "He looks at her. And realizes... the clock doesn't punish people for lying. It punishes people for believing the lie. Rule Zero. Would you tell her the truth?",
+      "on_screen_text": "THE CLOCK PUNISHED THE PERSON WHO BELIEVED THE LIE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "hospital",
+        "action": "Daniel stares up at the countdown, horror",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "heartbeat, then silence"
+    }
+  ],
+  "duration": 48,
+  "status": "scripted",
+  "cover_text": "EVERY LIE COSTS ONE HOUR",
+  "caption_override": "Every lie costs one hour of your life. ⏳\n\nWould you tell her the truth?\n\nWelcome to RULE ZERO. Every world has one impossible rule. 🔴 Fictional story.",
+  "length_experiment": true
+}
