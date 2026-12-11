@@ -1,3 +1,6 @@
+## YouTube test (2026-12-11, owner)
+YouTube: Gad Elmaleh and Waly Dia get the most views so far. Test OTHER comedians on YouTube (Foresti, Sylla, Jamel, Kev, Malik, Alban...) to decide who goes YouTube-only. Log views per comedian after 48 h.
+
 ## RÈGLE ANTI-DOUBLON (owner 2026-12-11)
 - Avant tout nouvel extrait : `grep -i "<humoriste>\|<titre>" docs/SOURCES.md projects/daily/log.json`. Ne jamais republier un sketch déjà publié (ex. Ilyès Djadel « lycée catholique »).
 
