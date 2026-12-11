@@ -1,3 +1,6 @@
+## RÈGLE ANTI-DOUBLON (owner 2026-12-11)
+- Avant tout nouvel extrait : `grep -i "<humoriste>\|<titre>" docs/SOURCES.md projects/daily/log.json`. Ne jamais republier un sketch déjà publié (ex. Ilyès Djadel « lycée catholique »).
+
 ## 2026-12-11 STICKMAN « PUNCHY » (owner: Go)
 - Personnage original validé : projects/daily/stickman/character (Magnific ids 0eyBhMyTfW + fiche 5jBlOx1Kxe ; écharpe rouge, 3 boucles, sourcil, dent). Toujours utiliser comme référence image.
 - Format : voix FR (voix Magnific 134, vitesse 0.9) + sous-titres FR (noir) + EN (bleu) + @the_punchlinelab, rythme lent, 15-40 s ; script build : projects/daily/stickman/t01/build.py.
