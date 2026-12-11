@@ -1,0 +1,140 @@
+{
+  "concept_id": "RZ012",
+  "title": "1,000 Sunrises",
+  "rule": "Everyone is born with exactly 1,000 sunrises. After that, you live in permanent night.",
+  "category": "A",
+  "hook_type": "emotional",
+  "duration": 35,
+  "voice_style": "emotional",
+  "characters": [
+    "lin",
+    "kai"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "Everyone is born with 1,000 sunrises. After the last one, you live in permanent night.",
+      "on_screen_text": "1,000 SUNRISES. THEN NIGHT.",
+      "visual": {
+        "shot": "wide",
+        "setting": "city at dawn",
+        "action": "light sweeping across rooftops; every person has a small glowing number on their wrist",
+        "camera": "time-lapse",
+        "mood": "warm",
+        "motif": "number",
+        "figures": 2,
+        "characters": []
+      },
+      "sfx": "low impact hit",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 9,
+      "narration": "Kai is nine. He's noticed something. His mum never goes outside before noon.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "medium shot",
+        "setting": "kitchen at dawn",
+        "action": "Kai at the window in the sun; Lin standing just outside the light",
+        "camera": "static",
+        "mood": "warm",
+        "motif": "",
+        "figures": 2,
+        "characters": [
+          "kai",
+          "lin"
+        ]
+      },
+      "sfx": "birds, kettle",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 9,
+      "end": 16,
+      "narration": "'I just like the dark,' she says. Every single morning.",
+      "on_screen_text": "'I JUST LIKE THE DARK.'",
+      "visual": {
+        "shot": "close-up",
+        "setting": "hallway shadow",
+        "action": "Lin smiling, half her face in darkness",
+        "camera": "slow push-in",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "lin"
+        ]
+      },
+      "sfx": "soft drone",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 16,
+      "end": 23,
+      "narration": "On his tenth birthday, Kai checks his wrist. He should have six hundred left. He has nine hundred and ninety.",
+      "on_screen_text": "990",
+      "visual": {
+        "shot": "insert",
+        "setting": "kitchen table, birthday cake",
+        "action": "Kai's wrist counter glowing, he frowns at it",
+        "camera": "locked",
+        "mood": "mystery",
+        "motif": "number",
+        "figures": 1,
+        "characters": [
+          "kai"
+        ]
+      },
+      "sfx": "tick",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 23,
+      "end": 32,
+      "narration": "His mum ran out years ago. Every morning she stayed in the dark, she gave him her sunrise.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "wide",
+        "setting": "the doorway at dawn",
+        "action": "Kai pulls Lin by the hand into the sunlight; only he is lit, she stays in shadow",
+        "camera": "slow pull-out",
+        "mood": "warm",
+        "motif": "",
+        "figures": 2,
+        "characters": [
+          "kai",
+          "lin"
+        ]
+      },
+      "sfx": "swell, then silence",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 32,
+      "end": 35,
+      "narration": "Who would you give your sunrises to?",
+      "on_screen_text": "WHO WOULD YOU GIVE YOUR SUNRISES TO?",
+      "visual": {
+        "shot": "extreme wide",
+        "setting": "sunrise over the city",
+        "action": "one window stays dark",
+        "camera": "static",
+        "mood": "warm",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}

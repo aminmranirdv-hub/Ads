@@ -1,0 +1,137 @@
+{
+  "concept_id": "RZ001",
+  "title": "The Lie Tax",
+  "rule": "Every lie removes one year from your life.",
+  "category": "A",
+  "hook_type": "curiosity",
+  "duration": 35,
+  "voice_style": "calm",
+  "characters": [
+    "elias"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "In this world, every lie removes one year from your life.",
+      "on_screen_text": "EVERY LIE = \u22121 YEAR",
+      "visual": {
+        "shot": "extreme close-up",
+        "setting": "dim hotel bathroom",
+        "action": "a white floating number '58' above a man's head flickers",
+        "camera": "slow push-in",
+        "mood": "mystery",
+        "motif": "counter",
+        "figures": 1,
+        "characters": [
+          "elias"
+        ]
+      },
+      "sfx": "low impact hit",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 8,
+      "narration": "Elias is getting married in an hour. He's rehearsing his vows.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "medium shot",
+        "setting": "hotel bathroom mirror, warm bulb lights",
+        "action": "Elias holds a crumpled vow card, practising to his reflection",
+        "camera": "static, slight handheld breathing",
+        "mood": "warm",
+        "motif": "mirror",
+        "figures": 1,
+        "characters": [
+          "elias"
+        ]
+      },
+      "sfx": "room tone, distant church bells",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 8,
+      "end": 16,
+      "narration": "'You're the most beautiful woman I've ever seen.' Fifty-seven. 'I've never doubted us.' Fifty-five.",
+      "on_screen_text": "57\u2026 55\u2026",
+      "visual": {
+        "shot": "over-the-shoulder into mirror",
+        "setting": "same mirror",
+        "action": "with each line the counter drops; Elias's hand starts shaking",
+        "camera": "slow push-in on counter",
+        "mood": "dread",
+        "motif": "counter",
+        "figures": 1,
+        "characters": [
+          "elias"
+        ]
+      },
+      "sfx": "tick per number drop",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 16,
+      "end": 23,
+      "narration": "He crosses out line after line. Forty-nine years left. One sentence remains.",
+      "on_screen_text": "49",
+      "visual": {
+        "shot": "insert shot",
+        "setting": "vow card on marble sink",
+        "action": "pen strikes through every line except the last",
+        "camera": "top-down, locked",
+        "mood": "dread",
+        "motif": "counter",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "pen scratch, heartbeat",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 23,
+      "end": 31,
+      "narration": "'I'll love you forever.' He waits. The number doesn't move. It's the only thing he's said today that was true.",
+      "on_screen_text": "49",
+      "visual": {
+        "shot": "close-up",
+        "setting": "mirror",
+        "action": "Elias reads the last line; the counter stays still; he exhales and almost laughs",
+        "camera": "slow pull-out",
+        "mood": "warm",
+        "motif": "counter",
+        "figures": 1,
+        "characters": [
+          "elias"
+        ]
+      },
+      "sfx": "silence, then soft swell",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 31,
+      "end": 35,
+      "narration": "Would you still say 'I'm fine'?",
+      "on_screen_text": "WOULD YOU STILL SAY 'I'M FINE'?",
+      "visual": {
+        "shot": "wide",
+        "setting": "empty bathroom, counter hanging in the air",
+        "action": "Elias leaves; his number glows alone in the mirror",
+        "camera": "static",
+        "mood": "mystery",
+        "motif": "counter",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}

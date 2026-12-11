@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>RULE ZERO Studio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--void:#0B0B10;--panel:#15151c;--line:#2a2a33;--bone:#EDE6D6;--dim:#8d8a82;--signal:#E5242B;--teal:#3FA7A3;--amber:#F2A93B}
+*{box-sizing:border-box}body{margin:0;background:var(--void);color:var(--bone);font:14px/1.45 Inter,system-ui,sans-serif}
+header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--line)}
+.mark{width:26px;height:26px;border-radius:50%;border:5px solid var(--signal);border-top-color:transparent;transform:rotate(30deg)}
+h1{font-size:17px;letter-spacing:.12em;margin:0}h1 b{color:var(--signal)}
+nav{display:flex;gap:4px;margin-left:24px}nav button{background:none;border:0;color:var(--dim);padding:8px 12px;cursor:pointer;font:inherit;border-radius:6px}
+nav button.on{background:var(--panel);color:var(--bone)}main{padding:22px;max-width:1300px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.day{margin-bottom:18px}.day h3{margin:0 0 8px;font-size:13px;color:var(--dim);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}.card:hover{border-color:#444}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;background:#22222b;color:var(--dim);margin-right:4px}
+.A{color:var(--teal)}.B{color:var(--amber)}.C{color:var(--signal)}.D{color:#a58cff}
+table{width:100%;border-collapse:collapse}td,th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--dim);font-weight:600;font-size:12px}
+.scene{display:grid;grid-template-columns:70px 1fr 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.small{font-size:12px;color:var(--dim)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}.kpi{background:var(--panel);border-radius:8px;padding:12px}.kpi b{font-size:22px;display:block}
+input,select{background:#0f0f15;border:1px solid var(--line);color:var(--bone);padding:6px 8px;border-radius:6px;font:inherit;width:100%}
+form{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}button.go{background:var(--signal);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;font:inherit}
+.warn{background:#2b1414;border:1px solid #5a2222;padding:8px 12px;border-radius:6px;margin-bottom:12px}video{width:270px;border-radius:8px}
+</style></head><body>
+<header><div class="mark"></div><h1>RULE <b>ZERO</b> STUDIO</h1>
+<nav><button data-v="cal" class="on">Calendar</button><button data-v="concepts">Concepts</button><button data-v="script">Script</button><button data-v="perf">Performance</button></nav>
+<label class="small" style="margin-left:auto"><input type="checkbox" id="mock" style="width:auto"> include MOCK data</label></header>
+<main id="m"></main>
+<script>
+const $=s=>document.querySelector(s), J=u=>fetch(u).then(r=>r.json()), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let view='cal', current='RZ001';
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));render()});
+$('#mock').onchange=render;
+async function render(){({cal,concepts,script,perf})[view]()}
+async function cal(){const c=await J('/api/calendar');let h='';for(let d=1;d<=10;d++){const r=c.filter(x=>x.day==d);
+h+=`<div class="day"><h3>DAY ${d} · ${r[0].date} · ${r[0].phase}</h3><div class="grid">`+r.map(x=>`<div class="card" onclick="open_('${x.concept_id}')">
+<div class="small">${x.time} · ${x.episode_id}${x.flexible?' · flex':''}</div><b>${esc(x.title)}</b><div style="margin-top:6px"><span class="tag ${x.category}">${x.category}</span><span class="tag">${x.hook_type}</span>
+<span class="tag">${x.scripted?'scripted':'needs script'}</span><span class="tag">${x.status}</span></div></div>`).join('')+'</div></div>'}$('#m').innerHTML=h}
+function open_(id){current=id;view='script';document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.v=='script'));render()}
+async function concepts(){const c=(await J('/api/concepts')).sort((a,b)=>b.score.total-a.score.total);
+$('#m').innerHTML=`<table><tr><th>ID</th><th>Score</th><th>Concept</th><th>Breakdown</th><th>Status</th></tr>`+c.map(x=>`<tr><td>${x.id}</td><td><b>${x.score.total}</b>${x.experimental?'<div class="small">experimental</div>':''}</td>
+<td><b>${esc(x.title)}</b> <span class="tag ${x.category}">${x.category}</span><span class="tag">${x.hook_type}</span><div>${esc(x.rule)}</div><div class="small">${esc(x.twist)}</div></td>
+<td class="small">${['hook','curiosity','emotion','originality','visual','shareability','clarity','follow'].map(k=>k+' '+x.score[k]).join(' · ')}<br>${esc(x.score.rationale)}</td>
+<td><select onchange="fetch('/api/concept-status',{method:'POST',body:JSON.stringify({id:'${x.id}',status:this.value})})">${['idea','approved','rejected','produced'].map(s=>`<option ${s==x.status?'selected':''}>${s}</option>`).join('')}</select>
+<div class="small" style="cursor:pointer;margin-top:4px" onclick="open_('${x.id}')">open script →</div></td></tr>`).join('')+'</table>'}
+async function script(){const [d,cal]=await Promise.all([J('/api/script/'+current),J('/api/calendar')]);const s=d.script, ep=cal.find(x=>x.concept_id==current);
+if(!s){$('#m').innerHTML=`<p>No script for ${current} yet. Run <code>python -m rulezero script ${current}</code>.</p>`;return}
+const vid=ep&&ep.video?`<video controls src="/media/${ep.video.split('/output/').pop().replace(/^output\\//,'')}"></video>`:'<p class="small">Not rendered yet: <code>python -m rulezero produce '+current+'</code></p>';
+$('#m').innerHTML=`<div style="display:flex;gap:24px"><div style="flex:1"><h2 style="margin-top:0">${esc(s.title)}</h2><p><b>${esc(s.rule)}</b></p><p class="small">voice: ${s.voice_style} · ${s.duration}s · status: ${s.status}</p>`+
+s.scenes.map((x,i)=>`<div class="scene"><div><b>${x.start}–${x.end}s</b><div class="small">${x.phase}</div></div><div>${esc(x.narration)}${x.on_screen_text?`<div class="tag" style="margin-top:6px;color:var(--signal)">${esc(x.on_screen_text)}</div>`:''}<div class="small">SFX: ${esc(x.sfx)}</div></div>
+<div class="small">${esc(d.prompts[i].image_prompt)}</div></div>`).join('')+`</div><div>${vid}</div></div>`}
+async function perf(){const d=await J('/api/report?mock='+($('#mock').checked?1:0)), r=d.report;
+let h=$('#mock').checked?'<div class="warn">Showing MOCK development data. These numbers are fabricated for testing and are not real performance.</div>':'';
+if(r.note)h+=`<p>${r.note}</p>`;else h+=`<div class="kpis"><div class="kpi"><span class="small">Total views</span><b>${r.total_views.toLocaleString()}</b></div><div class="kpi"><span class="small">New followers</span><b>${r.total_new_followers.toLocaleString()}</b></div>
+<div class="kpi"><span class="small">Best category / hook</span><b>${r.best_category} / ${r.best_hook_type}</b></div><div class="kpi"><span class="small">Best duration</span><b>${r.best_duration_range}</b></div></div>
+<p><b>Best video:</b> ${esc(r.best_video.episode_title)} (${r.best_video.views} views) · <b>Best conversion:</b> ${esc(r.best_follower_conversion.episode_title)} (${r.best_follower_conversion.followers_per_1k}/1k)<br>
+<b>Weakest:</b> ${esc(r.weakest_video.episode_title)} — ${r.weakest_video.possible_causes.map(esc).join(' ')}</p><p class="small">${r.caveat}</p>
+<table><tr><th>Video</th><th>Views</th><th>Watch ratio</th><th>Completion</th><th>Share %</th><th>Eng %</th><th>Followers/1k</th></tr>`+d.rows.map(x=>`<tr><td>${esc(x.episode_title||x.video_id)}</td><td>${x.views}</td><td>${x.watch_ratio??'—'}</td><td>${x.completion_rate??'—'}</td><td>${x.share_rate_pct}</td><td>${x.engagement_rate_pct}</td><td>${x.followers_per_1k}</td></tr>`).join('')+'</table>';
+h+=`<h3>Recommended next 4</h3>`+d.recommend.map(x=>`<div class="card" style="margin-bottom:6px" onclick="open_('${x.id}')"><b>${x.id} ${esc(x.title)}</b> <span class="small">${x.why.join(' · ')}</span></div>`).join('');
+h+=`<h3>Record real performance</h3><form id="f">${['video_id','concept_id','episode_title','category','hook_type','duration','published_at','views','likes','comments','shares','avg_watch_time','completion_rate','profile_visits','new_followers'].map(k=>`<input name="${k}" placeholder="${k}">`).join('')}<button class="go">Save</button></form>`;
+$('#m').innerHTML=h;$('#f').onsubmit=async e=>{e.preventDefault();const b=Object.fromEntries(new FormData(e.target));b.platform='tiktok';await fetch('/api/performance',{method:'POST',body:JSON.stringify(b)});perf()}}
+render();
+</script></body></html>

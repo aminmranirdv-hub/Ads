@@ -1,0 +1,143 @@
+{
+  "concept_id": "RZ014",
+  "title": "Say My Name",
+  "rule": "If nobody says your name for seven days, you disappear.",
+  "category": "A",
+  "hook_type": "emotional",
+  "duration": 35,
+  "voice_style": "emotional",
+  "characters": [
+    "oskar",
+    "captain"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "If nobody says your name for seven days, you disappear.",
+      "on_screen_text": "7 DAYS WITHOUT YOUR NAME",
+      "visual": {
+        "shot": "close-up",
+        "setting": "dim flat",
+        "action": "an old man's hand flickers translucent",
+        "camera": "slow push-in",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "oskar"
+        ]
+      },
+      "sfx": "low impact hit",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 9,
+      "narration": "Oskar has no family. No friends. No phone. Somehow, he's survived forty years.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "medium wide",
+        "setting": "cluttered one-room flat, green lamp",
+        "action": "Oskar making tea for one; a calendar with no circled dates",
+        "camera": "static",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "oskar"
+        ]
+      },
+      "sfx": "kettle, clock tick",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 9,
+      "end": 15,
+      "narration": "Every morning at seven, Captain says it. 'Oskar.' That's the whole conversation.",
+      "on_screen_text": "'OSKAR.'",
+      "visual": {
+        "shot": "close-up",
+        "setting": "brass birdcage by the window",
+        "action": "the grey parrot tilts its head and squawks his name",
+        "camera": "locked",
+        "mood": "warm",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "captain"
+        ]
+      },
+      "sfx": "parrot call",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 15,
+      "end": 23,
+      "narration": "Today, Captain is sick. Day one, silent. Day four, Oskar's hands go clear. Day six, he can see the floor through his feet.",
+      "on_screen_text": "DAY 6",
+      "visual": {
+        "shot": "medium shot",
+        "setting": "flat at night",
+        "action": "Oskar sitting by the cage, his body fading to transparency",
+        "camera": "slow pull-out",
+        "mood": "dread",
+        "motif": "clock",
+        "figures": 1,
+        "characters": [
+          "oskar",
+          "captain"
+        ]
+      },
+      "sfx": "heartbeat slowing",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 23,
+      "end": 32,
+      "narration": "On the seventh morning there's a knock. The girl from downstairs: 'Mr. Oskar? Your bird used to wake me up. Is he okay?'",
+      "on_screen_text": "'MR. OSKAR?'",
+      "visual": {
+        "shot": "two-shot through doorway",
+        "setting": "stairwell, morning light",
+        "action": "a young neighbour at the door; Oskar solidifies as she says his name",
+        "camera": "slow push-in",
+        "mood": "warm",
+        "motif": "",
+        "figures": 2,
+        "characters": [
+          "oskar"
+        ]
+      },
+      "sfx": "door knock, warm swell",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 32,
+      "end": 35,
+      "narration": "Who says your name every day?",
+      "on_screen_text": "WHO SAYS YOUR NAME EVERY DAY?",
+      "visual": {
+        "shot": "wide",
+        "setting": "window",
+        "action": "Captain on the cage, feathers ruffled but alive",
+        "camera": "static",
+        "mood": "warm",
+        "motif": "",
+        "figures": 0,
+        "characters": [
+          "captain"
+        ]
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}
