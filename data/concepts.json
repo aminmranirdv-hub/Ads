@@ -1043,5 +1043,31 @@
       "mara"
     ],
     "experimental": false
+  },
+  {
+    "id": "RZ041",
+    "category": "C",
+    "hook_type": "moral",
+    "title": "The 60-Second Choice",
+    "rule": "At midnight, everyone has 60 seconds to choose one person to forget.",
+    "logline": "Daniel can't choose between his mother, his best friend and the woman he loves.",
+    "twist": "He selects no one \u2014 and the next morning nobody remembers he exists.",
+    "question": "Would you choose someone\u2026 or risk being forgotten?",
+    "scores": {
+      "hook": 19,
+      "curiosity": 15,
+      "emotion": 14,
+      "originality": 12,
+      "visual": 9,
+      "shareability": 10,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "memory",
+      "countdown",
+      "owner-written"
+    ],
+    "experimental": false
   }
 ]

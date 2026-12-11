@@ -94,6 +94,9 @@ def retime_to_voice(script: dict, audio: Path, lead: float = 0.15, tail: float =
         cands = [g for g, _ in found if not bounds or g > bounds[-1] + 0.8]
         g = min(cands, key=lambda x: abs(x - target)) if cands else target
         bounds.append(round((g if abs(g - target) < 2.0 else target) + lead, 2))
+    manual = audio.with_suffix(".bounds.json")  # optional exact cut points (e.g. from TTS word timestamps)
+    if manual.exists():
+        bounds = [round(b + lead, 2) for b in json.loads(manual.read_text())]
     edges = [0.0] + bounds + [round(total + lead + tail, 2)]
     for sc, a, b in zip(s["scenes"], edges, edges[1:]):
         sc["start"], sc["end"] = a, b

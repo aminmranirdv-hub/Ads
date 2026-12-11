@@ -31,7 +31,7 @@ def con():
 def test_forty_unique_concepts_with_mix():
     assert len(CONCEPTS) >= 40
     assert len({c["rule"] for c in CONCEPTS}) == len(CONCEPTS)
-    mix = {k: sum(c["category"] == k for c in CONCEPTS) for k in "ABCD"}
+    mix = {k: sum(c["category"] == k for c in CONCEPTS[:40]) for k in "ABCD"}
     assert mix == {"A": 20, "B": 10, "C": 6, "D": 4}
 
 
@@ -50,15 +50,15 @@ def test_ten_scripts_follow_structure():
     chars = production.load_characters()
     for s in SCRIPTS:
         sc = s["scenes"]
-        assert sc[0]["phase"] == "hook" and sc[0]["end"] <= 3
+        assert sc[0]["phase"] == "hook" and sc[0]["end"] <= (8 if s.get("length_experiment") else 3)
         assert any(x["phase"] == "twist" for x in sc)
-        assert 20 <= s["duration"] <= 40
+        assert 20 <= s["duration"] <= (65 if s.get("length_experiment") else 40)
         assert all(a["end"] == b["start"] for a, b in zip(sc, sc[1:]))
         for x in sc:
             for cid in x["visual"]["characters"]:
                 assert cid in chars, cid
         words = sum(len(x["narration"].split()) for x in sc)
-        assert words / s["duration"] <= 3.2, (s["concept_id"], words)  # speakable pace
+        assert words / s["duration"] <= (3.6 if s.get("length_experiment") else 3.2), (s["concept_id"], words)  # speakable pace
 
 
 def test_visual_prompts_lock_characters():

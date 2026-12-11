@@ -117,7 +117,7 @@ def publishing_metadata(script: dict, concept: dict | None = None, episode_no: i
     q = script["scenes"][-1]["narration"] if script["scenes"][-1]["phase"] == "question" else concept.get("question", "")
     tags = ["#rulezero", "#fiction"] + CATEGORY_HASHTAGS.get(script["category"], []) + ["#storytime", "#aiart"]
     title = f"RULE ZERO #{episode_no:02d} — {script['title']}" if episode_no else f"RULE ZERO — {script['title']}"
-    caption = f"{script['rule']} {q} 🔴 Fictional story."
+    caption = script.get("caption_override") or f"{script['rule']} {q} 🔴 Fictional story."
     return {
         "episode_title": title, "caption": caption, "hashtags": tags,
         "tiktok": {"caption": f"{caption} {' '.join(tags)}"[:2200], "ai_generated_content_label": True,
