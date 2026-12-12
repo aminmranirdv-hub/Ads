@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #10","theme":"space","cover":"Part 2: the nearest star","title":"If Earth were a marble, how far is the nearest star?",
+"scenes":[
+{"say":"Part two. Earth is a marble, one point three centimeters wide.","big":"1.3 cm","sub":"Earth, as a marble","visual":"planets","objs":[["Earth",1,[50,120,230],"earth"]]},
+{"say":"The Sun is a big glowing ball, about one hundred fifty meters away.","big":"~150 m","count":true,"sub":"From part one","visual":"distance"},
+{"say":"So where is the nearest star, Proxima Centauri?","big":"Next star?","sub":"4.24 light years away","visual":"fakeout"},
+{"say":"About forty one thousand kilometers away. Farther than once around the entire Earth.","big":"~41,000 km","count":true,"sub":"Earth's circumference: 40,075 km"},
+{"say":"One marble, and the next star is a lap around the planet. Follow for more.","big":"Zoom out","sub":"Space is mostly empty"}]}
