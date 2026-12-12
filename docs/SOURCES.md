@@ -100,3 +100,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - Gad Elmaleh « maman au Palais de Monaco » nPmc5tpVPZE used 2026-12-11 (0:00-1:25 approx).
 - Florence Foresti « Mère de famille nombreuse » 57W_nTMKzwM used 2026-12-11 (0-6s, 17-27s, 35-97s; skipped israélo-palestinien line). Rest of video (garçons/filles) unused.
 - Malik Bentalha @ Montreux O5hbEsxbaV8 (2012 stand-up, 11 min): scanned 2026-12-12, NOT published (low-res, cuts between wide/close shots, rest is Maghreb/religion-themed). Only usable bit: 'C'est pas sorcier' 7:47-8:51 (draft in projects/daily/2026-12-12/01_malik).
+- 2026-12-12 PHOTO posts (owner idea: 'il y a des amoureux de <nom> ?'): Gad, Foresti, Jamel (frame from Lamentin extrait Wx9NBCiYCNQ). Facebook only. Owner asked to take a Google photo: Wikimedia API rate-limited (429) from this container, so used video frames.
