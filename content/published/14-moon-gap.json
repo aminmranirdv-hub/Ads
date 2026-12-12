@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #7","theme":"space","cover":"How far is the Moon, really?","title":"Every planet fits between Earth and the Moon",
+"scenes":[
+{"say":"The Moon is about three hundred eighty four thousand kilometers away.","big":"384,400 km","count":true,"sub":"Average Earth to Moon distance","visual":"distance"},
+{"say":"That sounds close. It is not.","big":"Close?","sub":"Let's check","visual":"fakeout"},
+{"say":"Line up Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune side by side.","big":"7 planets","sub":"Average diameters, edge to edge","visual":"planets","objs":[["Jupiter",11.2,[210,160,110],"jupiter"],["Saturn",9.4,[230,200,140],"saturn"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"Together they span about three hundred eighty thousand kilometers.","big":"~380,000 km","count":true,"sub":"They fit, barely"},
+{"say":"Every planet in the solar system fits in the gap. Zoom out.","big":"All of them","sub":"With a few thousand km to spare"}]}

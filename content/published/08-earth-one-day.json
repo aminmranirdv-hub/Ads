@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TIME MACHINE #2","theme":"time","cover":"Earth's history in 24 hours","title":"If Earth's history were one day, humans arrive at...",
+"scenes":[
+{"say":"Squeeze all four and a half billion years of Earth's history into one day.","big":"24 hours","sub":"4.54 billion years = 1 day","visual":"clock","speed":1},
+{"say":"The first life appears before four in the morning.","big":"~3:55 AM","sub":"About 3.8 billion years ago","visual":"clock","speed":3},
+{"say":"The dinosaurs die out at twenty to midnight.","big":"11:39 PM","sub":"66 million years ago","visual":"clock","speed":6},
+{"say":"So when do humans show up? An hour before midnight? Ten minutes?","big":"When?","sub":"Homo sapiens","visual":"fakeout"},
+{"say":"Less than six seconds before midnight. And all of written history fits in the last tenth of a second.","big":"23:59:54","sub":"Humans: ~300,000 years. Writing: ~5,200 years"}]}

@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #9","theme":"space","cover":"If Earth were a marble...","title":"If Earth were a marble, where would the Sun be?",
+"scenes":[
+{"say":"Shrink Earth down to a marble, about one point three centimeters wide.","big":"1.3 cm","sub":"Earth, as a marble","visual":"planets","objs":[["Earth",1,[50,120,230],"earth"]]},
+{"say":"The Moon is a peppercorn, about forty centimeters away.","big":"~40 cm","count":true,"sub":"Earth to Moon, scaled down","visual":"distance"},
+{"say":"Now, the Sun. How big? How far?","big":"The Sun?","sub":"Take a guess","visual":"fakeout"},
+{"say":"A glowing ball one point four meters wide, taller than most kids.","big":"1.4 m","sub":"109 times wider than Earth","visual":"planets","objs":[["Sun",109,[255,170,30],"sun"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"And it sits about one hundred fifty meters away. Follow for part two: the nearest star.","big":"~150 m","count":true,"sub":"Sun to Earth, scaled down"}]}
