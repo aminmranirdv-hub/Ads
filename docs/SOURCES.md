@@ -103,3 +103,5 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - 2026-12-12 PHOTO posts (owner idea: 'il y a des amoureux de <nom> ?'): Gad + Foresti published. Jamel draft aaa1f3c2 NOT published (publish was denied by the user, 2026-12-12); frame from Lamentin extrait Wx9NBCiYCNQ. Facebook only. Owner asked to take a Google photo: Wikimedia API rate-limited (429) from this container, so used video frames.
 - Gad vacances sLU3YHpWGlw = 23 s vertical short, too short (<45 s): skipped 2026-12-13. gC_E4rGJaqo and jpRVl292pzQ are no longer importable (private/deleted).
 - Ahmed Sylla « Origami » zBPeosW5Y7c (M6, 1080p, 5:25) imported 2026-12-13; Alban Ivanov aLWThJDUZUk (2018, wide+crowd, watermark) rejected.
+
+- Ahmed Sylla Origami `zBPeosW5Y7c` publié 2026-12-13 (Covid/PQ/Nous sommes en guerre, cues 39-83). Reste: Joe Biden 3:18-4:30, Macron 0:00-0:37.

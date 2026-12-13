@@ -1172,5 +1172,18 @@
    "facebook"
   ],
   "uploadId": null
+ },
+ {
+  "date": "2026-12-13",
+  "project": "01_sylla_origami",
+  "postId": "d424db52-6bb8-47a3-9eb6-934dffea32d4",
+  "publishAt": "2026-12-13T07:00:00Z",
+  "hook": "Sylla: Nous sommes en guerre",
+  "platforms": [
+   "tiktok",
+   "facebook",
+   "youtube(draft, 08:10Z)"
+  ],
+  "uploadId": "5c81fd40-bc40-42f1-ac2b-6160f14c22a6"
  }
 ]

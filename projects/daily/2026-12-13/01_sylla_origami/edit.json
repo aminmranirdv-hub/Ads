@@ -1,0 +1,95 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.28,
+      "x1": 0.68,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-13_01_sylla_origami",
+  "comedian": "Ahmed Sylla",
+  "source": {
+    "file": "source.mp4",
+    "title": "Ahmed Sylla - Origami",
+    "url": "https://www.youtube.com/watch?v=zBPeosW5Y7c",
+    "channel": "M6"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "guerre",
+    "Covid",
+    "Macron"
+  ],
+  "publishing": {
+    "hooks": [
+      "« Nous sommes en guerre » 😂"
+    ],
+    "youtube_title": "Ahmed Sylla : « Nous sommes en guerre » 😂 #shorts",
+    "caption": "nous sommes en guerre 😂 #ahmedsylla #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 77.47,
+      "out": 87.53
+    },
+    {
+      "in": 125.23,
+      "out": 132.22
+    },
+    {
+      "in": 132.83,
+      "out": 139.77
+    },
+    {
+      "in": 141.14,
+      "out": 149.73
+    },
+    {
+      "in": 150.25,
+      "out": 158.75
+    },
+    {
+      "in": 166.69,
+      "out": 174.42
+    },
+    {
+      "in": 176.58,
+      "out": 193.08
+    }
+  ],
+  "zooms": [
+    {
+      "at": 31.02,
+      "dur": 2.0,
+      "scale": 1.1
+    },
+    {
+      "at": 42.16,
+      "dur": 2.0,
+      "scale": 1.12
+    }
+  ],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Ahmed Sylla : « Nous sommes en guerre » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
