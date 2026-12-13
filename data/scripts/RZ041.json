@@ -1,0 +1,157 @@
+{
+  "concept_id": "RZ041",
+  "title": "The 60-Second Choice",
+  "rule": "At midnight, everyone has 60 seconds to choose one person to forget.",
+  "category": "C",
+  "hook_type": "moral",
+  "voice_style": "calm",
+  "characters": [
+    "daniel_k"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 7.3,
+      "narration": "Imagine waking up tomorrow\u2026 and discovering that everyone on Earth has forgotten one person.",
+      "on_screen_text": "EVERYONE RECEIVED THE SAME MESSAGE.",
+      "visual": {
+        "shot": "wide",
+        "setting": "neon city at midnight",
+        "action": "crowds look down at glowing phones at once",
+        "camera": "slow push-in",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low impact hit, city hum"
+    },
+    {
+      "n": 2,
+      "phase": "conflict",
+      "start": 7.3,
+      "end": 20.1,
+      "narration": "At midnight, every phone receives the same notification: \"You have sixty seconds to choose someone to forget.\" \"If you don't choose\u2026 someone will choose for you.\"",
+      "on_screen_text": "CHOOSE ONE PERSON TO FORGET.",
+      "visual": {
+        "shot": "close-up",
+        "setting": "dark bedroom",
+        "action": "phone shows a red 60-second countdown",
+        "camera": "locked",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "notification chime, ticking"
+    },
+    {
+      "n": 3,
+      "phase": "escalation",
+      "start": 20.1,
+      "end": 28.3,
+      "narration": "Daniel looked at his mother. His best friend. The woman he loved. He couldn't choose.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "medium close-up",
+        "setting": "dark apartment, three photos on the wall",
+        "action": "Daniel torn, staring at his phone",
+        "camera": "slow push-in",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "daniel_k"
+        ]
+      },
+      "sfx": "heartbeat"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 28.3,
+      "end": 33.05,
+      "narration": "Five seconds left. Four\u2026 Three\u2026",
+      "on_screen_text": "5\u2026 4\u2026 3\u2026",
+      "visual": {
+        "shot": "wide",
+        "setting": "neon street, giant glowing clock portal",
+        "action": "a man walks toward a vast clock",
+        "camera": "slow push-in",
+        "mood": "urgent",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "ticks accelerate"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 33.05,
+      "end": 45.15,
+      "narration": "He closed his eyes. And selected no one. The screen went black. Then one final message appeared: \"Choice accepted.\"",
+      "on_screen_text": "CHOICE ACCEPTED.",
+      "visual": {
+        "shot": "close-up",
+        "setting": "darkness",
+        "action": "Daniel presses the button, eyes closed; screen goes black",
+        "camera": "static",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "daniel_k"
+        ]
+      },
+      "sfx": "silence, then a single low tone"
+    },
+    {
+      "n": 6,
+      "phase": "twist",
+      "start": 45.15,
+      "end": 51.6,
+      "narration": "The next morning, Daniel woke up\u2026 and nobody remembered he existed.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "extreme wide",
+        "setting": "foggy city morning",
+        "action": "Daniel walks unseen through a crowd",
+        "camera": "slow pull-out",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "daniel_k"
+        ]
+      },
+      "sfx": "distant city, wind"
+    },
+    {
+      "n": 7,
+      "phase": "question",
+      "start": 51.6,
+      "end": 58.2,
+      "narration": "Rule Zero. Would you choose someone\u2026 or risk being forgotten?",
+      "on_screen_text": "WOULD YOU SURVIVE?",
+      "visual": {
+        "shot": "wide",
+        "setting": "void with a red ring of fire",
+        "action": "a hooded figure stands inside a burning red ring",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting"
+    }
+  ],
+  "duration": 58.2,
+  "status": "scripted",
+  "cover_text": "THE 60-SECOND CHOICE",
+  "caption_override": "You have 60 seconds.\n\nWho would you choose? \ud83d\udc41\ufe0f\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story.",
+  "length_experiment": true
+}

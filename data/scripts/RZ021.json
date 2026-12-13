@@ -1,0 +1,137 @@
+{
+  "concept_id": "RZ021",
+  "title": "Four Words From the Future",
+  "rule": "Everyone receives one message from their future self. It's only four words.",
+  "category": "B",
+  "hook_type": "curiosity",
+  "duration": 35,
+  "voice_style": "calm",
+  "characters": [
+    "daniel"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "At 25, everyone gets one message from their future self. Four words.",
+      "on_screen_text": "4 WORDS FROM THE FUTURE",
+      "visual": {
+        "shot": "extreme close-up",
+        "setting": "dark bedroom",
+        "action": "a phone screen lights up: 'Message from: You (2036)'",
+        "camera": "locked",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "notification chime, low hit",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 8,
+      "narration": "Daniel's message says: 'Don't answer her call.'",
+      "on_screen_text": "'DON'T ANSWER HER CALL.'",
+      "visual": {
+        "shot": "close-up",
+        "setting": "bedroom, blue phone glow",
+        "action": "Daniel reading, confused",
+        "camera": "slow push-in",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "daniel"
+        ]
+      },
+      "sfx": "room tone",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 8,
+      "end": 15,
+      "narration": "That night, his mother calls. Twice. Three times. He stares at the screen. He listens to his future self.",
+      "on_screen_text": "MUM \u2014 3 MISSED CALLS",
+      "visual": {
+        "shot": "insert + medium",
+        "setting": "bedroom",
+        "action": "the phone vibrating on the bed; Daniel's hand hovering, then pulling back",
+        "camera": "handheld",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "daniel"
+        ]
+      },
+      "sfx": "vibration buzz, heartbeat",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 15,
+      "end": 21,
+      "narration": "In the morning, the hospital calls instead.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "wide",
+        "setting": "hospital corridor, dawn",
+        "action": "Daniel sliding down a wall, phone loose in his hand",
+        "camera": "slow pull-out",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "daniel"
+        ]
+      },
+      "sfx": "distant monitor beep",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 21,
+      "end": 31,
+      "narration": "Ten years later, it's his turn to send the message. He finally understands. He never listens to advice. He types: 'Don't answer her call.' Because it was always meant to make him pick up.",
+      "on_screen_text": "SEND?",
+      "visual": {
+        "shot": "close-up",
+        "setting": "same bedroom, ten years older",
+        "action": "older Daniel, greying temples, thumb over 'send'",
+        "camera": "slow push-in",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "daniel"
+        ]
+      },
+      "sfx": "single piano note",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 31,
+      "end": 35,
+      "narration": "What four words would you send?",
+      "on_screen_text": "WHAT 4 WORDS WOULD YOU SEND?",
+      "visual": {
+        "shot": "extreme close-up",
+        "setting": "phone screen",
+        "action": "cursor blinking",
+        "camera": "locked",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}
