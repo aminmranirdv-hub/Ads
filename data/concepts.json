@@ -1120,5 +1120,31 @@
       "owner-written"
     ],
     "experimental": false
+  },
+  {
+    "id": "RZ044",
+    "category": "C",
+    "hook_type": "mystery",
+    "title": "The 10th Door",
+    "rule": "Every night at 3 AM, ten doors appear. Open only nine. Never open the tenth.",
+    "logline": "Noah opens the doors one by one and hears his own voice.",
+    "twist": "The tenth door is not trying to get in. It is trying to get out.",
+    "question": "Would you open the tenth door?",
+    "scores": {
+      "hook": 19,
+      "curiosity": 15,
+      "emotion": 12,
+      "originality": 13,
+      "visual": 10,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "doors",
+      "doppelganger",
+      "owner-written"
+    ],
+    "experimental": false
   }
 ]

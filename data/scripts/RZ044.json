@@ -1,0 +1,130 @@
+{
+  "concept_id": "RZ044",
+  "title": "The 10th Door",
+  "rule": "Every night at 3 AM, ten doors appear. Open only nine. Never open the tenth.",
+  "category": "C",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [],
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 6,
+      "narration": "At exactly 3 AM, ten doors appeared inside every house on Earth.",
+      "on_screen_text": "AT 3 AM, TEN DOORS APPEARED.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment hallway, 3 AM",
+        "action": "ten doors in a hallway",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low rumble, distant clock chime"
+    },
+    {
+      "n": 2,
+      "phase": "conflict",
+      "start": 6,
+      "end": 12,
+      "narration": "Nine doors were safe. The tenth door had one warning: Do not open.",
+      "on_screen_text": "NINE ARE SAFE. ONE IS NOT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment hallway, 3 AM",
+        "action": "red DO NOT OPEN sign",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "drone"
+    },
+    {
+      "n": 3,
+      "phase": "escalation",
+      "start": 12,
+      "end": 20,
+      "narration": "A man named Noah woke up to find ten doors in his apartment. He opened the first. Nothing. The second. Nothing.",
+      "on_screen_text": "NOTHING. NOTHING. NOTHING.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment hallway, 3 AM",
+        "action": "Noah opens empty doors",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "door creaks"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 20,
+      "end": 25,
+      "narration": "The third... He heard his own voice whispering from the other side.",
+      "on_screen_text": "\"NOAH...?\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment hallway, 3 AM",
+        "action": "Noah frozen at a door",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "distorted whisper"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 25,
+      "end": 32,
+      "narration": "He ran to the ninth door. Behind it was his bedroom. But he was still standing in the hallway.",
+      "on_screen_text": "HE WAS ALREADY INSIDE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment hallway, 3 AM",
+        "action": "Noah sees his double",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "musical rise, then silence"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 32,
+      "end": 50,
+      "narration": "Then the tenth door began to knock. Three slow knocks. A voice whispered: \"Noah... please let me out.\" He stepped closer. And suddenly, he heard his own voice from behind him: \"Don't open it. I'm still inside.\" Rule Zero. Would you open the tenth door?",
+      "on_screen_text": "\"DON'T OPEN IT. I'M STILL INSIDE.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment hallway, 3 AM",
+        "action": "silhouette behind frosted glass",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "three heavy knocks, silence"
+    }
+  ],
+  "duration": 50,
+  "status": "scripted",
+  "cover_text": "NEVER OPEN THE 10TH DOOR",
+  "caption_override": "At 3 AM, ten doors appeared. 🚪\n\nWould you open the tenth door?\n\nWelcome to RULE ZERO. Every world has one impossible rule. 🔴 Fictional story.",
+  "length_experiment": true
+}
