@@ -1,0 +1,86 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.28,
+      "x1": 0.68,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-13_02_sylla_biden",
+  "comedian": "Ahmed Sylla",
+  "source": {
+    "file": "source.mp4",
+    "title": "Ahmed Sylla - Origami",
+    "url": "https://www.youtube.com/watch?v=zBPeosW5Y7c",
+    "channel": "M6"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "Badoit",
+    "iPhone",
+    "faucheuse"
+  ],
+  "publishing": {
+    "hooks": [
+      "Joe Biden, c'est Joe Badoit 😂"
+    ],
+    "youtube_title": "Ahmed Sylla : « Joe Badoit » 😂 #shorts",
+    "caption": "c'est plus joe biden c'est joe badoit 😂 #ahmedsylla #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 198.26,
+      "out": 220.43
+    },
+    {
+      "in": 220.83,
+      "out": 224.07
+    },
+    {
+      "in": 224.49,
+      "out": 229.25
+    },
+    {
+      "in": 229.51,
+      "out": 233.45
+    },
+    {
+      "in": 234.53,
+      "out": 252.97
+    },
+    {
+      "in": 253.95,
+      "out": 257.66
+    }
+  ],
+  "zooms": [
+    {
+      "at": 23.97,
+      "dur": 2.0,
+      "scale": 1.12
+    }
+  ],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Joe Biden, c'est Joe Badoit 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

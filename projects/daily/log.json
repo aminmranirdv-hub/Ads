@@ -1185,5 +1185,17 @@
    "youtube(draft, 08:10Z)"
   ],
   "uploadId": "5c81fd40-bc40-42f1-ac2b-6160f14c22a6"
+ },
+ {
+  "date": "2026-12-13",
+  "project": "02_sylla_biden",
+  "postId": "facaeb0c-54ea-4ff9-902c-f9e660d1f5a2",
+  "publishAt": "2026-12-13T17:00:00Z",
+  "hook": "Sylla: Joe Badoit",
+  "platforms": [
+   "tiktok",
+   "facebook"
+  ],
+  "uploadId": "e25793ec-8552-4564-a226-26469eee03f7"
  }
 ]

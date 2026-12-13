@@ -1,0 +1,136 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   89,
+   115
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Joe Biden, c'est Joe Badoit 😂",
+ "highlight_words": [
+  "Badoit",
+  "iPhone",
+  "faucheuse"
+ ],
+ "cues": {
+  "89": [
+   "On a le président le plus jeune qu'on ait",
+   "We have the youngest president we've ever had."
+  ],
+  "90": [
+   "jamais eu. On n'a jamais eu un président",
+   "We've never had a president"
+  ],
+  "91": [
+   "aussi jeune.",
+   "this young."
+  ],
+  "92": [
+   "Jamais. Je veux dire, quand tu vois Joe",
+   "Never. I mean, when you see Joe"
+  ],
+  "93": [
+   "Biden aux Etats-Unis...",
+   "Biden in the United States..."
+  ],
+  "94": [
+   "Non, non, nous, franchement, ça va, on est",
+   "No, no, honestly, we're fine, we've"
+  ],
+  "95": [
+   "là, tu vois. On a le temps de l'organiser",
+   "got time to organize"
+  ],
+  "96": [
+   "les obsèques.",
+   "the funeral."
+  ],
+  "97": [
+   "Non, il est...",
+   "No, he's..."
+  ],
+  "98": [
+   "Joe Biden, il est au-delà de vieux.",
+   "Joe Biden is beyond old."
+  ],
+  "99": [
+   "Il a dépassé le stade de vieux.",
+   "He's past the old stage."
+  ],
+  "100": [
+   "Il est plus...",
+   "He's more..."
+  ],
+  "101": [
+   "Il est liquide.",
+   "He's liquid."
+  ],
+  "102": [
+   "C'est plus Joe Biden, c'est Joe Badoit.",
+   "It's not Joe Biden, it's Joe Badoit."
+  ],
+  "103": [
+   "Il est au-delà de vieux.",
+   "He's beyond old."
+  ],
+  "104": [
+   "On dirait un iPhone avec 1 % de batterie.",
+   "He's like an iPhone at 1% battery."
+  ],
+  "105": [
+   "Il reçoit une notif, il clame, c'est fini.",
+   "He gets a notification, he swoons, it's over."
+  ],
+  "106": [
+   "Même comme elle s'appelle la faucheuse,",
+   "Even the Reaper, you know the Reaper,"
+  ],
+  "107": [
+   "vous connaissez la faucheuse, c'est la",
+   "she's death's art director,"
+  ],
+  "108": [
+   "directrice artistique de la mort, c'est",
+   "she's the one who says you're dead,"
+  ],
+  "109": [
+   "elle qui dit toi t'es mort, toi t'es pas",
+   "you're not, we'll see later."
+  ],
+  "110": [
+   "mort, on verra plus tard.",
+   "Even she can't take Joe Biden anymore,"
+  ],
+  "111": [
+   "Même elle, elle n'en peut plus de Joe",
+   "Even she can't take Joe"
+  ],
+  "112": [
+   "Biden, quand elle arrive devant Joe pour",
+   "when she comes to get Joe,"
+  ],
+  "113": [
+   "venir le chercher, elle n'en peut plus.",
+   "she's had enough."
+  ],
+  "114": [
+   "Bon allez Joe, on y va,",
+   "\"Come on Joe, let's go,"
+  ],
+  "115": [
+   "il faut que j'ai récupéré Drucker.",
+   "I have to pick up Drucker.\""
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "Badoit",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.12
+  }
+ ]
+}
