@@ -44,7 +44,7 @@ def end_card(out: Path, seconds: float = 1.5):
     still = config.BRAND_DIR / "end_card.png"
     logo = config.BRAND_DIR / "logo.png"
     if still.exists():
-        _run(["ffmpeg", "-y", "-loop", "1", "-i", str(still), "-vf", f"scale={W}:{H},fade=t=in:d=0.25,format=yuv420p",
+        _run(["ffmpeg", "-y", "-loop", "1", "-i", str(still), "-vf", f"scale={W*2}:{H*2},zoompan=z='min(1+0.0025*on,1.12)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={config.settings.fps},fade=t=in:d=0.2,format=yuv420p",
               "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-r", str(config.settings.fps), str(out)])
     elif logo.exists():
         _run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"color=c=0x0B0B10:s={W}x{H}:d={seconds}", "-i", str(logo),
@@ -133,7 +133,7 @@ def assemble(script: dict, out_dir: Path, concept: dict | None = None, episode_n
         log["scenes"].append({"scene": sc["n"], "source": kind})
         clips.append(clip)
     card = work / "end_card.mp4"
-    end_card(card, 2.0)
+    end_card(card, 1.5)
     clips.append(card)
 
     lst = work / "concat.txt"
