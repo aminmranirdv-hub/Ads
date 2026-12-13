@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE = os.path.join(HERE, "voices", "en_US-ryan-high.onnx")
-VOICES = {"space":"en_US-ryan-high","ocean":"en_GB-alan-medium","time":"en_US-lessac-high","money":"en_US-amy-medium"}
+VOICES = {"space":"en_US-ryan-high","ocean":"en_GB-alan-medium","time":"en_US-ryan-high","money":"en_US-amy-medium"}
 FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 _fc = {}
 def F(s):
