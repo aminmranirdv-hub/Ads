@@ -1094,5 +1094,31 @@
       "owner-written"
     ],
     "experimental": false
+  },
+  {
+    "id": "RZ043",
+    "category": "A",
+    "hook_type": "twist",
+    "title": "The Erasing Photograph",
+    "rule": "Every photograph slowly erases one person from reality.",
+    "logline": "Alex sees his sister vanishing from a family photo.",
+    "twist": "He is already disappearing from every photograph himself.",
+    "question": "Would you destroy every photograph to save the people you love?",
+    "scores": {
+      "hook": 19,
+      "curiosity": 15,
+      "emotion": 14,
+      "originality": 13,
+      "visual": 10,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "memory",
+      "photographs",
+      "owner-written"
+    ],
+    "experimental": false
   }
 ]
