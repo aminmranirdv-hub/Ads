@@ -1,0 +1,68 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.22,
+      "x1": 0.78,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-14_02_malik_college",
+  "comedian": "Malik Bentalha",
+  "source": {
+    "file": "source.mp4",
+    "title": "Malik Bentalha - Le collège - Jamel Comedy Club (2012)",
+    "url": "https://www.youtube.com/watch?v=yqI5hfBExw8",
+    "channel": "Jamel Comedy Club"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "techno",
+    "soudure",
+    "Aurélien"
+  ],
+  "publishing": {
+    "hooks": [
+      "Au collège, la techno 😂"
+    ],
+    "youtube_title": "Malik Bentalha : la techno au collège 😂 #shorts",
+    "caption": "la techno au collège c'était quoi ce délire 😂 #malikbentalha #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 19.61,
+      "out": 46.9
+    },
+    {
+      "in": 54.95,
+      "out": 78.61
+    },
+    {
+      "in": 200.61,
+      "out": 225.12
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Au collège, la techno 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

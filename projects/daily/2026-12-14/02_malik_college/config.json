@@ -1,0 +1,195 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   12,
+   27
+  ],
+  [
+   33,
+   47
+  ],
+  [
+   130,
+   140
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Au collège, la techno 😂",
+ "highlight_words": [
+  "techno",
+  "soudure",
+  "Aurélien"
+ ],
+ "cues": {
+  "12": [
+   "voilà de toute façon j'ai pas trop la cote",
+   "Anyway, I've never been lucky"
+  ],
+  "13": [
+   "avec les filles déjà depuis mon époque",
+   "with girls, since my school days,"
+  ],
+  "14": [
+   "scolaire à l'école j'ai pas trop la cote",
+   "at school I've never been lucky"
+  ],
+  "15": [
+   "avec les filles un de mes meilleurs",
+   "with girls. One of my best"
+  ],
+  "16": [
+   "souvenirs à l'école moi c'est une matière",
+   "school memories is a subject:"
+  ],
+  "17": [
+   "la techno",
+   "tech class."
+  ],
+  "18": [
+   "EMT pour les plus anciens on faisait des",
+   "For the old-timers, we made"
+  ],
+  "19": [
+   "porte-clés lumineux",
+   "light-up keychains."
+  ],
+  "20": [
+   "de la soudure",
+   "Soldering."
+  ],
+  "21": [
+   "Je sais pas pourquoi on faisait ça.",
+   "I don't know why we did that."
+  ],
+  "22": [
+   "On était des enfants bordel, pourquoi on",
+   "We were kids, damn, why did we"
+  ],
+  "23": [
+   "faisait ça ? Des fois, je demandais à mon",
+   "do that? Sometimes I'd ask my tech"
+  ],
+  "24": [
+   "prof de techno, je t'allais, mais",
+   "teacher: sir,"
+  ],
+  "25": [
+   "monsieur, pourquoi on fait tout ça ?",
+   "why are we doing all this?"
+  ],
+  "26": [
+   "Il me disait, Malik, s'il te plaît,",
+   "He'd say: Malik, please,"
+  ],
+  "27": [
+   "respecte-moi !",
+   "respect me!"
+  ],
+  "33": [
+   "Pour moi, la matière techno a été faite",
+   "For me, tech class was invented"
+  ],
+  "34": [
+   "juste pour calmer les mauvais élèves dans",
+   "just to calm the bad students down,"
+  ],
+  "35": [
+   "la journée, parce que rappelez-vous quand",
+   "because remember when the real class,"
+  ],
+  "36": [
+   "le vrai cours, le cours de maths par",
+   "math for example,"
+  ],
+  "37": [
+   "exemple, commence à partir dans tous les",
+   "starts going in all directions,"
+  ],
+  "38": [
+   "sens, Le prof de maths avait toujours la",
+   "the math teacher always had the same line,"
+  ],
+  "39": [
+   "même réplique, il prenait son air sérieux,",
+   "he'd put on his serious face,"
+  ],
+  "40": [
+   "il se mettait face à nous et il nous",
+   "face us and say:"
+  ],
+  "41": [
+   "disait, bon les jeunes, vous allez vous",
+   "okay kids, calm down, okay?"
+  ],
+  "42": [
+   "calmer, ok ? Ça suffit les jeunes, y'en a",
+   "That's enough kids, I've had enough,"
+  ],
+  "43": [
+   "marre maintenant, mais stop !",
+   "but stop!"
+  ],
+  "44": [
+   "Stop ! Après vous avez Techno, vous ferez",
+   "Stop! After this you have Tech,"
+  ],
+  "45": [
+   "ce que vous voulez en Techno !",
+   "you'll do what you want in Tech!"
+  ],
+  "46": [
+   "Fallait mettre une heure de pétan, si tu",
+   "You'd need an hour of petanque"
+  ],
+  "47": [
+   "veux qu'on fasse ce qu'on veut !",
+   "if you want us to do what we want!"
+  ],
+  "130": [
+   "Et après t'avais les autres profs.",
+   "And then you had the other teachers."
+  ],
+  "131": [
+   "Les profs qui rendaient le contrôle de la",
+   "The teachers who handed back tests"
+  ],
+  "132": [
+   "meilleure note à la moins bonne note.",
+   "from the best grade to the worst."
+  ],
+  "133": [
+   "Et là ça défilait.",
+   "And there, it just kept going."
+  ],
+  "134": [
+   "Michael 20, félicitations, Michael bravo,",
+   "Michael 20, congratulations, Michael bravo,"
+  ],
+  "135": [
+   "rien à ajouter comme d'habitude.",
+   "nothing to add as usual."
+  ],
+  "136": [
+   "Anaïs 19, très très bien Anaïs.",
+   "Anais 19, very very good Anais."
+  ],
+  "137": [
+   "Aurélien 17, Aurélien.",
+   "Aurelien 17, Aurelien."
+  ],
+  "138": [
+   "Mais tu m'habitues à mieux ?",
+   "But you usually do better?"
+  ],
+  "139": [
+   "Mais on va aller jusqu'où là Aurélien ?",
+   "How far are we going, Aurelien?"
+  ],
+  "140": [
+   "16 et demi ? Et l'autre il pleurait",
+   "16 and a half? And the other one was crying"
+  ]
+ },
+ "effects": []
+}
