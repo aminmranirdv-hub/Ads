@@ -1,1225 +1,1237 @@
 [
- {
-  "date": "2026-11-12",
-  "comedian": "Gad Elmaleh",
-  "clip": "01_gad_elmaleh_merci_la_vie",
-  "status": "PUBLISHED 2026-11-12 ~09:45 Paris: IG https://www.instagram.com/reel/DfopkluCHYt/ FB https://www.facebook.com/reel/1409673324259100; TikTok added (same time)",
-  "vidiq_post_id": "b3ae0043-4e55-4e06-8f03-ad502c19da4b",
-  "youtube": "https://www.youtube.com/watch?v=194m902V3Ds (public now)"
- },
- {
-  "date": "2026-11-12",
-  "comedian": "Gabriel Iglesias",
-  "clip": "02_gabriel_iglesias_black_siri",
-  "status": "scheduled IG+FB 2026-11-12 21:00 Paris; TikTok added (same time)",
-  "vidiq_post_id": "8d127380-6249-46d5-a95a-7d7f3da4ad0d",
-  "youtube": "https://www.youtube.com/watch?v=H1N8lLi87Bo (public 21:00)"
- },
- {
-  "date": "2026-11-12",
-  "comedian": "Rachid El Baz & Tarek Badir",
-  "clip": "03_standup_alaoula_rachid_el_baz_tarek_badir",
-  "status": "skipped: Darija audio not transcribable reliably (drill shouting); replaced by Jamel Debbouze"
- },
- {
-  "date": "2026-11-12",
-  "comedian": "Redouane Bougheraba",
-  "clip": "04_redouane_bougheraba_controleurs",
-  "status": "scheduled IG+FB 2026-11-12 13:00 Paris; TikTok added (same time)",
-  "vidiq_post_id": "f4fc9dd0-906f-4306-8959-6d3d2d087bf1",
-  "youtube": "https://www.youtube.com/watch?v=CtASEqziLpQ (public 19:00)"
- },
- {
-  "date": "2026-11-12",
-  "comedian": "Jamel Debbouze",
-  "clip": "03_jamel_debbouze_ninjas",
-  "status": "scheduled IG+FB 2026-11-12 18:00 Paris; TikTok added (same time)",
-  "vidiq_post_id": "c2fd682d-1a05-43d4-85b4-1eb7b5ccdb1b",
-  "youtube": "https://www.youtube.com/watch?v=oC6JVmkqgnk (public 20:00)"
- },
- {
-  "date": "2026-11-13",
-  "comedian": "Blanche Gardin",
-  "clip": "01_blanche_gardin",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 23:00 Paris",
-  "vidiq_post_id": "99312163-c2fb-4e41-ae1c-ceafdf2015a4"
- },
- {
-  "date": "2026-11-13",
-  "comedian": "Rachid Badouri",
-  "clip": "02_rachid_badouri",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-14 09:30 Paris",
-  "vidiq_post_id": "986aa832-80d6-4a70-81a9-3a1fe1786122"
- },
- {
-  "date": "2026-11-13",
-  "comedian": "Sebastian Marx",
-  "clip": "03_sebastian_marx",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 20:00 Paris",
-  "vidiq_post_id": "6becae9d-463a-4ec7-b718-f585670b65e8"
- },
- {
-  "date": "2026-11-13",
-  "comedian": "Pierre Croce",
-  "clip": "04_pierre_croce",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 21:00 Paris",
-  "vidiq_post_id": "61bc8f76-dd1e-4626-ab0b-bf3b478612ed"
- },
- {
-  "date": "2026-11-13",
-  "comedian": "Guillermo Guizz",
-  "clip": "05_guillermo_guizz",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 22:00 Paris",
-  "vidiq_post_id": "cccfc554-6675-41d8-a1a8-de75c830a9b7"
- },
- {
-  "date": "2026-11-14",
-  "comedian": "Ilyès Djadel",
-  "clip": "01_ilyes_djadel",
-  "source": "https://www.youtube.com/watch?v=pM49eqvO-lE",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-14 22:00 Paris (standing approval; run delayed by worker restart)",
-  "vidiq_post_id": "c1d064f4-8233-4474-a7e0-4b337ce4bc1c",
-  "youtube": "https://www.youtube.com/watch?v=H0M-5OwAci4"
- },
- {
-  "date": "2026-11-14",
-  "comedian": "Sarah Lélé",
-  "clip": "02_sarah_lele",
-  "source": "https://www.youtube.com/watch?v=xlhQLTOMFaE (Tipik/Namur is a Joke, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 11:00 Paris (standing approval; run delayed by worker restart)",
-  "vidiq_post_id": "835162a9-7b5c-4381-a585-9b0641b7e9c2",
-  "youtube": "https://www.youtube.com/watch?v=nargRLB8yWE"
- },
- {
-  "date": "2026-11-14",
-  "comedian": "Vérino",
-  "clip": "03_verino",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg&t=1628s",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 13:00 Paris (standing approval; run delayed by worker restart)",
-  "vidiq_post_id": "f3db13c8-9675-42f5-9089-c24afe32cc10",
-  "youtube": "https://www.youtube.com/watch?v=gCNXiA1lrXk"
- },
- {
-  "date": "2026-11-14",
-  "comedian": "Nathanaël Rochat",
-  "clip": "04_nathanael_rochat",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg&t=2222s",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 16:00 Paris (standing approval; run delayed by worker restart)",
-  "vidiq_post_id": "f9f90e09-aaa6-4e95-b115-3213276f994f",
-  "youtube": "https://www.youtube.com/watch?v=ylwSSP5cspg"
- },
- {
-  "date": "2026-11-14",
-  "comedian": "P.E.",
-  "clip": "05_pe",
-  "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg&t=3476s",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 18:00 Paris (standing approval; run delayed by worker restart)",
-  "vidiq_post_id": "2462515c-5bcb-4b5c-bd43-206db76ff419",
-  "youtube": "https://www.youtube.com/watch?v=OrYN4LuUf2U"
- },
- {
-  "date": "2026-11-15",
-  "comedian": "Booder (with Jamel Debbouze)",
-  "clip": "01_booder",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=7960s (full-show upload, channel not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 21:00 Paris (standing approval)",
-  "vidiq_post_id": "00b2abe8-33f1-4c89-8223-9f3d94249ade"
- },
- {
-  "date": "2026-11-16",
-  "comedian": "Malik Bentalha",
-  "clip": "01_malik_bentalha",
-  "source": "https://www.youtube.com/watch?v=xMdfaaEF-u8 (Marrakech du Rire 2018 - Le Frigo; channel not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 11:00 Paris (owner asked 2026-11-15; built ahead of the daily run)",
-  "vidiq_post_id": "08071c56-4542-4e1b-9153-b3587d99567d",
-  "youtube": "https://www.youtube.com/watch?v=VfXs9zV7KN4"
- },
- {
-  "date": "2026-11-16",
-  "comedian": "Sarah Lélé",
-  "clip": "02_sarah_lele",
-  "source": "https://www.youtube.com/watch?v=xlhQLTOMFaE&t=309s (Tipik upload)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 13:00 Paris (owner lineup, standing approval)",
-  "vidiq_post_id": "35ff1448-5c78-41ec-ab1d-8c992d25051e",
-  "youtube": "https://www.youtube.com/watch?v=JI4HgCkvHws"
- },
- {
-  "date": "2026-11-16",
-  "comedian": "Jamel Debbouze",
-  "clip": "03_jamel_debbouze",
-  "source": "https://www.youtube.com/watch?v=363RgMenp1g&t=386s (CANAL+ official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 16:00 Paris (owner lineup, standing approval)",
-  "vidiq_post_id": "cc92b629-50e3-40bd-bd17-ca4e51bc9f4e",
-  "youtube": "https://www.youtube.com/watch?v=JaC-QC1WIR8"
- },
- {
-  "date": "2026-11-16",
-  "comedian": "Gad Elmaleh",
-  "clip": "04_gad_elmaleh",
-  "source": "https://www.youtube.com/watch?v=Dyy-KRkdE2c&t=59s (ComediHa! official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 18:00 Paris (owner lineup, standing approval)",
-  "vidiq_post_id": "208eb9ba-a7dc-4608-9205-35c20fc6850e",
-  "youtube": "https://www.youtube.com/watch?v=6SZuj69HM8s"
- },
- {
-  "date": "2026-11-16",
-  "comedian": "Booder (Partie 2, with Jamel & Mbappé)",
-  "clip": "05_booder_partie2",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=8065s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 21:00 Paris (owner lineup, standing approval)",
-  "vidiq_post_id": "ae124302-df4a-481a-93b9-738cf9f73da0",
-  "youtube": "https://www.youtube.com/watch?v=qP1Ep8iedl4"
- },
- {
-  "date": "2026-11-17",
-  "comedian": "Jamel Debbouze (César 2023, Partie 2)",
-  "clip": "05_jamel_cesar_p2",
-  "source": "https://www.youtube.com/watch?v=363RgMenp1g",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 21:00 Paris",
-  "vidiq_post_id": "1c401eec-3dfb-4159-848e-6b4d365cb4e9",
-  "youtube": "https://www.youtube.com/watch?v=gNB8pjUfupY"
- },
- {
-  "date": "2026-11-17",
-  "comedian": "Nawel Madani",
-  "clip": "04_nawel_madani",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=2517s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 18:00 Paris",
-  "vidiq_post_id": "5f9da5fe-c80b-4b28-91af-8005b3741d65",
-  "youtube": "https://www.youtube.com/watch?v=qpX4as22Wo0"
- },
- {
-  "date": "2026-11-17",
-  "comedian": "Camille Lellouche & Jamel Debbouze",
-  "clip": "03_camille_lellouche",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=4541s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 16:00 Paris",
-  "vidiq_post_id": "8ddc08d0-06e1-40ad-adde-1657c9fec62b",
-  "youtube": "https://www.youtube.com/watch?v=lPCBuiq4PCc"
- },
- {
-  "date": "2026-11-17",
-  "comedian": "Jarry",
-  "clip": "01_jarry",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=3185s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 11:00 Paris",
-  "vidiq_post_id": "666d17c7-d180-4757-bb21-38c54ff18422",
-  "youtube": "https://www.youtube.com/watch?v=83X3dVBLVec"
- },
- {
-  "date": "2026-11-17",
-  "comedian": "Elie Semoun",
-  "clip": "02_elie_semoun",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=5832s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 13:00 Paris",
-  "vidiq_post_id": "6cb5e1a1-00d2-4b9e-8009-191b1a224ed0",
-  "youtube": "https://www.youtube.com/watch?v=CKYX2rPdZF8"
- },
- {
-  "date": "2026-11-18",
-  "comedian": "Jamel Debbouze (César 2023, Partie 3 — ninjas)",
-  "clip": "05_jamel_cesar_p3",
-  "source": "https://www.youtube.com/watch?v=363RgMenp1g&t=540s",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 21:00 Paris",
-  "vidiq_post_id": "ee42ad34-4b43-4161-bf00-22c7ef880064",
-  "youtube": "https://www.youtube.com/watch?v=y2G2Kf4Opps"
- },
- {
-  "date": "2026-11-18",
-  "comedian": "Alban Ivanov",
-  "clip": "04_alban_ivanov",
-  "source": "https://www.youtube.com/watch?v=6Ts0foAxeXw (Alban Ivanov (Marrakech du rire), to verify)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 16:00 Paris",
-  "vidiq_post_id": "a6cf1a5e-e645-4612-80b6-ba5d5cac10a6",
-  "youtube": "https://www.youtube.com/watch?v=zV8x8qY9a18"
- },
- {
-  "date": "2026-11-18",
-  "comedian": "Gad Elmaleh (couple / sommeil)",
-  "clip": "03_gad_elmaleh",
-  "source": "https://www.youtube.com/watch?v=Dyy-KRkdE2c&t=169s (ComediHa! official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 18:00 Paris",
-  "vidiq_post_id": "1e0e0a75-b7d1-49b9-a163-eca0e863d65b",
-  "youtube": "https://www.youtube.com/watch?v=-kpa15Lwem8"
- },
- {
-  "date": "2026-11-18",
-  "comedian": "Ilyès Djadel (Lourdes, Marrakech du Rire 2022)",
-  "clip": "01_ilyes_djadel",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6412s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 17:00 Paris",
-  "vidiq_post_id": "fb00d5be-772f-4f6d-9d70-21115d9ae612",
-  "youtube": "https://www.youtube.com/watch?v=WO1DC33miSg"
- },
- {
-  "date": "2026-11-18",
-  "comedian": "Maxime Gasteuil",
-  "clip": "02_maxime_gasteuil",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6933s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 19:30 Paris",
-  "vidiq_post_id": "cdd79bec-9ee5-40e4-9f31-d848bf5c2442",
-  "youtube": "https://www.youtube.com/watch?v=mbwKp4UxqHE"
- },
- {
-  "date": "2026-11-19",
-  "comedian": "Booder & Jamel (Partie 3, Mbappé + « Patrick Bruel »)",
-  "clip": "05_booder_partie3",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=8199s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 21:00 Paris",
-  "vidiq_post_id": "14382011-6c8b-4a16-ac2c-7b138008c11f",
-  "youtube": "https://www.youtube.com/watch?v=RMb7HLnvai8"
- },
- {
-  "date": "2026-11-19",
-  "comedian": "Caroline Vigneaux",
-  "clip": "02_caroline_vigneaux",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=7165s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 13:00 Paris",
-  "vidiq_post_id": "d8624c52-b3d5-454b-9300-8cd1c6576647",
-  "youtube": "https://www.youtube.com/watch?v=rri_DmIhdQ4"
- },
- {
-  "date": "2026-11-19",
-  "comedian": "Kev Adams",
-  "clip": "04_kev_adams",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=1608s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 18:00 Paris",
-  "vidiq_post_id": "ff91ee0f-62ce-4cdf-9252-5893787911c9",
-  "youtube": "https://www.youtube.com/watch?v=XzJftajEPv4"
- },
- {
-  "date": "2026-11-19",
-  "comedian": "Paul Mirabel",
-  "clip": "03_paul_mirabel",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=5067s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 16:00 Paris",
-  "vidiq_post_id": "c8629b9b-e7ab-4ad7-8cf3-73edd7fca817",
-  "youtube": "https://www.youtube.com/watch?v=RDFDbp739Fc"
- },
- {
-  "date": "2026-11-19",
-  "comedian": "Redouane Harjane",
-  "clip": "01_redouane_harjane",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=7481s (full-show upload, not verified official)",
-  "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 11:00 Paris",
-  "vidiq_post_id": "68dd0aab-eb1f-46f2-8661-adfefa276454",
-  "youtube": "https://www.youtube.com/watch?v=bjon7KlrArk"
- },
- {
-  "date": "2026-11-20",
-  "comedian": "D'jal",
-  "clip": "02_djal_maroc",
-  "source": "https://www.youtube.com/watch?v=dvOlpXZV4ZA",
-  "status": "published (scheduled) IG+TikTok (long 2:26) + FB (60s cut) 2026-11-20 14:00 Paris",
-  "vidiq_post_id": "221ec4dd-6e3d-46aa-8b83-5f44b320598a",
-  "youtube": null
- },
- {
-  "date": "2026-11-20",
-  "comedian": "Ahmed Sylla",
-  "clip": "01_ahmed_sylla",
-  "source": "https://www.youtube.com/watch?v=YpEqPvp1Z_o",
-  "status": "published (scheduled) IG+TikTok (long 3:12) + FB (51s cut) 2026-11-20 16:00 Paris",
-  "vidiq_post_id": "1bd22fd8-dab3-4228-a5e1-64de978eb5ed",
-  "youtube": null
- },
- {
-  "date": "2026-11-20",
-  "comedian": "Jamel Debbouze (vacances au bled — gnous, owner request)",
-  "clip": "05_jamel_vacances",
-  "source": "https://www.youtube.com/watch?v=n8mPjor58HM",
-  "status": "published (scheduled) IG+TikTok (long 2:30) + FB (61s cut) 2026-11-20 21:00 Paris",
-  "vidiq_post_id": "37666d1b-e5db-4466-9473-5acb45c3a57e",
-  "youtube": null
- },
- {
-  "date": "2026-11-20",
-  "comedian": "Djamil le Schlag",
-  "clip": "03_djamil_schlag",
-  "source": "https://www.youtube.com/watch?v=MM6uO2o1J2E",
-  "status": "published (scheduled) IG+TikTok (long 2:49, .ig.mp4) + FB (53s cut) 2026-11-20 18:00 Paris",
-  "vidiq_post_id": "a7dfc217-aa50-4a24-ada3-e21b3add634d",
-  "youtube": null
- },
- {
-  "date": "2026-11-20",
-  "comedian": "Alban Ivanov (javelot)",
-  "clip": "04_alban_javelot",
-  "source": "https://www.youtube.com/watch?v=6Ts0foAxeXw&t=196s",
-  "status": "published (scheduled) IG+TikTok (long 3:00) + FB (54s cut) 2026-11-20 19:30 Paris",
-  "vidiq_post_id": "5d2b982e-8d84-451f-827c-a872b32878c5",
-  "youtube": null
- },
- {
-  "date": "2026-11-21",
-  "comedian": "Paul Mirabel (sport)",
-  "clip": "02_paul_mirabel_sport",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=5372s",
-  "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 12:00 Paris",
-  "vidiq_post_id": "51da598f-5052-4daf-b775-6f4320688e73",
-  "youtube": null
- },
- {
-  "date": "2026-11-21",
-  "comedian": "D'jal (grand-mère sorcière)",
-  "clip": "03_djal_grandmere",
-  "source": "https://www.youtube.com/watch?v=dvOlpXZV4ZA",
-  "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 16:00 Paris",
-  "vidiq_post_id": "ef19fd34-3ba4-4855-848e-3c14d90b9cc0",
-  "youtube": null
- },
- {
-  "date": "2026-11-21",
-  "comedian": "Kev Adams (hammam)",
-  "clip": "01_kev_hammam",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=1745s",
-  "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 18:30 Paris",
-  "vidiq_post_id": "0f4baf47-b2ba-4e29-9cc4-a9ba557f194c",
-  "youtube": null
- },
- {
-  "date": "2026-11-21",
-  "comedian": "Jamel Debbouze (psy — père)",
-  "clip": "04_jamel_pere",
-  "source": "https://www.youtube.com/watch?v=n8mPjor58HM",
-  "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 21:00 Paris",
-  "vidiq_post_id": "1b0325d5-68bc-40b2-9041-2b8eb27754ef",
-  "youtube": null
- },
- {
-  "date": "2026-11-22",
-  "comedian": "Ilyès Djadel (faux cils)",
-  "clip": "01_ilyes_cils",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6150s",
-  "status": "published (scheduled) IG+TikTok+FB 62 s, 2026-11-22 12:00 Paris",
-  "vidiq_post_id": "986789e3-3957-4aa6-aab5-ff4a9e83a75c",
-  "youtube": null
- },
- {
-  "date": "2026-11-22",
-  "comedian": "Maxime Gasteuil (DJ Thierry)",
-  "clip": "02_gasteuil_dj",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6749s",
-  "status": "published (scheduled) IG+TikTok+FB 48 s, 2026-11-22 16:00 Paris",
-  "vidiq_post_id": "4dee522b-3841-44f6-98ef-5083fb628b52",
-  "youtube": null
- },
- {
-  "date": "2026-11-22",
-  "comedian": "Kev Adams (lettre du voisin, Partie 1)",
-  "clip": "03_kev_lettre_p1",
-  "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=1818s",
-  "status": "published (scheduled) IG+TikTok+FB 73 s, 2026-11-22 18:30 Paris. PARTIE 2 (his reply, cues 49-79 of the same cut) promised for 2026-11-23 21:00",
-  "vidiq_post_id": "186e3a5b-5085-4bd2-ab61-ec7bafffe5cd",
-  "youtube": null
- },
- {
-  "date": "2026-11-22",
-  "comedian": "Jamel Debbouze (psy, Partie 2 famille)",
-  "clip": "04_jamel_famille",
-  "source": "https://www.youtube.com/watch?v=n8mPjor58HM",
-  "status": "published (scheduled) IG+TikTok+FB 76 s, 2026-11-22 21:00 Paris",
-  "vidiq_post_id": "a4343c03-6251-4f56-a5cf-1046c3a6a9d6",
-  "youtube": null
- },
- {
-  "date": "2026-11-23",
-  "comedian": "Jamel Debbouze (aires de repos)",
-  "clip": "01_jamel_aires",
-  "status": "published (scheduled) TikTok+FB 2026-11-23 12:00 Paris (IG paused)",
-  "vidiq_post_id": "4bef0165-559a-4d3d-9d83-b58afb6a10f6",
-  "youtube": null
- },
- {
-  "date": "2026-11-23",
-  "comedian": "Ilyès Djadel (lycée catholique)",
-  "clip": "02_ilyes_lycee",
-  "status": "published (scheduled) TikTok+FB 2026-11-23 16:00 Paris (IG paused)",
-  "vidiq_post_id": "82031d9a-046a-4e39-b4f2-d7ce8ada6d20",
-  "youtube": null
- },
- {
-  "date": "2026-11-23",
-  "comedian": "Paul Mirabel (guide rando)",
-  "clip": "03_mirabel_rando",
-  "status": "published (scheduled) TikTok+FB 2026-11-23 18:30 Paris (IG paused)",
-  "vidiq_post_id": "d09cc914-b626-461a-8259-e3232f6f78e1",
-  "youtube": null
- },
- {
-  "date": "2026-11-23",
-  "comedian": "Kev Adams (lettre, Partie 2)",
-  "clip": "04_kev_lettre_p2",
-  "status": "published (scheduled) TikTok+FB 2026-11-23 21:00 Paris (IG paused)",
-  "vidiq_post_id": "7c6ddb15-fc05-4c70-a3de-096908de8720",
-  "youtube": null
- },
- {
-  "date": "2026-11-23",
-  "vidiq_post_id": "760336cd-9657-4adc-b4be-89edbe2a7a39",
-  "project": "05_gasteuil_plot",
-  "postId": "760336cd-9657-4adc-b4be-89edbe2a7a39",
-  "publishAt": "2026-11-23T13:00:00Z",
-  "hook": "Ton pote bourré à la sortie de boîte",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "hWLRmXRqr_E Maxime Gasteuil"
- },
- {
-  "date": "2026-11-23",
-  "vidiq_post_id": "fa90a097-cc6b-4585-bef8-3fff9b1aa788",
-  "project": "06_gasteuil_canape",
-  "postId": "fa90a097-cc6b-4585-bef8-3fff9b1aa788",
-  "publishAt": "2026-11-23T18:45:00Z",
-  "hook": "Comment les mecs préviennent leur copine",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "hWLRmXRqr_E Maxime Gasteuil"
- },
- {
-  "date": "2026-11-24",
-  "project": "01_radi_gta6",
-  "postId": "fe0b54a5-23aa-4389-8af2-00b421bec9b2",
-  "publishAt": "2026-11-24T19:00:00Z",
-  "hook": "Amine Radi : la France a dépassé GTA 6",
-  "platforms": [
-   "FACEBOOK_PAGES"
-  ],
-  "source": "owner-supplied reel (Amine Radi TikTok/IG), FB only: TikTok watermark + his own TikTok original"
- },
- {
-  "date": "2026-11-24",
-  "project": "02_bougheraba_spectateur",
-  "postId": "298ec63f-fa63-461f-92f7-dd38df6d40c1",
-  "publishAt": "2026-11-24T12:00:00Z",
-  "hook": "Ils ramènent leur bébé au spectacle",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "ulaB1ynI7P0 Redouane Bougheraba"
- },
- {
-  "date": "2026-11-24",
-  "project": "04_bougheraba_argent",
-  "postId": "ddf06bfc-f0e9-44ab-80ab-371854c30f80",
-  "publishAt": "2026-11-24T17:00:00Z",
-  "hook": "Il découvre le salaire d'un chauffeur de tram",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "h0lH-LMWMkU Redouane Bougheraba"
- },
- {
-  "date": "2026-11-24",
-  "project": "06_jamel_psy",
-  "postId": "e6d5f453-452b-4c5d-a39d-e2cb336628ae",
-  "publishAt": "2026-11-24T14:30:00Z",
-  "hook": "La thérapie dans la famille de Jamel",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "n8mPjor58HM Jamel cues 1-28"
- },
- {
-  "date": "2026-11-24",
-  "project": "07_sylla_taekwondo",
-  "postId": "55c5033f-6d64-4ecb-9f01-3418f4722fd0",
-  "publishAt": "2026-11-24T20:30:00Z",
-  "hook": "Ahmed Sylla et son seul cours de taekwondo",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "rrb7djpKjnA 7:00-8:28"
- },
- {
-  "date": "2026-11-25",
-  "project": "01_sylla_rentree",
-  "postId": "516c6b9a-2e87-4bfa-9e4f-c8b16e78f47b",
-  "publishAt": "2026-11-25T06:00:00Z",
-  "hook": "Ahmed Sylla et le jour de la rentrée",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "rrb7djpKjnA 3:12-4:01"
- },
- {
-  "date": "2026-11-25",
-  "project": "03_fary_legging",
-  "postId": "ac07d746-3922-42ed-8b80-c9706cba6538",
-  "publishAt": "2026-11-25T12:00:00Z",
-  "hook": "Fary et les videurs",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "iFryEGEo4-o"
- },
- {
-  "date": "2026-11-25",
-  "project": "04_bougheraba_violets",
-  "postId": "701d7cc9-1c13-47c8-b465-9b33f6273f5f",
-  "publishAt": "2026-11-25T17:00:00Z",
-  "hook": "Bougheraba et Kiki",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "anlo2hF_svY"
- },
- {
-  "date": "2026-11-25",
-  "project": "02_sylla_fil",
-  "postId": "509af2af-2fd9-41f4-8b4c-ea2a5677aabe",
-  "publishAt": "2026-11-25T20:30:00Z",
-  "hook": "Sylla fil à retordre",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "source": "rrb7djpKjnA 0:42-1:20"
- },
- {
-  "date": "2026-11-25-yt",
-  "postId": "d473006f-69cf-4d91-9255-f2bf5e62941a",
-  "publishAt": "now",
-  "hook": "YT Sylla rentrée",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-25-yt",
-  "postId": "86873784-20be-41f8-ae58-aa4b3d54c866",
-  "publishAt": "2026-11-25T12:00:00Z",
-  "hook": "YT Fary",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-25-yt",
-  "postId": "38eb6c53-cbcd-4bb3-8ca9-806ec2283522",
-  "publishAt": "2026-11-25T17:00:00Z",
-  "hook": "YT Bougheraba Kiki",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-25-yt",
-  "postId": "03c97e1c-2603-4474-86ad-5626613f6716",
-  "publishAt": "2026-11-25T20:30:00Z",
-  "hook": "YT Sylla fil",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "project": "01_bouderbala_diplomes",
-  "postId": "e6586987-e730-4bc4-a94a-70075a80cdf9",
-  "publishAt": "2026-11-26T14:30:00Z",
-  "hook": "Bouderbala diplômes",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "project": "06_bougheraba_dents",
-  "postId": "6eebb2fb-72b0-4c50-a509-fce43f783de1",
-  "publishAt": "2026-11-26T19:00:00Z",
-  "hook": "Bougheraba dents",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-26-yt",
-  "postId": "aeddf006-302d-4aa7-b010-e1c973ee62bc",
-  "publishAt": "2026-11-26T14:30:00Z",
-  "hook": "YT Bouderbala",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-26-yt",
-  "postId": "7d419f60-a815-442a-a38b-821af90d3271",
-  "publishAt": "2026-11-26T19:00:00Z",
-  "hook": "YT Bougheraba dents",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-26",
-  "project": "08_sarah_lele_coupe",
-  "postId": "c3161a97-5bf3-4b38-9493-b469dda57268",
-  "publishAt": "2026-11-26T20:30:00Z",
-  "hook": "Sarah Lélé Coupe du monde 2018",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-27-cancelled",
-  "project": "01_sarah_can",
-  "postId": "f69e18fc-38ce-4d78-a9c2-299ab1f72065",
-  "publishAt": "2026-11-27T12:00:00Z",
-  "hook": "Sarah Lélé Wakanda",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "note": "owner: no African comedians; TT/FB cancelled, YT kept its time (owner to remove in Studio)"
- },
- {
-  "date": "2026-11-27-cancelled",
-  "project": "02_sarah_solidarite",
-  "postId": "651e960c-3021-4d39-bdef-e1940aa2ebd7",
-  "publishAt": "2026-11-27T17:00:00Z",
-  "hook": "Sarah Lélé solidarité",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "note": "owner: no African comedians; TT/FB cancelled, YT kept its time (owner to remove in Studio)"
- },
- {
-  "date": "2026-11-27",
-  "project": "03_mae_oncle",
-  "postId": "857d1b80-bad4-47a7-a8bf-caef4c4d044f",
-  "publishAt": "2026-11-27T19:00:00Z",
-  "hook": "Maë oncle (Djadel Show)",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-27-cancelled",
-  "project": "ig_top3",
-  "postId": "63162090-2ba8-42f4-ac0a-9f469dfcf343",
-  "publishAt": "2026-11-27T20:30:00Z",
-  "hook": "Top 3 punchlines semaine (voix owner, original)",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "note": "owner: Top 3 useless, cancelled"
- },
- {
-  "date": "2026-11-27",
-  "project": "tt_dl",
-  "postId": "358ace6a-8619-4b67-a848-5210ceec7f66",
-  "publishAt": "2026-11-27T20:30:00Z",
-  "hook": "Ahmed Sylla Marrakech 11 min (owner TikTok link, full)",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-28",
-  "project": "01_sofia_50000",
-  "postId": "84012585-79da-4bea-a485-e951821a2037",
-  "publishAt": "2026-11-28T07:00:00Z",
-  "hook": "Sofia 50 000 € parking",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-28",
-  "project": "02_gala_trottoir",
-  "postId": "a899a618-c6e7-488a-8741-74650c993eee",
-  "publishAt": "2026-11-28T17:00:00Z",
-  "hook": "Montreux gala trottoir",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-28",
-  "project": "03_wiesel_comptable",
-  "postId": "b5c27b6c-328d-4b46-9080-cfe93b631e0f",
-  "publishAt": "2026-11-28T19:00:00Z",
-  "hook": "Thomas Wiesel comptable",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-28",
-  "project": "04_wiesel_passion",
-  "postId": "51f33dd5-f894-4e0e-b62d-6c2c36255f01",
-  "publishAt": "2026-11-28T20:30:00Z",
-  "hook": "Thomas Wiesel passion discrète",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-28-yt",
-  "project": "01_sofia",
-  "postId": "fd3f7430-479e-49b2-818b-f13a77f68453",
-  "publishAt": "2026-11-28T08:06:00Z",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-28-yt",
-  "project": "02_gala",
-  "postId": "86ca82f8-1297-4e94-8f2b-1f901fe395f8",
-  "publishAt": "2026-11-28T17:00:00Z",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-28-yt",
-  "project": "03_wiesel_comptable",
-  "postId": "09a17993-6a24-496a-9d2b-7201750881fc",
-  "publishAt": "2026-11-28T19:00:00Z",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-29",
-  "project": "01_wiesel_entretien",
-  "postId": "74446209-d4d1-4d85-8e7f-8f9563b5274f",
-  "publishAt": "2026-11-29T12:00:00Z",
-  "hook": "ex en référence",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-29",
-  "project": "02_wiesel_data",
-  "postId": "614a0ead-5b22-45d3-b2aa-fe4ae4665213",
-  "publishAt": "2026-11-29T14:30:00Z",
-  "hook": "19 500 francs data analyst",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-29",
-  "project": "03_wiesel_coloscopie",
-  "postId": "02e18e0e-2061-4785-bf2d-fc9244b63bd5",
-  "publishAt": "2026-11-29T17:00:00Z",
-  "hook": "coloscopies",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "project": "01_wiesel_happiness",
-  "postId": "163b260c-6249-4ccf-92b3-08e40b8827e1",
-  "publishAt": "2026-11-30T06:00:00Z",
-  "hook": "Chief Happiness Officer",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "project": "02_wiesel_mails",
-  "postId": "04198bdf-7b63-43f9-91dc-78644ae38279",
-  "publishAt": "2026-11-30T07:00:00Z",
-  "hook": "mails passifs-agressifs",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "project": "03_wiesel_linkedin",
-  "postId": "212afbb4-a9e3-403a-91d3-24fcd8274828",
-  "publishAt": "2026-11-30T12:00:00Z",
-  "hook": "slashing / LinkedIn",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "project": "04_wiesel_beyonce",
-  "postId": "82986a7d-1a4b-470b-83bd-6c0e03e1089a",
-  "publishAt": "2026-11-30T14:30:00Z",
-  "hook": "Kim/Beyoncé",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "project": "05_wiesel_sommeil",
-  "postId": "f6a0227a-d7f4-4601-b5c5-147bae0e4734",
-  "publishAt": "2026-11-30T17:00:00Z",
-  "hook": "sommeil/téléphone",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ]
- },
- {
-  "date": "2026-11-30",
-  "project": "06_waly_tigre",
-  "postId": "caf60928-ea12-4207-8294-c9c19be3e943",
-  "publishAt": "2026-11-30T19:00:00Z",
-  "hook": "Waly Dia tigre",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "faab9ab4-328f-4ceb-b6f4-40eb6a203a4f"
- },
- {
-  "date": "2026-11-30-yt",
-  "project": "wiesel_data",
-  "postId": "614a0ead-5b22-45d3-b2aa-fe4ae4665213",
-  "publishAt": "2026-11-30T08:10:00Z",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-30-yt",
-  "project": "wiesel_coloscopie",
-  "postId": "02e18e0e-2061-4785-bf2d-fc9244b63bd5",
-  "publishAt": "2026-11-30T17:00:00Z",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-11-30-yt",
-  "project": "waly_tigre",
-  "postId": "caf60928-ea12-4207-8294-c9c19be3e943",
-  "publishAt": "2026-11-30T19:00:00Z",
-  "platforms": [
-   "YOUTUBE"
-  ]
- },
- {
-  "date": "2026-12-02",
-  "project": "01_walter",
-  "postId": "cb1caf1d-cd81-46cd-8b96-80dc9b3cf4f5",
-  "publishAt": "2026-12-02T19:00:00Z",
-  "hook": "Walter alcool",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "uploadId": "e7c21a51-f255-4e01-bfbf-3dc02dd62913"
- },
- {
-  "date": "2026-12-02",
-  "project": "02_pe",
-  "postId": "66c5110c-d5e5-4e77-b8f9-eb0589911c2f",
-  "publishAt": "2026-12-02T20:30:00Z",
-  "hook": "Belge seum Waterloo",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "uploadId": "16fc2673-d37d-403e-af98-19b00842f8fa"
- },
- {
-  "date": "2026-12-02",
-  "project": "03_waly_2017",
-  "postId": "73c99e2f-7059-42b7-8089-def66b3ccb66",
-  "publishAt": "2026-12-02T21:45:00Z",
-  "hook": "Waly Dia évasion fiscale",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "uploadId": "c60288f5-727d-49f4-b186-65fc4ab7592f"
- },
- {
-  "date": "2026-12-03",
-  "project": "03_short_a",
-  "postId": "0c375242-1e16-46b9-93be-e4566c2b624c",
-  "publishAt": "2026-12-03T07:00:00Z",
-  "hook": "Waly Dia Mordor",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "dd6a0dbf-54b6-462a-9b8e-2991d19c89c1"
- },
- {
-  "date": "2026-12-04",
-  "project": "01_wiesel_keynes",
-  "postId": "3f89802e-2f3f-4004-82f4-ac1f302cf70e",
-  "publishAt": "2026-12-04T07:00:00Z",
-  "hook": "Keynes 15h",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "4c7e4f65-2e33-49be-abc7-4b3fccb224ba"
- },
- {
-  "date": "2026-12-05",
-  "project": "01_wiesel_burnout",
-  "postId": "4d8693e6-93f9-408b-a01c-aff19893bd79",
-  "publishAt": "2026-12-05T14:30:00Z",
-  "hook": "burn-out / robots",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "577728fb-8c9f-4927-96d6-d18249823867"
- },
- {
-  "date": "2026-12-05",
-  "project": "02_bentalha",
-  "postId": "f68ba322-6cd0-4cdb-8d54-1d8ffd71d82f",
-  "publishAt": "now",
-  "hook": "Malik Bentalha programmation (owner FB link)",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "bbfc52e0-126f-4698-a61b-590a1eb1acfb"
- },
- {
-  "date": "2026-12-06",
-  "project": "01_sylla_rentree",
-  "postId": "05fa598b-a45b-4c43-8e35-31a087cdd2de",
-  "publishAt": "now",
-  "hook": "Sylla fil aspirateur + rentrée",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "4fd4dc8c-45cf-427b-8b61-942d3e38f64b"
- },
- {
-  "date": "2026-12-06",
-  "project": "02_diot_noel",
-  "postId": "f66e6812-af5c-49a5-a477-fb99e83a5441",
-  "publishAt": "now",
-  "hook": "Pierre Diot Père Noël",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "uploadId": "8b99cf86-ea72-4c31-a5a1-9ce2d2093458"
- },
- {
-  "date": "2026-12-06",
-  "project": "03_lafesse_lezard",
-  "postId": "64c5cf29-2608-4bd1-bb42-488efbb78d25",
-  "publishAt": "now",
-  "hook": "Lafesse lézard",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "5b126a40-b576-40d0-af90-4b04818256de"
- },
- {
-  "date": "2026-12-07",
-  "project": "01_lafesse_ambassade",
-  "postId": "7d89e927-3557-4c16-8f18-bbfda9f0402c",
-  "publishAt": "2026-12-07T07:00:00Z",
-  "hook": "Lafesse ambassade d'Italie pizza (owner FB link 1Dt9ALzR4B)",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "bda9bed4-502b-4ea9-8c33-1373fb89578c"
- },
- {
-  "date": "2026-12-08",
-  "project": "01_lafesse_transfert",
-  "postId": "85a57e35-2135-4be5-a325-85023ca0b748",
-  "publishAt": "2026-12-08T07:00:00Z",
-  "hook": "Lafesse transfert d'appel Deauville",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES"
-  ],
-  "uploadId": "9088faec-969e-4913-b5c8-17e0ccc8ab24"
- },
- {
-  "date": "2026-12-11",
-  "project": "stickman_t02_punchy",
-  "postId": "47b4f63e-2bd5-466b-bc41-941c5f451be1",
-  "publishAt": "now",
-  "hook": "Punchy appli productivité",
-  "platforms": [
-   "INSTAGRAM",
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "uploadId": "000da53d-8b08-4523-93f5-0c3fa1384ca6"
- },
- {
-  "date": "2026-12-11",
-  "project": "01_gad_whatsapp",
-  "postId": "e9be62bb-51fc-4af9-8e38-c3fedd81cfff",
-  "publishAt": "2026-12-11T10:00:00Z",
-  "hook": "Gad WhatsApp alerte poésie",
-  "platforms": [
-   "TIKTOK",
-   "FACEBOOK_PAGES",
-   "YOUTUBE"
-  ],
-  "uploadId": "57382c72-a7e1-4f63-8dc7-00764f568d52"
- },
- {
-  "date": "2026-12-11",
-  "project": "03_gad_monaco",
-  "postId": "09b59ea7-0a13-4e84-88a4-be5028d32f17",
-  "publishAt": "2026-12-11T12:00:00Z",
-  "hook": "Gad Elmaleh maman au palais de Monaco",
-  "platforms": [
-   "tiktok",
-   "facebook",
-   "youtube"
-  ],
-  "uploadId": "8af98d0a-6fd4-408c-a496-70bb4733309a"
- },
- {
-  "date": "2026-12-11",
-  "project": "04_foresti",
-  "postId": "81a6cb54-09bd-485e-8a66-758862bae5ab",
-  "publishAt": "2026-12-11T14:30:00Z",
-  "hook": "Foresti maman négociatrice",
-  "platforms": [
-   "tiktok",
-   "facebook",
-   "youtube(2026-12-12T08:05Z)"
-  ],
-  "uploadId": "e0ebf8b3-3b8e-433a-9652-9ed606188908"
- },
- {
-  "date": "2026-12-12",
-  "project": "photo_Gad",
-  "postId": "0eebf157-987b-4046-9533-d46b69bab0ed",
-  "publishAt": "2026-12-12T12:22:00Z",
-  "hook": "photo Gad amoureux",
-  "platforms": [
-   "facebook"
-  ],
-  "uploadId": null
- },
- {
-  "date": "2026-12-12",
-  "project": "photo_Foresti",
-  "postId": "cbd392ff-5104-48f1-940d-0d8d48001636",
-  "publishAt": "2026-12-12T13:30:00Z",
-  "hook": "photo Foresti amoureux",
-  "platforms": [
-   "facebook"
-  ],
-  "uploadId": null
- },
- {
-  "date": "2026-12-12",
-  "project": "photo_jamel",
-  "postId": "aaa1f3c2-6641-4a1d-9cfb-3b38a02ca3bf",
-  "publishAt": "2026-12-12T14:30:00Z",
-  "hook": "photo Jamel amoureux (Wikimedia CC BY-SA)",
-  "platforms": [
-   "facebook"
-  ],
-  "uploadId": null
- },
- {
-  "date": "2026-12-13",
-  "project": "01_sylla_origami",
-  "postId": "d424db52-6bb8-47a3-9eb6-934dffea32d4",
-  "publishAt": "2026-12-13T07:00:00Z",
-  "hook": "Sylla: Nous sommes en guerre",
-  "platforms": [
-   "tiktok",
-   "facebook",
-   "youtube(draft, 08:10Z)"
-  ],
-  "uploadId": "5c81fd40-bc40-42f1-ac2b-6160f14c22a6"
- },
- {
-  "date": "2026-12-13",
-  "project": "02_sylla_biden",
-  "postId": "facaeb0c-54ea-4ff9-902c-f9e660d1f5a2",
-  "publishAt": "2026-12-13T17:00:00Z",
-  "hook": "Sylla: Joe Badoit",
-  "platforms": [
-   "tiktok",
-   "facebook"
-  ],
-  "uploadId": "e25793ec-8552-4564-a226-26469eee03f7"
- },
- {
-  "date": "2026-12-14",
-  "project": "01_sylla_macron",
-  "postId": "42773aea-60f2-4512-a07b-34d71d6fa0b3",
-  "publishAt": "2026-12-14T07:00:00Z",
-  "hook": "Sylla: 5 ans = un quinquennat",
-  "platforms": [
-   "tiktok",
-   "facebook"
-  ],
-  "uploadId": "4bf3ffa7-2586-448a-9deb-d33feb8368df"
- },
- {
-  "date": "2026-12-14",
-  "project": "02_malik_college",
-  "postId": "06a35484-a26b-4720-9516-df23620cc9cd",
-  "publishAt": "2026-12-14T12:00:00Z",
-  "hook": "Malik: la techno au collège",
-  "platforms": [
-   "tiktok",
-   "facebook"
-  ],
-  "uploadId": "f519ca52-5a14-48fd-9612-dcb0d1b0c542"
- }
+  {
+    "date": "2026-11-12",
+    "comedian": "Gad Elmaleh",
+    "clip": "01_gad_elmaleh_merci_la_vie",
+    "status": "PUBLISHED 2026-11-12 ~09:45 Paris: IG https://www.instagram.com/reel/DfopkluCHYt/ FB https://www.facebook.com/reel/1409673324259100; TikTok added (same time)",
+    "vidiq_post_id": "b3ae0043-4e55-4e06-8f03-ad502c19da4b",
+    "youtube": "https://www.youtube.com/watch?v=194m902V3Ds (public now)"
+  },
+  {
+    "date": "2026-11-12",
+    "comedian": "Gabriel Iglesias",
+    "clip": "02_gabriel_iglesias_black_siri",
+    "status": "scheduled IG+FB 2026-11-12 21:00 Paris; TikTok added (same time)",
+    "vidiq_post_id": "8d127380-6249-46d5-a95a-7d7f3da4ad0d",
+    "youtube": "https://www.youtube.com/watch?v=H1N8lLi87Bo (public 21:00)"
+  },
+  {
+    "date": "2026-11-12",
+    "comedian": "Rachid El Baz & Tarek Badir",
+    "clip": "03_standup_alaoula_rachid_el_baz_tarek_badir",
+    "status": "skipped: Darija audio not transcribable reliably (drill shouting); replaced by Jamel Debbouze"
+  },
+  {
+    "date": "2026-11-12",
+    "comedian": "Redouane Bougheraba",
+    "clip": "04_redouane_bougheraba_controleurs",
+    "status": "scheduled IG+FB 2026-11-12 13:00 Paris; TikTok added (same time)",
+    "vidiq_post_id": "f4fc9dd0-906f-4306-8959-6d3d2d087bf1",
+    "youtube": "https://www.youtube.com/watch?v=CtASEqziLpQ (public 19:00)"
+  },
+  {
+    "date": "2026-11-12",
+    "comedian": "Jamel Debbouze",
+    "clip": "03_jamel_debbouze_ninjas",
+    "status": "scheduled IG+FB 2026-11-12 18:00 Paris; TikTok added (same time)",
+    "vidiq_post_id": "c2fd682d-1a05-43d4-85b4-1eb7b5ccdb1b",
+    "youtube": "https://www.youtube.com/watch?v=oC6JVmkqgnk (public 20:00)"
+  },
+  {
+    "date": "2026-11-13",
+    "comedian": "Blanche Gardin",
+    "clip": "01_blanche_gardin",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 23:00 Paris",
+    "vidiq_post_id": "99312163-c2fb-4e41-ae1c-ceafdf2015a4"
+  },
+  {
+    "date": "2026-11-13",
+    "comedian": "Rachid Badouri",
+    "clip": "02_rachid_badouri",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-14 09:30 Paris",
+    "vidiq_post_id": "986aa832-80d6-4a70-81a9-3a1fe1786122"
+  },
+  {
+    "date": "2026-11-13",
+    "comedian": "Sebastian Marx",
+    "clip": "03_sebastian_marx",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 20:00 Paris",
+    "vidiq_post_id": "6becae9d-463a-4ec7-b718-f585670b65e8"
+  },
+  {
+    "date": "2026-11-13",
+    "comedian": "Pierre Croce",
+    "clip": "04_pierre_croce",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 21:00 Paris",
+    "vidiq_post_id": "61bc8f76-dd1e-4626-ab0b-bf3b478612ed"
+  },
+  {
+    "date": "2026-11-13",
+    "comedian": "Guillermo Guizz",
+    "clip": "05_guillermo_guizz",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-13 22:00 Paris",
+    "vidiq_post_id": "cccfc554-6675-41d8-a1a8-de75c830a9b7"
+  },
+  {
+    "date": "2026-11-14",
+    "comedian": "Ilyès Djadel",
+    "clip": "01_ilyes_djadel",
+    "source": "https://www.youtube.com/watch?v=pM49eqvO-lE",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-14 22:00 Paris (standing approval; run delayed by worker restart)",
+    "vidiq_post_id": "c1d064f4-8233-4474-a7e0-4b337ce4bc1c",
+    "youtube": "https://www.youtube.com/watch?v=H0M-5OwAci4"
+  },
+  {
+    "date": "2026-11-14",
+    "comedian": "Sarah Lélé",
+    "clip": "02_sarah_lele",
+    "source": "https://www.youtube.com/watch?v=xlhQLTOMFaE (Tipik/Namur is a Joke, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 11:00 Paris (standing approval; run delayed by worker restart)",
+    "vidiq_post_id": "835162a9-7b5c-4381-a585-9b0641b7e9c2",
+    "youtube": "https://www.youtube.com/watch?v=nargRLB8yWE"
+  },
+  {
+    "date": "2026-11-14",
+    "comedian": "Vérino",
+    "clip": "03_verino",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg&t=1628s",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 13:00 Paris (standing approval; run delayed by worker restart)",
+    "vidiq_post_id": "f3db13c8-9675-42f5-9089-c24afe32cc10",
+    "youtube": "https://www.youtube.com/watch?v=gCNXiA1lrXk"
+  },
+  {
+    "date": "2026-11-14",
+    "comedian": "Nathanaël Rochat",
+    "clip": "04_nathanael_rochat",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg&t=2222s",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 16:00 Paris (standing approval; run delayed by worker restart)",
+    "vidiq_post_id": "f9f90e09-aaa6-4e95-b115-3213276f994f",
+    "youtube": "https://www.youtube.com/watch?v=ylwSSP5cspg"
+  },
+  {
+    "date": "2026-11-14",
+    "comedian": "P.E.",
+    "clip": "05_pe",
+    "source": "https://www.youtube.com/watch?v=gPnTQWWEZzg&t=3476s",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 18:00 Paris (standing approval; run delayed by worker restart)",
+    "vidiq_post_id": "2462515c-5bcb-4b5c-bd43-206db76ff419",
+    "youtube": "https://www.youtube.com/watch?v=OrYN4LuUf2U"
+  },
+  {
+    "date": "2026-11-15",
+    "comedian": "Booder (with Jamel Debbouze)",
+    "clip": "01_booder",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=7960s (full-show upload, channel not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-15 21:00 Paris (standing approval)",
+    "vidiq_post_id": "00b2abe8-33f1-4c89-8223-9f3d94249ade"
+  },
+  {
+    "date": "2026-11-16",
+    "comedian": "Malik Bentalha",
+    "clip": "01_malik_bentalha",
+    "source": "https://www.youtube.com/watch?v=xMdfaaEF-u8 (Marrakech du Rire 2018 - Le Frigo; channel not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 11:00 Paris (owner asked 2026-11-15; built ahead of the daily run)",
+    "vidiq_post_id": "08071c56-4542-4e1b-9153-b3587d99567d",
+    "youtube": "https://www.youtube.com/watch?v=VfXs9zV7KN4"
+  },
+  {
+    "date": "2026-11-16",
+    "comedian": "Sarah Lélé",
+    "clip": "02_sarah_lele",
+    "source": "https://www.youtube.com/watch?v=xlhQLTOMFaE&t=309s (Tipik upload)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 13:00 Paris (owner lineup, standing approval)",
+    "vidiq_post_id": "35ff1448-5c78-41ec-ab1d-8c992d25051e",
+    "youtube": "https://www.youtube.com/watch?v=JI4HgCkvHws"
+  },
+  {
+    "date": "2026-11-16",
+    "comedian": "Jamel Debbouze",
+    "clip": "03_jamel_debbouze",
+    "source": "https://www.youtube.com/watch?v=363RgMenp1g&t=386s (CANAL+ official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 16:00 Paris (owner lineup, standing approval)",
+    "vidiq_post_id": "cc92b629-50e3-40bd-bd17-ca4e51bc9f4e",
+    "youtube": "https://www.youtube.com/watch?v=JaC-QC1WIR8"
+  },
+  {
+    "date": "2026-11-16",
+    "comedian": "Gad Elmaleh",
+    "clip": "04_gad_elmaleh",
+    "source": "https://www.youtube.com/watch?v=Dyy-KRkdE2c&t=59s (ComediHa! official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 18:00 Paris (owner lineup, standing approval)",
+    "vidiq_post_id": "208eb9ba-a7dc-4608-9205-35c20fc6850e",
+    "youtube": "https://www.youtube.com/watch?v=6SZuj69HM8s"
+  },
+  {
+    "date": "2026-11-16",
+    "comedian": "Booder (Partie 2, with Jamel & Mbappé)",
+    "clip": "05_booder_partie2",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=8065s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-16 21:00 Paris (owner lineup, standing approval)",
+    "vidiq_post_id": "ae124302-df4a-481a-93b9-738cf9f73da0",
+    "youtube": "https://www.youtube.com/watch?v=qP1Ep8iedl4"
+  },
+  {
+    "date": "2026-11-17",
+    "comedian": "Jamel Debbouze (César 2023, Partie 2)",
+    "clip": "05_jamel_cesar_p2",
+    "source": "https://www.youtube.com/watch?v=363RgMenp1g",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 21:00 Paris",
+    "vidiq_post_id": "1c401eec-3dfb-4159-848e-6b4d365cb4e9",
+    "youtube": "https://www.youtube.com/watch?v=gNB8pjUfupY"
+  },
+  {
+    "date": "2026-11-17",
+    "comedian": "Nawel Madani",
+    "clip": "04_nawel_madani",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=2517s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 18:00 Paris",
+    "vidiq_post_id": "5f9da5fe-c80b-4b28-91af-8005b3741d65",
+    "youtube": "https://www.youtube.com/watch?v=qpX4as22Wo0"
+  },
+  {
+    "date": "2026-11-17",
+    "comedian": "Camille Lellouche & Jamel Debbouze",
+    "clip": "03_camille_lellouche",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=4541s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 16:00 Paris",
+    "vidiq_post_id": "8ddc08d0-06e1-40ad-adde-1657c9fec62b",
+    "youtube": "https://www.youtube.com/watch?v=lPCBuiq4PCc"
+  },
+  {
+    "date": "2026-11-17",
+    "comedian": "Jarry",
+    "clip": "01_jarry",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=3185s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 11:00 Paris",
+    "vidiq_post_id": "666d17c7-d180-4757-bb21-38c54ff18422",
+    "youtube": "https://www.youtube.com/watch?v=83X3dVBLVec"
+  },
+  {
+    "date": "2026-11-17",
+    "comedian": "Elie Semoun",
+    "clip": "02_elie_semoun",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=5832s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-17 13:00 Paris",
+    "vidiq_post_id": "6cb5e1a1-00d2-4b9e-8009-191b1a224ed0",
+    "youtube": "https://www.youtube.com/watch?v=CKYX2rPdZF8"
+  },
+  {
+    "date": "2026-11-18",
+    "comedian": "Jamel Debbouze (César 2023, Partie 3 — ninjas)",
+    "clip": "05_jamel_cesar_p3",
+    "source": "https://www.youtube.com/watch?v=363RgMenp1g&t=540s",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 21:00 Paris",
+    "vidiq_post_id": "ee42ad34-4b43-4161-bf00-22c7ef880064",
+    "youtube": "https://www.youtube.com/watch?v=y2G2Kf4Opps"
+  },
+  {
+    "date": "2026-11-18",
+    "comedian": "Alban Ivanov",
+    "clip": "04_alban_ivanov",
+    "source": "https://www.youtube.com/watch?v=6Ts0foAxeXw (Alban Ivanov (Marrakech du rire), to verify)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 16:00 Paris",
+    "vidiq_post_id": "a6cf1a5e-e645-4612-80b6-ba5d5cac10a6",
+    "youtube": "https://www.youtube.com/watch?v=zV8x8qY9a18"
+  },
+  {
+    "date": "2026-11-18",
+    "comedian": "Gad Elmaleh (couple / sommeil)",
+    "clip": "03_gad_elmaleh",
+    "source": "https://www.youtube.com/watch?v=Dyy-KRkdE2c&t=169s (ComediHa! official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 18:00 Paris",
+    "vidiq_post_id": "1e0e0a75-b7d1-49b9-a163-eca0e863d65b",
+    "youtube": "https://www.youtube.com/watch?v=-kpa15Lwem8"
+  },
+  {
+    "date": "2026-11-18",
+    "comedian": "Ilyès Djadel (Lourdes, Marrakech du Rire 2022)",
+    "clip": "01_ilyes_djadel",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6412s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 17:00 Paris",
+    "vidiq_post_id": "fb00d5be-772f-4f6d-9d70-21115d9ae612",
+    "youtube": "https://www.youtube.com/watch?v=WO1DC33miSg"
+  },
+  {
+    "date": "2026-11-18",
+    "comedian": "Maxime Gasteuil",
+    "clip": "02_maxime_gasteuil",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6933s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-18 19:30 Paris",
+    "vidiq_post_id": "cdd79bec-9ee5-40e4-9f31-d848bf5c2442",
+    "youtube": "https://www.youtube.com/watch?v=mbwKp4UxqHE"
+  },
+  {
+    "date": "2026-11-19",
+    "comedian": "Booder & Jamel (Partie 3, Mbappé + « Patrick Bruel »)",
+    "clip": "05_booder_partie3",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=8199s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 21:00 Paris",
+    "vidiq_post_id": "14382011-6c8b-4a16-ac2c-7b138008c11f",
+    "youtube": "https://www.youtube.com/watch?v=RMb7HLnvai8"
+  },
+  {
+    "date": "2026-11-19",
+    "comedian": "Caroline Vigneaux",
+    "clip": "02_caroline_vigneaux",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=7165s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 13:00 Paris",
+    "vidiq_post_id": "d8624c52-b3d5-454b-9300-8cd1c6576647",
+    "youtube": "https://www.youtube.com/watch?v=rri_DmIhdQ4"
+  },
+  {
+    "date": "2026-11-19",
+    "comedian": "Kev Adams",
+    "clip": "04_kev_adams",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=1608s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 18:00 Paris",
+    "vidiq_post_id": "ff91ee0f-62ce-4cdf-9252-5893787911c9",
+    "youtube": "https://www.youtube.com/watch?v=XzJftajEPv4"
+  },
+  {
+    "date": "2026-11-19",
+    "comedian": "Paul Mirabel",
+    "clip": "03_paul_mirabel",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=5067s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 16:00 Paris",
+    "vidiq_post_id": "c8629b9b-e7ab-4ad7-8cf3-73edd7fca817",
+    "youtube": "https://www.youtube.com/watch?v=RDFDbp739Fc"
+  },
+  {
+    "date": "2026-11-19",
+    "comedian": "Redouane Harjane",
+    "clip": "01_redouane_harjane",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=7481s (full-show upload, not verified official)",
+    "status": "published (scheduled) IG+FB+TikTok+YouTube 2026-11-19 11:00 Paris",
+    "vidiq_post_id": "68dd0aab-eb1f-46f2-8661-adfefa276454",
+    "youtube": "https://www.youtube.com/watch?v=bjon7KlrArk"
+  },
+  {
+    "date": "2026-11-20",
+    "comedian": "D'jal",
+    "clip": "02_djal_maroc",
+    "source": "https://www.youtube.com/watch?v=dvOlpXZV4ZA",
+    "status": "published (scheduled) IG+TikTok (long 2:26) + FB (60s cut) 2026-11-20 14:00 Paris",
+    "vidiq_post_id": "221ec4dd-6e3d-46aa-8b83-5f44b320598a",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-20",
+    "comedian": "Ahmed Sylla",
+    "clip": "01_ahmed_sylla",
+    "source": "https://www.youtube.com/watch?v=YpEqPvp1Z_o",
+    "status": "published (scheduled) IG+TikTok (long 3:12) + FB (51s cut) 2026-11-20 16:00 Paris",
+    "vidiq_post_id": "1bd22fd8-dab3-4228-a5e1-64de978eb5ed",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-20",
+    "comedian": "Jamel Debbouze (vacances au bled — gnous, owner request)",
+    "clip": "05_jamel_vacances",
+    "source": "https://www.youtube.com/watch?v=n8mPjor58HM",
+    "status": "published (scheduled) IG+TikTok (long 2:30) + FB (61s cut) 2026-11-20 21:00 Paris",
+    "vidiq_post_id": "37666d1b-e5db-4466-9473-5acb45c3a57e",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-20",
+    "comedian": "Djamil le Schlag",
+    "clip": "03_djamil_schlag",
+    "source": "https://www.youtube.com/watch?v=MM6uO2o1J2E",
+    "status": "published (scheduled) IG+TikTok (long 2:49, .ig.mp4) + FB (53s cut) 2026-11-20 18:00 Paris",
+    "vidiq_post_id": "a7dfc217-aa50-4a24-ada3-e21b3add634d",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-20",
+    "comedian": "Alban Ivanov (javelot)",
+    "clip": "04_alban_javelot",
+    "source": "https://www.youtube.com/watch?v=6Ts0foAxeXw&t=196s",
+    "status": "published (scheduled) IG+TikTok (long 3:00) + FB (54s cut) 2026-11-20 19:30 Paris",
+    "vidiq_post_id": "5d2b982e-8d84-451f-827c-a872b32878c5",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-21",
+    "comedian": "Paul Mirabel (sport)",
+    "clip": "02_paul_mirabel_sport",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=5372s",
+    "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 12:00 Paris",
+    "vidiq_post_id": "51da598f-5052-4daf-b775-6f4320688e73",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-21",
+    "comedian": "D'jal (grand-mère sorcière)",
+    "clip": "03_djal_grandmere",
+    "source": "https://www.youtube.com/watch?v=dvOlpXZV4ZA",
+    "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 16:00 Paris",
+    "vidiq_post_id": "ef19fd34-3ba4-4855-848e-3c14d90b9cc0",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-21",
+    "comedian": "Kev Adams (hammam)",
+    "clip": "01_kev_hammam",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=1745s",
+    "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 18:30 Paris",
+    "vidiq_post_id": "0f4baf47-b2ba-4e29-9cc4-a9ba557f194c",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-21",
+    "comedian": "Jamel Debbouze (psy — père)",
+    "clip": "04_jamel_pere",
+    "source": "https://www.youtube.com/watch?v=n8mPjor58HM",
+    "status": "published (scheduled) IG+TikTok+FB, ONE short edit (51-75 s, new growth rules) 2026-11-21 21:00 Paris",
+    "vidiq_post_id": "1b0325d5-68bc-40b2-9041-2b8eb27754ef",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-22",
+    "comedian": "Ilyès Djadel (faux cils)",
+    "clip": "01_ilyes_cils",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6150s",
+    "status": "published (scheduled) IG+TikTok+FB 62 s, 2026-11-22 12:00 Paris",
+    "vidiq_post_id": "986789e3-3957-4aa6-aab5-ff4a9e83a75c",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-22",
+    "comedian": "Maxime Gasteuil (DJ Thierry)",
+    "clip": "02_gasteuil_dj",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=6749s",
+    "status": "published (scheduled) IG+TikTok+FB 48 s, 2026-11-22 16:00 Paris",
+    "vidiq_post_id": "4dee522b-3841-44f6-98ef-5083fb628b52",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-22",
+    "comedian": "Kev Adams (lettre du voisin, Partie 1)",
+    "clip": "03_kev_lettre_p1",
+    "source": "https://www.youtube.com/watch?v=hWLRmXRqr_E&t=1818s",
+    "status": "published (scheduled) IG+TikTok+FB 73 s, 2026-11-22 18:30 Paris. PARTIE 2 (his reply, cues 49-79 of the same cut) promised for 2026-11-23 21:00",
+    "vidiq_post_id": "186e3a5b-5085-4bd2-ab61-ec7bafffe5cd",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-22",
+    "comedian": "Jamel Debbouze (psy, Partie 2 famille)",
+    "clip": "04_jamel_famille",
+    "source": "https://www.youtube.com/watch?v=n8mPjor58HM",
+    "status": "published (scheduled) IG+TikTok+FB 76 s, 2026-11-22 21:00 Paris",
+    "vidiq_post_id": "a4343c03-6251-4f56-a5cf-1046c3a6a9d6",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-23",
+    "comedian": "Jamel Debbouze (aires de repos)",
+    "clip": "01_jamel_aires",
+    "status": "published (scheduled) TikTok+FB 2026-11-23 12:00 Paris (IG paused)",
+    "vidiq_post_id": "4bef0165-559a-4d3d-9d83-b58afb6a10f6",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-23",
+    "comedian": "Ilyès Djadel (lycée catholique)",
+    "clip": "02_ilyes_lycee",
+    "status": "published (scheduled) TikTok+FB 2026-11-23 16:00 Paris (IG paused)",
+    "vidiq_post_id": "82031d9a-046a-4e39-b4f2-d7ce8ada6d20",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-23",
+    "comedian": "Paul Mirabel (guide rando)",
+    "clip": "03_mirabel_rando",
+    "status": "published (scheduled) TikTok+FB 2026-11-23 18:30 Paris (IG paused)",
+    "vidiq_post_id": "d09cc914-b626-461a-8259-e3232f6f78e1",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-23",
+    "comedian": "Kev Adams (lettre, Partie 2)",
+    "clip": "04_kev_lettre_p2",
+    "status": "published (scheduled) TikTok+FB 2026-11-23 21:00 Paris (IG paused)",
+    "vidiq_post_id": "7c6ddb15-fc05-4c70-a3de-096908de8720",
+    "youtube": null
+  },
+  {
+    "date": "2026-11-23",
+    "vidiq_post_id": "760336cd-9657-4adc-b4be-89edbe2a7a39",
+    "project": "05_gasteuil_plot",
+    "postId": "760336cd-9657-4adc-b4be-89edbe2a7a39",
+    "publishAt": "2026-11-23T13:00:00Z",
+    "hook": "Ton pote bourré à la sortie de boîte",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "hWLRmXRqr_E Maxime Gasteuil"
+  },
+  {
+    "date": "2026-11-23",
+    "vidiq_post_id": "fa90a097-cc6b-4585-bef8-3fff9b1aa788",
+    "project": "06_gasteuil_canape",
+    "postId": "fa90a097-cc6b-4585-bef8-3fff9b1aa788",
+    "publishAt": "2026-11-23T18:45:00Z",
+    "hook": "Comment les mecs préviennent leur copine",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "hWLRmXRqr_E Maxime Gasteuil"
+  },
+  {
+    "date": "2026-11-24",
+    "project": "01_radi_gta6",
+    "postId": "fe0b54a5-23aa-4389-8af2-00b421bec9b2",
+    "publishAt": "2026-11-24T19:00:00Z",
+    "hook": "Amine Radi : la France a dépassé GTA 6",
+    "platforms": [
+      "FACEBOOK_PAGES"
+    ],
+    "source": "owner-supplied reel (Amine Radi TikTok/IG), FB only: TikTok watermark + his own TikTok original"
+  },
+  {
+    "date": "2026-11-24",
+    "project": "02_bougheraba_spectateur",
+    "postId": "298ec63f-fa63-461f-92f7-dd38df6d40c1",
+    "publishAt": "2026-11-24T12:00:00Z",
+    "hook": "Ils ramènent leur bébé au spectacle",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "ulaB1ynI7P0 Redouane Bougheraba"
+  },
+  {
+    "date": "2026-11-24",
+    "project": "04_bougheraba_argent",
+    "postId": "ddf06bfc-f0e9-44ab-80ab-371854c30f80",
+    "publishAt": "2026-11-24T17:00:00Z",
+    "hook": "Il découvre le salaire d'un chauffeur de tram",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "h0lH-LMWMkU Redouane Bougheraba"
+  },
+  {
+    "date": "2026-11-24",
+    "project": "06_jamel_psy",
+    "postId": "e6d5f453-452b-4c5d-a39d-e2cb336628ae",
+    "publishAt": "2026-11-24T14:30:00Z",
+    "hook": "La thérapie dans la famille de Jamel",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "n8mPjor58HM Jamel cues 1-28"
+  },
+  {
+    "date": "2026-11-24",
+    "project": "07_sylla_taekwondo",
+    "postId": "55c5033f-6d64-4ecb-9f01-3418f4722fd0",
+    "publishAt": "2026-11-24T20:30:00Z",
+    "hook": "Ahmed Sylla et son seul cours de taekwondo",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "rrb7djpKjnA 7:00-8:28"
+  },
+  {
+    "date": "2026-11-25",
+    "project": "01_sylla_rentree",
+    "postId": "516c6b9a-2e87-4bfa-9e4f-c8b16e78f47b",
+    "publishAt": "2026-11-25T06:00:00Z",
+    "hook": "Ahmed Sylla et le jour de la rentrée",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "rrb7djpKjnA 3:12-4:01"
+  },
+  {
+    "date": "2026-11-25",
+    "project": "03_fary_legging",
+    "postId": "ac07d746-3922-42ed-8b80-c9706cba6538",
+    "publishAt": "2026-11-25T12:00:00Z",
+    "hook": "Fary et les videurs",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "iFryEGEo4-o"
+  },
+  {
+    "date": "2026-11-25",
+    "project": "04_bougheraba_violets",
+    "postId": "701d7cc9-1c13-47c8-b465-9b33f6273f5f",
+    "publishAt": "2026-11-25T17:00:00Z",
+    "hook": "Bougheraba et Kiki",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "anlo2hF_svY"
+  },
+  {
+    "date": "2026-11-25",
+    "project": "02_sylla_fil",
+    "postId": "509af2af-2fd9-41f4-8b4c-ea2a5677aabe",
+    "publishAt": "2026-11-25T20:30:00Z",
+    "hook": "Sylla fil à retordre",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "source": "rrb7djpKjnA 0:42-1:20"
+  },
+  {
+    "date": "2026-11-25-yt",
+    "postId": "d473006f-69cf-4d91-9255-f2bf5e62941a",
+    "publishAt": "now",
+    "hook": "YT Sylla rentrée",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-25-yt",
+    "postId": "86873784-20be-41f8-ae58-aa4b3d54c866",
+    "publishAt": "2026-11-25T12:00:00Z",
+    "hook": "YT Fary",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-25-yt",
+    "postId": "38eb6c53-cbcd-4bb3-8ca9-806ec2283522",
+    "publishAt": "2026-11-25T17:00:00Z",
+    "hook": "YT Bougheraba Kiki",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-25-yt",
+    "postId": "03c97e1c-2603-4474-86ad-5626613f6716",
+    "publishAt": "2026-11-25T20:30:00Z",
+    "hook": "YT Sylla fil",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "project": "01_bouderbala_diplomes",
+    "postId": "e6586987-e730-4bc4-a94a-70075a80cdf9",
+    "publishAt": "2026-11-26T14:30:00Z",
+    "hook": "Bouderbala diplômes",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "project": "06_bougheraba_dents",
+    "postId": "6eebb2fb-72b0-4c50-a509-fce43f783de1",
+    "publishAt": "2026-11-26T19:00:00Z",
+    "hook": "Bougheraba dents",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-26-yt",
+    "postId": "aeddf006-302d-4aa7-b010-e1c973ee62bc",
+    "publishAt": "2026-11-26T14:30:00Z",
+    "hook": "YT Bouderbala",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-26-yt",
+    "postId": "7d419f60-a815-442a-a38b-821af90d3271",
+    "publishAt": "2026-11-26T19:00:00Z",
+    "hook": "YT Bougheraba dents",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "project": "08_sarah_lele_coupe",
+    "postId": "c3161a97-5bf3-4b38-9493-b469dda57268",
+    "publishAt": "2026-11-26T20:30:00Z",
+    "hook": "Sarah Lélé Coupe du monde 2018",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-27-cancelled",
+    "project": "01_sarah_can",
+    "postId": "f69e18fc-38ce-4d78-a9c2-299ab1f72065",
+    "publishAt": "2026-11-27T12:00:00Z",
+    "hook": "Sarah Lélé Wakanda",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "note": "owner: no African comedians; TT/FB cancelled, YT kept its time (owner to remove in Studio)"
+  },
+  {
+    "date": "2026-11-27-cancelled",
+    "project": "02_sarah_solidarite",
+    "postId": "651e960c-3021-4d39-bdef-e1940aa2ebd7",
+    "publishAt": "2026-11-27T17:00:00Z",
+    "hook": "Sarah Lélé solidarité",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "note": "owner: no African comedians; TT/FB cancelled, YT kept its time (owner to remove in Studio)"
+  },
+  {
+    "date": "2026-11-27",
+    "project": "03_mae_oncle",
+    "postId": "857d1b80-bad4-47a7-a8bf-caef4c4d044f",
+    "publishAt": "2026-11-27T19:00:00Z",
+    "hook": "Maë oncle (Djadel Show)",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-27-cancelled",
+    "project": "ig_top3",
+    "postId": "63162090-2ba8-42f4-ac0a-9f469dfcf343",
+    "publishAt": "2026-11-27T20:30:00Z",
+    "hook": "Top 3 punchlines semaine (voix owner, original)",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "note": "owner: Top 3 useless, cancelled"
+  },
+  {
+    "date": "2026-11-27",
+    "project": "tt_dl",
+    "postId": "358ace6a-8619-4b67-a848-5210ceec7f66",
+    "publishAt": "2026-11-27T20:30:00Z",
+    "hook": "Ahmed Sylla Marrakech 11 min (owner TikTok link, full)",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "project": "01_sofia_50000",
+    "postId": "84012585-79da-4bea-a485-e951821a2037",
+    "publishAt": "2026-11-28T07:00:00Z",
+    "hook": "Sofia 50 000 € parking",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "project": "02_gala_trottoir",
+    "postId": "a899a618-c6e7-488a-8741-74650c993eee",
+    "publishAt": "2026-11-28T17:00:00Z",
+    "hook": "Montreux gala trottoir",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "project": "03_wiesel_comptable",
+    "postId": "b5c27b6c-328d-4b46-9080-cfe93b631e0f",
+    "publishAt": "2026-11-28T19:00:00Z",
+    "hook": "Thomas Wiesel comptable",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "project": "04_wiesel_passion",
+    "postId": "51f33dd5-f894-4e0e-b62d-6c2c36255f01",
+    "publishAt": "2026-11-28T20:30:00Z",
+    "hook": "Thomas Wiesel passion discrète",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-28-yt",
+    "project": "01_sofia",
+    "postId": "fd3f7430-479e-49b2-818b-f13a77f68453",
+    "publishAt": "2026-11-28T08:06:00Z",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-28-yt",
+    "project": "02_gala",
+    "postId": "86ca82f8-1297-4e94-8f2b-1f901fe395f8",
+    "publishAt": "2026-11-28T17:00:00Z",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-28-yt",
+    "project": "03_wiesel_comptable",
+    "postId": "09a17993-6a24-496a-9d2b-7201750881fc",
+    "publishAt": "2026-11-28T19:00:00Z",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "project": "01_wiesel_entretien",
+    "postId": "74446209-d4d1-4d85-8e7f-8f9563b5274f",
+    "publishAt": "2026-11-29T12:00:00Z",
+    "hook": "ex en référence",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "project": "02_wiesel_data",
+    "postId": "614a0ead-5b22-45d3-b2aa-fe4ae4665213",
+    "publishAt": "2026-11-29T14:30:00Z",
+    "hook": "19 500 francs data analyst",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "project": "03_wiesel_coloscopie",
+    "postId": "02e18e0e-2061-4785-bf2d-fc9244b63bd5",
+    "publishAt": "2026-11-29T17:00:00Z",
+    "hook": "coloscopies",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "project": "01_wiesel_happiness",
+    "postId": "163b260c-6249-4ccf-92b3-08e40b8827e1",
+    "publishAt": "2026-11-30T06:00:00Z",
+    "hook": "Chief Happiness Officer",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "project": "02_wiesel_mails",
+    "postId": "04198bdf-7b63-43f9-91dc-78644ae38279",
+    "publishAt": "2026-11-30T07:00:00Z",
+    "hook": "mails passifs-agressifs",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "project": "03_wiesel_linkedin",
+    "postId": "212afbb4-a9e3-403a-91d3-24fcd8274828",
+    "publishAt": "2026-11-30T12:00:00Z",
+    "hook": "slashing / LinkedIn",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "project": "04_wiesel_beyonce",
+    "postId": "82986a7d-1a4b-470b-83bd-6c0e03e1089a",
+    "publishAt": "2026-11-30T14:30:00Z",
+    "hook": "Kim/Beyoncé",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "project": "05_wiesel_sommeil",
+    "postId": "f6a0227a-d7f4-4601-b5c5-147bae0e4734",
+    "publishAt": "2026-11-30T17:00:00Z",
+    "hook": "sommeil/téléphone",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "project": "06_waly_tigre",
+    "postId": "caf60928-ea12-4207-8294-c9c19be3e943",
+    "publishAt": "2026-11-30T19:00:00Z",
+    "hook": "Waly Dia tigre",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "faab9ab4-328f-4ceb-b6f4-40eb6a203a4f"
+  },
+  {
+    "date": "2026-11-30-yt",
+    "project": "wiesel_data",
+    "postId": "614a0ead-5b22-45d3-b2aa-fe4ae4665213",
+    "publishAt": "2026-11-30T08:10:00Z",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-30-yt",
+    "project": "wiesel_coloscopie",
+    "postId": "02e18e0e-2061-4785-bf2d-fc9244b63bd5",
+    "publishAt": "2026-11-30T17:00:00Z",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-11-30-yt",
+    "project": "waly_tigre",
+    "postId": "caf60928-ea12-4207-8294-c9c19be3e943",
+    "publishAt": "2026-11-30T19:00:00Z",
+    "platforms": [
+      "YOUTUBE"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "project": "01_walter",
+    "postId": "cb1caf1d-cd81-46cd-8b96-80dc9b3cf4f5",
+    "publishAt": "2026-12-02T19:00:00Z",
+    "hook": "Walter alcool",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "uploadId": "e7c21a51-f255-4e01-bfbf-3dc02dd62913"
+  },
+  {
+    "date": "2026-12-02",
+    "project": "02_pe",
+    "postId": "66c5110c-d5e5-4e77-b8f9-eb0589911c2f",
+    "publishAt": "2026-12-02T20:30:00Z",
+    "hook": "Belge seum Waterloo",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "uploadId": "16fc2673-d37d-403e-af98-19b00842f8fa"
+  },
+  {
+    "date": "2026-12-02",
+    "project": "03_waly_2017",
+    "postId": "73c99e2f-7059-42b7-8089-def66b3ccb66",
+    "publishAt": "2026-12-02T21:45:00Z",
+    "hook": "Waly Dia évasion fiscale",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "uploadId": "c60288f5-727d-49f4-b186-65fc4ab7592f"
+  },
+  {
+    "date": "2026-12-03",
+    "project": "03_short_a",
+    "postId": "0c375242-1e16-46b9-93be-e4566c2b624c",
+    "publishAt": "2026-12-03T07:00:00Z",
+    "hook": "Waly Dia Mordor",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "dd6a0dbf-54b6-462a-9b8e-2991d19c89c1"
+  },
+  {
+    "date": "2026-12-04",
+    "project": "01_wiesel_keynes",
+    "postId": "3f89802e-2f3f-4004-82f4-ac1f302cf70e",
+    "publishAt": "2026-12-04T07:00:00Z",
+    "hook": "Keynes 15h",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "4c7e4f65-2e33-49be-abc7-4b3fccb224ba"
+  },
+  {
+    "date": "2026-12-05",
+    "project": "01_wiesel_burnout",
+    "postId": "4d8693e6-93f9-408b-a01c-aff19893bd79",
+    "publishAt": "2026-12-05T14:30:00Z",
+    "hook": "burn-out / robots",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "577728fb-8c9f-4927-96d6-d18249823867"
+  },
+  {
+    "date": "2026-12-05",
+    "project": "02_bentalha",
+    "postId": "f68ba322-6cd0-4cdb-8d54-1d8ffd71d82f",
+    "publishAt": "now",
+    "hook": "Malik Bentalha programmation (owner FB link)",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "bbfc52e0-126f-4698-a61b-590a1eb1acfb"
+  },
+  {
+    "date": "2026-12-06",
+    "project": "01_sylla_rentree",
+    "postId": "05fa598b-a45b-4c43-8e35-31a087cdd2de",
+    "publishAt": "now",
+    "hook": "Sylla fil aspirateur + rentrée",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "4fd4dc8c-45cf-427b-8b61-942d3e38f64b"
+  },
+  {
+    "date": "2026-12-06",
+    "project": "02_diot_noel",
+    "postId": "f66e6812-af5c-49a5-a477-fb99e83a5441",
+    "publishAt": "now",
+    "hook": "Pierre Diot Père Noël",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "uploadId": "8b99cf86-ea72-4c31-a5a1-9ce2d2093458"
+  },
+  {
+    "date": "2026-12-06",
+    "project": "03_lafesse_lezard",
+    "postId": "64c5cf29-2608-4bd1-bb42-488efbb78d25",
+    "publishAt": "now",
+    "hook": "Lafesse lézard",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "5b126a40-b576-40d0-af90-4b04818256de"
+  },
+  {
+    "date": "2026-12-07",
+    "project": "01_lafesse_ambassade",
+    "postId": "7d89e927-3557-4c16-8f18-bbfda9f0402c",
+    "publishAt": "2026-12-07T07:00:00Z",
+    "hook": "Lafesse ambassade d'Italie pizza (owner FB link 1Dt9ALzR4B)",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "bda9bed4-502b-4ea9-8c33-1373fb89578c"
+  },
+  {
+    "date": "2026-12-08",
+    "project": "01_lafesse_transfert",
+    "postId": "85a57e35-2135-4be5-a325-85023ca0b748",
+    "publishAt": "2026-12-08T07:00:00Z",
+    "hook": "Lafesse transfert d'appel Deauville",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "9088faec-969e-4913-b5c8-17e0ccc8ab24"
+  },
+  {
+    "date": "2026-12-11",
+    "project": "stickman_t02_punchy",
+    "postId": "47b4f63e-2bd5-466b-bc41-941c5f451be1",
+    "publishAt": "now",
+    "hook": "Punchy appli productivité",
+    "platforms": [
+      "INSTAGRAM",
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "uploadId": "000da53d-8b08-4523-93f5-0c3fa1384ca6"
+  },
+  {
+    "date": "2026-12-11",
+    "project": "01_gad_whatsapp",
+    "postId": "e9be62bb-51fc-4af9-8e38-c3fedd81cfff",
+    "publishAt": "2026-12-11T10:00:00Z",
+    "hook": "Gad WhatsApp alerte poésie",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES",
+      "YOUTUBE"
+    ],
+    "uploadId": "57382c72-a7e1-4f63-8dc7-00764f568d52"
+  },
+  {
+    "date": "2026-12-11",
+    "project": "03_gad_monaco",
+    "postId": "09b59ea7-0a13-4e84-88a4-be5028d32f17",
+    "publishAt": "2026-12-11T12:00:00Z",
+    "hook": "Gad Elmaleh maman au palais de Monaco",
+    "platforms": [
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "uploadId": "8af98d0a-6fd4-408c-a496-70bb4733309a"
+  },
+  {
+    "date": "2026-12-11",
+    "project": "04_foresti",
+    "postId": "81a6cb54-09bd-485e-8a66-758862bae5ab",
+    "publishAt": "2026-12-11T14:30:00Z",
+    "hook": "Foresti maman négociatrice",
+    "platforms": [
+      "tiktok",
+      "facebook",
+      "youtube(2026-12-12T08:05Z)"
+    ],
+    "uploadId": "e0ebf8b3-3b8e-433a-9652-9ed606188908"
+  },
+  {
+    "date": "2026-12-12",
+    "project": "photo_Gad",
+    "postId": "0eebf157-987b-4046-9533-d46b69bab0ed",
+    "publishAt": "2026-12-12T12:22:00Z",
+    "hook": "photo Gad amoureux",
+    "platforms": [
+      "facebook"
+    ],
+    "uploadId": null
+  },
+  {
+    "date": "2026-12-12",
+    "project": "photo_Foresti",
+    "postId": "cbd392ff-5104-48f1-940d-0d8d48001636",
+    "publishAt": "2026-12-12T13:30:00Z",
+    "hook": "photo Foresti amoureux",
+    "platforms": [
+      "facebook"
+    ],
+    "uploadId": null
+  },
+  {
+    "date": "2026-12-12",
+    "project": "photo_jamel",
+    "postId": "aaa1f3c2-6641-4a1d-9cfb-3b38a02ca3bf",
+    "publishAt": "2026-12-12T14:30:00Z",
+    "hook": "photo Jamel amoureux (Wikimedia CC BY-SA)",
+    "platforms": [
+      "facebook"
+    ],
+    "uploadId": null
+  },
+  {
+    "date": "2026-12-13",
+    "project": "01_sylla_origami",
+    "postId": "d424db52-6bb8-47a3-9eb6-934dffea32d4",
+    "publishAt": "2026-12-13T07:00:00Z",
+    "hook": "Sylla: Nous sommes en guerre",
+    "platforms": [
+      "tiktok",
+      "facebook",
+      "youtube(draft, 08:10Z)"
+    ],
+    "uploadId": "5c81fd40-bc40-42f1-ac2b-6160f14c22a6"
+  },
+  {
+    "date": "2026-12-13",
+    "project": "02_sylla_biden",
+    "postId": "facaeb0c-54ea-4ff9-902c-f9e660d1f5a2",
+    "publishAt": "2026-12-13T17:00:00Z",
+    "hook": "Sylla: Joe Badoit",
+    "platforms": [
+      "tiktok",
+      "facebook"
+    ],
+    "uploadId": "e25793ec-8552-4564-a226-26469eee03f7"
+  },
+  {
+    "date": "2026-12-14",
+    "project": "01_sylla_macron",
+    "postId": "42773aea-60f2-4512-a07b-34d71d6fa0b3",
+    "publishAt": "2026-12-14T07:00:00Z",
+    "hook": "Sylla: 5 ans = un quinquennat",
+    "platforms": [
+      "tiktok",
+      "facebook"
+    ],
+    "uploadId": "4bf3ffa7-2586-448a-9deb-d33feb8368df"
+  },
+  {
+    "date": "2026-12-14",
+    "project": "02_malik_college",
+    "postId": "06a35484-a26b-4720-9516-df23620cc9cd",
+    "publishAt": "2026-12-14T12:00:00Z",
+    "hook": "Malik: la techno au collège",
+    "platforms": [
+      "tiktok",
+      "facebook"
+    ],
+    "uploadId": "f519ca52-5a14-48fd-9612-dcb0d1b0c542"
+  },
+  {
+    "date": "2026-12-14",
+    "project": "07_foresti_routine",
+    "postId": "13d885ce-f462-4075-91a9-b9babc86f77b",
+    "publishAt": "2026-12-14T19:00:00Z",
+    "hook": "Les femmes détestent la routine",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ],
+    "uploadId": "d040bb5c-424d-43dc-9c98-05cd4227ff9b"
+  }
 ]
