@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #13","theme":"space","cover":"The tallest mountain we know","title":"How tall is the biggest volcano in the solar system?",
+"scenes":[
+{"say":"Mount Everest. Nearly nine kilometers above sea level.","big":"8.8 km","count":true,"sub":"Tallest mountain on Earth"},
+{"say":"Now look at Mars. Olympus Mons rises about twenty two kilometers.","big":"~22 km","count":true,"sub":"Olympus Mons, Mars","visual":"planets","objs":[["Mars",1,[200,90,60],"mars"]]},
+{"say":"That is about two and a half Everests stacked on top of each other.","big":"2.5x Everest","sub":"Measured from its base"},
+{"say":"And it is about six hundred kilometers wide. Roughly the size of Arizona.","big":"~600 km wide","count":true,"sub":"About the size of Arizona"},
+{"say":"Standing on the edge, the summit would be past the horizon. Follow for more.","big":"Zoom out","sub":"Too wide to see the top"}]}
