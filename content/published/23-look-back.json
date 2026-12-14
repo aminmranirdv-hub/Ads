@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #12","theme":"space","cover":"Every time you look up, you see the past","title":"How far back in time are you looking at night?",
+"scenes":[
+{"say":"The Moon you see is one point three seconds old.","big":"1.3 s","sub":"Moonlight's trip to your eyes","visual":"clock"},
+{"say":"The Sun, eight minutes old.","big":"8 min","sub":"Sunlight's trip to Earth","visual":"clock"},
+{"say":"The nearest star, over four years old.","big":"4.2 years","count":true,"sub":"Proxima Centauri","visual":"distance"},
+{"say":"And the Andromeda galaxy? How old is that light?","big":"Andromeda?","sub":"Take a guess","visual":"fakeout"},
+{"say":"Two and a half million years. It left before humans existed. Follow for more.","big":"2.5 million years","count":true,"sub":"You are looking at the past"}]}
