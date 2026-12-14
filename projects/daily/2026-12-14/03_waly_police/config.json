@@ -1,0 +1,111 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   59,
+   81
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Flic à 5 sur 20 😂",
+ "highlight_words": [
+  "baleine",
+  "boulangerie",
+  "Kellogg"
+ ],
+ "cues": {
+  "59": [
+   "Et parfois, ils les acceptent à 5 sur",
+   "And sometimes they accept them at 5 out of"
+  ],
+  "60": [
+   "20",
+   "20"
+  ],
+  "61": [
+   "selon les besoins du service.",
+   "depending on the needs of the service."
+  ],
+  "62": [
+   "Qui a besoin de ce service ?",
+   "Who needs this service?"
+  ],
+  "63": [
+   "Déjà, quel adulte à 5 sur 20 au concours",
+   "First, what adult gets 5 out of 20 on the"
+  ],
+  "64": [
+   "de police ? Faut le voir, le concours de",
+   "police exam? You should see the police exam,"
+  ],
+  "65": [
+   "police, c'est des colloriages.",
+   "it's coloring books."
+  ],
+  "66": [
+   "C'est des points numérotés à relier",
+   "It's numbered dots to connect"
+  ],
+  "67": [
+   "chronologiquement.",
+   "in order."
+  ],
+  "68": [
+   "À la fin, ça fait une baleine.",
+   "At the end, it makes a whale."
+  ],
+  "69": [
+   "Ça veut dire que concrètement, t'as 5 sur",
+   "So basically you got 5 out of"
+  ],
+  "70": [
+   "20 au jeu qui est derrière la boîte de",
+   "20 on the game on the back of the"
+  ],
+  "71": [
+   "Kellogg. Ça en dit beaucoup sur qui tu es.",
+   "cereal box. That says a lot about who you are."
+  ],
+  "72": [
+   "Un CAP Boulangerie, t'as 5 sur 20.",
+   "A bakery diploma, you get 5 out of 20."
+  ],
+  "73": [
+   "Tu n'as pas le CAP Boulangerie.",
+   "You don't get the bakery diploma."
+  ],
+  "74": [
+   "Ça veut dire que t'as pas le droit de",
+   "It means you're not allowed to"
+  ],
+  "75": [
+   "faire du pain.",
+   "make bread."
+  ],
+  "76": [
+   "On considère que tu n'es pas en capacité",
+   "They consider you're not capable"
+  ],
+  "77": [
+   "de manipuler de la farine.",
+   "of handling flour."
+  ],
+  "78": [
+   "Par contre un flic à 5 sur 20 est en capacité",
+   "But a cop with 5 out of 20 is capable"
+  ],
+  "79": [
+   "de manipuler une arme chargée. Allez, va",
+   "of handling a loaded weapon, go on,"
+  ],
+  "80": [
+   "dehors, interagis avec des gens au",
+   "out you go, interact with random people,"
+  ],
+  "81": [
+   "hasard. On verra bien ce qu'il se passe.",
+   "we'll see what happens."
+  ]
+ },
+ "effects": []
+}

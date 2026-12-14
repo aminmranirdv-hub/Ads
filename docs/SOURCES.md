@@ -110,3 +110,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - 2026-12-14 imports: Malik Bentalha « Le collège » JCC 2012 yqI5hfBExw8; Kev Adams extrait PKgjtj-Y7nk (Voilà Voilà mousse au chocolat). Kev Young Man Show rAEmkWBy0fg: import failed.
 - Malik Bentalha « Le collège » yqI5hfBExw8 publié 2026-12-14 (techno, notes). Évités: Mamadou/couscous. Reste: C est pas sorcier 4:37-5:30.
 - 2026-12-14 imports (plan relance volume): Waly Dia LA POLICE rqdFypjPdOc (Zénith 2025); Bougheraba dd9FCq9rMfk, MbUCPGIIH_A; Alban Ivanov JCC la vie de couple X-5DQjnNHqM, Les D.E.P. lxKClek6IH4. Waly Masculinistes vFFeiqNPoT0 introuvable.
+- Waly LA POLICE rqdFypjPdOc: caméras multiples, Waly petit et position variable (cadrage fixe impossible), contenu politique: NON publié. Alban couple X-5DQjnNHqM: 55s vertical, lignes limites: non publié. Alban D.E.P. lxKClek6IH4 632x360: rejeté.
