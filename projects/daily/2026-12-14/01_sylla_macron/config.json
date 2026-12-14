@@ -1,0 +1,132 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   2,
+   20
+  ],
+  [
+   21,
+   26
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "5 ans, c'est un quinquennat 😂",
+ "highlight_words": [
+  "Macron",
+  "quinquennat",
+  "manette"
+ ],
+ "cues": {
+  "2": [
+   "5 ans que je ne suis pas monté sur scène,",
+   "5 years since I've been on stage,"
+  ],
+  "3": [
+   "5 ans c'est trop long,",
+   "5 years is too long,"
+  ],
+  "4": [
+   "ah non, 5 ans c'est long,",
+   "oh no, 5 years is long,"
+  ],
+  "5": [
+   "5 ans c'est un quinquennat.",
+   "5 years is a presidential term."
+  ],
+  "6": [
+   "On s'est pas vu pendant 1 Macron,",
+   "We haven't seen each other for 1 Macron,"
+  ],
+  "7": [
+   "et si tu regardes bien 1 Macron c'est plus",
+   "and if you look closely, 1 Macron is longer"
+  ],
+  "8": [
+   "long que 5 ans, tu vois le délire ou pas ?",
+   "than 5 years, you see the joke or not?"
+  ],
+  "9": [
+   "Non mais t'as pas l'impression que ça fait",
+   "Don't you feel like he's been there"
+  ],
+  "10": [
+   "plus de 20 ans qu'il est là le monsieur,",
+   "for over 20 years, this guy,"
+  ],
+  "11": [
+   "il veut pas quitter le pouvoir ?",
+   "he doesn't want to leave power?"
+  ],
+  "12": [
+   "Je veux dire il est là, il joue au poly",
+   "I mean he's there, playing Polly"
+  ],
+  "13": [
+   "pocket le monsieur, tu vois le délire ?",
+   "Pocket, you see the joke?"
+  ],
+  "14": [
+   "Non, c'est toi Premier Ministre.",
+   "No, you're Prime Minister."
+  ],
+  "15": [
+   "Non, j'aime pas, maintenant c'est toi.",
+   "No, I don't like it, now it's you."
+  ],
+  "16": [
+   "Non, j'aime pas, tu veux pas essayer, toi ?",
+   "No, I don't like it, don't you want to try?"
+  ],
+  "17": [
+   "",
+   ""
+  ],
+  "18": [
+   "Ça y est Manu, lâche la manette, lâche la",
+   "That's it Manu, let go of the controller,"
+  ],
+  "19": [
+   "manette",
+   "let go of the controller"
+  ],
+  "20": [
+   "! Oh non !",
+   "! Oh no!"
+  ],
+  "21": [
+   "Vous inquiétez pas, on va en parler de Macron.",
+   "Don't worry, we'll talk about Macron."
+  ],
+  "22": [
+   "",
+   ""
+  ],
+  "23": [
+   "Normalement, après ce spectacle, j'ai deux",
+   "Normally, after this show, I have two"
+  ],
+  "24": [
+   "contrôles fiscales.",
+   "tax audits."
+  ],
+  "25": [
+   "Vous inquiétez pas,",
+   "Don't worry,"
+  ],
+  "26": [
+   "ça va se passer.",
+   "it'll be fine."
+  ]
+ },
+ "effects": [
+  {
+   "type": "zoom",
+   "word": "manette",
+   "nth": 1,
+   "offset": -0.4,
+   "dur": 2.0,
+   "scale": 1.12
+  }
+ ]
+}

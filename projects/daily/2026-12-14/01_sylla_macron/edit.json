@@ -1,0 +1,82 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.28,
+      "x1": 0.68,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-14_01_sylla_macron",
+  "comedian": "Ahmed Sylla",
+  "source": {
+    "file": "source.mp4",
+    "title": "Ahmed Sylla - Origami",
+    "url": "https://www.youtube.com/watch?v=zBPeosW5Y7c",
+    "channel": "M6"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "Macron",
+    "quinquennat",
+    "manette"
+  ],
+  "publishing": {
+    "hooks": [
+      "5 ans, c'est un quinquennat 😂"
+    ],
+    "youtube_title": "Ahmed Sylla : « 5 ans, c'est un quinquennat » 😂 #shorts",
+    "caption": "lâche la manette manu 😂 #ahmedsylla #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 1.91,
+      "out": 9.26
+    },
+    {
+      "in": 9.6,
+      "out": 12.96
+    },
+    {
+      "in": 13.67,
+      "out": 36.59
+    },
+    {
+      "in": 36.94,
+      "out": 40.17
+    },
+    {
+      "in": 47.17,
+      "out": 56.81
+    }
+  ],
+  "zooms": [
+    {
+      "at": 30.79,
+      "dur": 2.0,
+      "scale": 1.12
+    }
+  ],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "5 ans, c'est un quinquennat 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

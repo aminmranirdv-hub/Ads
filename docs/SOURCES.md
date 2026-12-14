@@ -106,3 +106,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 
 - Ahmed Sylla Origami `zBPeosW5Y7c` publié 2026-12-13 (Covid/PQ/Nous sommes en guerre, cues 39-83). Reste: Joe Biden 3:18-4:30, Macron 0:00-0:37.
 - Sylla Origami `zBPeosW5Y7c` Joe Badoit 3:18-4:31 publié 2026-12-13 (2e clip). Reste: Macron intro 0:00-0:37.
+- Sylla Origami zBPeosW5Y7c intro Macron 0:02-0:56 publié 2026-12-14 (source épuisée).
