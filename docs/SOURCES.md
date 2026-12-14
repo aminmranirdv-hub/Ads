@@ -109,3 +109,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - Sylla Origami zBPeosW5Y7c intro Macron 0:02-0:56 publié 2026-12-14 (source épuisée).
 - 2026-12-14 imports: Malik Bentalha « Le collège » JCC 2012 yqI5hfBExw8; Kev Adams extrait PKgjtj-Y7nk (Voilà Voilà mousse au chocolat). Kev Young Man Show rAEmkWBy0fg: import failed.
 - Malik Bentalha « Le collège » yqI5hfBExw8 publié 2026-12-14 (techno, notes). Évités: Mamadou/couscous. Reste: C est pas sorcier 4:37-5:30.
+- 2026-12-14 imports (plan relance volume): Waly Dia LA POLICE rqdFypjPdOc (Zénith 2025); Bougheraba dd9FCq9rMfk, MbUCPGIIH_A; Alban Ivanov JCC la vie de couple X-5DQjnNHqM, Les D.E.P. lxKClek6IH4. Waly Masculinistes vFFeiqNPoT0 introuvable.
