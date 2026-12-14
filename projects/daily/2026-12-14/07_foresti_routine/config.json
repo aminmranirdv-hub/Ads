@@ -1,0 +1,155 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   1,
+   34
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Les femmes détestent la routine 😂",
+ "highlight_words": [
+  "Zara",
+  "routine",
+  "aventurières"
+ ],
+ "cues": {
+  "1": [
+   "Les femmes, c'est des vrais aventurières,",
+   "Women are real adventurers,"
+  ],
+  "2": [
+   "quand ils pensent.",
+   "when you think about it."
+  ],
+  "3": [
+   "En tout cas, les deux, c'est nous, les",
+   "In any case, we're the"
+  ],
+  "4": [
+   "vraies chasseresses.",
+   "real huntresses."
+  ],
+  "5": [
+   "C'est toujours les femmes, c'est toujours",
+   "It's always women, it's always"
+  ],
+  "6": [
+   "nous qui avons la pulsion du dehors,",
+   "us who have the urge to go out,"
+  ],
+  "7": [
+   "la pulsion de la découverte, du renouveau.",
+   "the urge for discovery, for something new."
+  ],
+  "8": [
+   "Enfin, je veux dire, qui organise les",
+   "I mean, who plans"
+  ],
+  "9": [
+   "vacances ? Qui a toujours",
+   "the holidays? Who always"
+  ],
+  "10": [
+   "envie de déménager, de refaire la déco, c",
+   "wants to move, redo the decor,"
+  ],
+  "11": [
+   "'est pas pour rien ?",
+   "it's not for nothing, right?"
+  ],
+  "12": [
+   "Puis de toute façon, pardon, mais j'ai",
+   "Besides, sorry, but I've"
+  ],
+  "13": [
+   "jamais vu dans un couple,",
+   "never seen in a couple,"
+  ],
+  "14": [
+   "le samedi après-midi, une meuf affalée sur",
+   "on a Saturday afternoon, a girl slumped"
+  ],
+  "15": [
+   "son canapé, avec son mec qui s'agite à",
+   "on her couch, with her guy bouncing"
+  ],
+  "16": [
+   "côté, allez on bouge, s'il te",
+   "around her: come on let's go out,"
+  ],
+  "17": [
+   "plaît, putain,",
+   "please, damn,"
+  ],
+  "18": [
+   "j'en sais rien, on fait un tour, on marche",
+   "I don't know, let's take a walk, walk"
+  ],
+  "19": [
+   "sans buts, oui on marche sans buts, ou",
+   "with no goal, yes we walk with no goal, or"
+  ],
+  "20": [
+   "j'en sais rien, mais on marche devant",
+   "I don't know, but we walk past"
+  ],
+  "21": [
+   "chez Zara, voilà,",
+   "Zara, there you go,"
+  ],
+  "22": [
+   "on a jamais vu ça, j'assure",
+   "you've never seen that, I swear"
+  ],
+  "23": [
+   "que non, parce que, parce que",
+   "you haven't, because,"
+  ],
+  "24": [
+   "contrairement à tout ce qu'on nous l'a",
+   "contrary to everything we've been"
+  ],
+  "25": [
+   "fait croire, les femmes détestent la",
+   "led to believe, women hate"
+  ],
+  "26": [
+   "stabilité,",
+   "stability,"
+  ],
+  "27": [
+   "les femmes détestent la routine,",
+   "women hate routine."
+  ],
+  "28": [
+   "C'est pour ça, messieurs, d'ailleurs, que",
+   "That's why, gentlemen, in"
+  ],
+  "29": [
+   "dans votre couple, tu vois bien qu'au",
+   "your couple, you notice that at"
+  ],
+  "30": [
+   "moment où tout va pour le mieux.",
+   "the moment when everything is going great..."
+  ],
+  "31": [
+   "Qu'est-ce qu'elle fait, votre femme ?",
+   "What does she do to your wife?"
+  ],
+  "32": [
+   "Elle cherche la merde.",
+   "She looks for trouble."
+  ],
+  "33": [
+   "Parce qu'elle s'ennuie, tu comprends ?",
+   "Because she's bored, you understand?"
+  ],
+  "34": [
+   "Donc, elle cherche la merde.",
+   "So she looks for trouble."
+  ]
+ },
+ "effects": []
+}

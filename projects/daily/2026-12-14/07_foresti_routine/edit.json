@@ -1,0 +1,72 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Sarah Lélé + Namur is a Joke / Tipik with link."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.3,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-14_07_foresti_routine",
+  "comedian": "Florence Foresti",
+  "source": {
+    "file": "source.mp4",
+    "title": "Florence Foresti - Les femmes détestent la routine - Boys Boys Boys",
+    "url": "https://www.youtube.com/watch?v=cMvob7hGbvE",
+    "channel": "CANAL+"
+  },
+  "subtitles": "subs.fixed.srt",
+  "highlight_words": [
+    "Zara",
+    "routine",
+    "aventurières"
+  ],
+  "publishing": {
+    "hooks": [
+      "Les femmes détestent la routine 😂"
+    ],
+    "youtube_title": "Foresti : les femmes détestent la routine 😂 #shorts",
+    "caption": "les femmes détestent la routine 😂 #florenceforesti #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 0.0,
+      "out": 59.56
+    },
+    {
+      "in": 67.94,
+      "out": 71.6
+    },
+    {
+      "in": 72.18,
+      "out": 74.46
+    },
+    {
+      "in": 75.14,
+      "out": 80.37
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Les femmes détestent la routine 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ],
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  }
+}
