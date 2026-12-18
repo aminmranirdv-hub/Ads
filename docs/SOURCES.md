@@ -113,3 +113,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - Waly LA POLICE rqdFypjPdOc: caméras multiples, Waly petit et position variable (cadrage fixe impossible), contenu politique: NON publié. Alban couple X-5DQjnNHqM: 55s vertical, lignes limites: non publié. Alban D.E.P. lxKClek6IH4 632x360: rejeté.
 - Foresti 5y6K2Ng58-E: montage avec décors+sous-titres incrustés, rejeté. Foresti routine cMvob7hGbvE (Canal+ Boys Boys Boys) importé. Gad+Kev ZqYfWZxkz9M: 89s avec danseuses, rejeté.
 - Foresti routine Canal+ Boys Boys Boys cMvob7hGbvE: cues 1-34 publié 2026-12-14 (TikTok+FB 19:00Z).
+- Malik C est pas sorcier yqI5hfBExw8 4:37-5:30 publié 2026-12-18 12:00Z (TikTok+FB+YT). Source épuisée (suite = cannabis/vulgaire, évitée).
