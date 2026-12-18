@@ -1,0 +1,72 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.22,
+      "x1": 0.78,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-18_01_malik_sorcier",
+  "comedian": "Malik Bentalha",
+  "source": {
+    "file": "source.mp4",
+    "title": "Malik Bentalha - Le collège (C'est pas sorcier)",
+    "url": "https://www.youtube.com/watch?v=yqI5hfBExw8",
+    "channel": "Jamel Comedy Club"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "Jamy",
+    "Fred",
+    "volcan"
+  ],
+  "publishing": {
+    "hooks": [
+      "Le truc dans C'est pas sorcier 😂"
+    ],
+    "youtube_title": "Malik Bentalha : C'est pas sorcier 😂 #shorts",
+    "caption": "le mec dans le camion de c'est pas sorcier 😂 #malikbentalha #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 277.04,
+      "out": 305.85
+    },
+    {
+      "in": 306.75,
+      "out": 315.69
+    },
+    {
+      "in": 316.81,
+      "out": 326.21
+    },
+    {
+      "in": 327.01,
+      "out": 332.83
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Le truc dans C'est pas sorcier 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   167,
+   192
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Le truc dans C'est pas sorcier 😂",
+ "highlight_words": [
+  "Jamy",
+  "Fred",
+  "volcan"
+ ],
+ "cues": {
+  "167": [
+   "D'ailleurs, à cette époque, fin collège,",
+   "By the way, end of middle school,"
+  ],
+  "168": [
+   "début lycée, que j'ai découvert mon",
+   "start of high school, I discovered"
+  ],
+  "169": [
+   "programme favori, C'est pas sorcier.",
+   "my favorite show, C'est pas sorcier."
+  ],
+  "170": [
+   "Je suis un grand fan de C'est pas sorcier,",
+   "I'm a huge fan of C'est pas sorcier,"
+  ],
+  "171": [
+   "C'est pas sorcier, c'est magnifique.",
+   "it's magnificent."
+  ],
+  "172": [
+   "C'est deux mecs, t'as un mec qui est",
+   "It's two guys: one is always"
+  ],
+  "173": [
+   "toujours dans un camion, Jamy,",
+   "in a truck, Jamy,"
+  ],
+  "174": [
+   "et un autre mec qui va au charbon dans des",
+   "and another who goes into"
+  ],
+  "175": [
+   "endroits super dangereux, Fred.",
+   "super dangerous places, Fred."
+  ],
+  "176": [
+   "Et le mec qui va au charbon dans des",
+   "And the guy in the dangerous places"
+  ],
+  "177": [
+   "endroits super dangereux, il intervient",
+   "cuts in during the show, like:"
+  ],
+  "178": [
+   "pendant l'émission, tu sais genre, mais",
+   "but Jamy, why is it hot"
+  ],
+  "179": [
+   "Jamy, pourquoi il fait chaud en haut du",
+   "at the top of a volcano?"
+  ],
+  "180": [
+   "volcan ?",
+   ""
+  ],
+  "181": [
+   "Là, tu regardes l'écran, l'écran s'éteint,",
+   "You look at the screen, it goes off,"
+  ],
+  "182": [
+   "il se tourne, ça fait un truc genre...",
+   "he turns around and does this..."
+  ],
+  "183": [
+   "Alors,",
+   "So,"
+  ],
+  "184": [
+   "pourquoi il fait chaud en haut du volcan ?",
+   "why is it hot at the top of a volcano?"
+  ],
+  "185": [
+   "C'est très simple.",
+   "It's very simple."
+  ],
+  "186": [
+   "C'est très simple,",
+   "It's very simple,"
+  ],
+  "187": [
+   "Fred.",
+   "Fred."
+  ],
+  "188": [
+   "Pourquoi il fait chaud en haut du volcan ?",
+   "Why is it hot at the top of a volcano?"
+  ],
+  "189": [
+   "C'est dû au magma qui subit une récession",
+   "It's due to magma going through a recession"
+  ],
+  "190": [
+   "",
+   ""
+  ],
+  "191": [
+   "Les effets spéciaux de France 3, 50 euros",
+   "France 3 special effects, 50 euros"
+  ],
+  "192": [
+   "de budget, un camion, un tabouret, allez !",
+   "budget, a truck, a stool, go!"
+  ]
+ },
+ "effects": []
+}
