@@ -114,3 +114,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - Foresti 5y6K2Ng58-E: montage avec décors+sous-titres incrustés, rejeté. Foresti routine cMvob7hGbvE (Canal+ Boys Boys Boys) importé. Gad+Kev ZqYfWZxkz9M: 89s avec danseuses, rejeté.
 - Foresti routine Canal+ Boys Boys Boys cMvob7hGbvE: cues 1-34 publié 2026-12-14 (TikTok+FB 19:00Z).
 - Malik C est pas sorcier yqI5hfBExw8 4:37-5:30 publié 2026-12-18 12:00Z (TikTok+FB+YT). Source épuisée (suite = cannabis/vulgaire, évitée).
+- 2026-12-19 imports: Haroun qdqIc-uzdbA, Mohamed Nouar -vBZ5-FM6aw, Amelle Chahbi z3_-Xt4fhwo (1080p). Foresti OZE5gLXcNZc et Gad SYmhFWN8Rbc: introuvables.
