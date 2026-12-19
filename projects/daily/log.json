@@ -1246,5 +1246,27 @@
       "YOUTUBE"
     ],
     "uploadId": "72de105e-b17d-44f1-ae58-4a128110aaa4"
+  },
+  {
+    "date": "2026-12-19",
+    "project": "03_chahbi_messages",
+    "postId": "f0636f96-2711-441e-bed9-c6791b5ecf3c",
+    "publishAt": "2026-12-19T17:00:00Z",
+    "hook": "Les 3 messages sur le répondeur",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "project": "02_nouar_pauvre",
+    "postId": "adaa0ef0-e246-4c89-998d-94af446e88c2",
+    "publishAt": "2026-12-19T19:00:00Z",
+    "hook": "Chez moi, on jette pas le shampoing",
+    "platforms": [
+      "TIKTOK",
+      "FACEBOOK_PAGES"
+    ]
   }
 ]
