@@ -1,0 +1,66 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.2,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-19_03_chahbi_messages",
+  "comedian": "Amelle Chahbi",
+  "source": {
+    "file": "source.mp4",
+    "title": "Amelle Chahbi - Jamel Comedy Club",
+    "url": "https://www.youtube.com/watch?v=z3_-Xt4fhwo",
+    "channel": "Jamel Comedy Club"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "message",
+    "radin",
+    "pourboire"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "Amelle Chahbi : les 3 messages vocaux 😂 #shorts",
+    "caption": "les 3 messages sur le répondeur 😂 #amellechahbi #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 71.95,
+      "out": 98.64
+    },
+    {
+      "in": 99.79,
+      "out": 122.72
+    },
+    {
+      "in": 131.22,
+      "out": 157.24
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Ses 3 messages sur le répondeur 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

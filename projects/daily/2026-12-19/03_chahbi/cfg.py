@@ -1,0 +1,45 @@
+import json
+fr = {}; en = {}
+def a(n, f, e): fr[n] = f; en[n] = e
+a(34, "Je suis trop jalouse, trop jalouse et trop", "I'm too jealous, too jealous and too")
+a(35, "parano. La dernière fois, j'ai essayé d'", "paranoid. Last time, I tried to")
+a(36, "appeler mon mec, il était sur messagerie,", "call my boyfriend, voicemail,")
+a(37, "je lui laisse un message.", "so I leave him a message.")
+a(38, "Allô ? Ouais bébé, c'est Amel.", "Hello? Yeah babe, it's Amel.")
+a(39, "Vas-y, rappelle-moi, il est 22h, on", "Call me back, it's 10pm, we")
+a(40, "peut peut-être prendre un verre ensemble.", "could maybe grab a drink.")
+a(41, "Bisou, à tout à l'heure, tu me manques mon", "Kiss, see you later, I miss you my")
+a(42, "amour. Bisou, bisou, bisou,", "love. Kiss, kiss, kiss,")
+a(43, "bisou.", "kiss.")
+a(44, "Deuxième message, 23h30.", "Second message, 11:30pm.")
+a(45, "Allô ?", "Hello?")
+a(46, "T'es avec une meuf, c'est ça ?", "You're with another girl, is that it?")
+a(47, "Écoute, on a besoin de parler,", "Listen, we need to talk,")
+a(48, "c'est important de communiquer, parlons,", "communication is important, let's talk,")
+a(49, "soyons des adultes,", "let's be adults,")
+a(50, "je t'embrasse.", "love you.")
+a(51, "Troisième message, 1h du matin.", "Third message, 1am.")
+a(52, "Allô ? Écoute-moi bien ce que je vais te", "Hello? Listen to what I'm about to")
+a(53, "dire, espèce de petite ordure, va.", "tell you, you little scumbag.")
+a(54, "Et j'espère que t'as eu un accident.", "And I hope you had an accident.")
+a(59, "On me dit « t'es folle » ?", "You call me crazy?")
+a(60, "Moi je suis folle, mais lui c'était un", "Me, crazy, but he was a")
+a(61, "radin.", "cheapskate.")
+a(62, "Un radin, vraiment : quand on allait", "A real one: when we went")
+a(63, "au restaurant, sur le menu au lieu de", "to a restaurant, on the menu, instead of")
+a(64, "choisir les plats, il choisissait les prix,", "picking dishes, he picked prices,")
+a(65, "comme ça, il paniquait, avec une goutte de", "like that, panicking, with a drop of")
+a(66, "sueur sur le front.", "sweat on his forehead.")
+a(67, "Une fois il a payé, c'était un radin,", "Once he paid, he was a cheapskate,")
+a(68, "mais il a payé quand même, mais il ne", "but he paid anyway, but he never")
+a(69, "laissait jamais de pourboire.", "left a tip.")
+a(70, "Une fois,", "One time,")
+a(71, "j'ai laissé le pourboire, je me suis", "I left the tip, I turned")
+a(72, "retournée, il a repris le pourboire comme", "around, he took the tip back like")
+a(73, "un vampire.", "a vampire.")
+cues = {str(n): [fr[n], en[n]] for n in fr}
+json.dump({"trans_lang": "en", "ranges": [[34, 54], [59, 73]], "end_pad": 1.2,
+           "hook": "Ses 3 messages sur le répondeur 😂",
+           "highlight_words": ["message", "radin", "pourboire"],
+           "cues": cues, "effects": []},
+          open("config.json", "w"), ensure_ascii=False, indent=1)

@@ -1,0 +1,207 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   153,
+   199
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Chez moi, on jette pas le shampoing 😂",
+ "highlight_words": [
+  "shampoing",
+  "gâteaux",
+  "pouce"
+ ],
+ "cues": {
+  "153": [
+   "Depuis que j'écoute les femmes parler,",
+   "Since I started listening to women talk,"
+  ],
+  "154": [
+   "les mecs, vous allez me comprendre.",
+   "guys, you'll understand me."
+  ],
+  "155": [
+   "Toutes les femmes parlent sans",
+   "All women talk without"
+  ],
+  "156": [
+   "transition. Elles font :",
+   "transitions. They go:"
+  ],
+  "157": [
+   "T'as fait la vaisselle ?",
+   "Did you do the dishes?"
+  ],
+  "158": [
+   "",
+   ""
+  ],
+  "159": [
+   "T'as acheté des chaussures ?",
+   "Did you buy shoes?"
+  ],
+  "160": [
+   "",
+   ""
+  ],
+  "161": [
+   "Les transitions, ça sert à rien !",
+   "Transitions are pointless!"
+  ],
+  "162": [
+   "Je suis comédien, mais toujours",
+   "I'm a comedian, but still"
+  ],
+  "163": [
+   "pauvre, hein !",
+   "broke!"
+  ],
+  "164": [
+   "J'ai l'habitude, j'ai grandi dans une",
+   "I'm used to it, I grew up in a"
+  ],
+  "165": [
+   "famille modeste. Un enfant",
+   "modest family. A kid"
+  ],
+  "166": [
+   "riche, qui a grandi dans une famille riche,",
+   "who grew up rich,"
+  ],
+  "167": [
+   "prend une douche, la bouteille de",
+   "takes a shower, the shampoo bottle"
+  ],
+  "168": [
+   "shampoing se vide, il la jette !",
+   "runs out, he throws it away!"
+  ],
+  "169": [
+   "Chez moi, ça ne se passe pas",
+   "At my place, it doesn't"
+  ],
+  "170": [
+   "comme ça, hein !",
+   "work like that!"
+  ],
+  "171": [
+   "Quand je prends une douche et que la",
+   "When I take a shower and the"
+  ],
+  "172": [
+   "bouteille de shampoing se vide,",
+   "shampoo bottle runs out,"
+  ],
+  "173": [
+   "je voulais la jeter, ma mère arrivait derrière,",
+   "I wanted to throw it, my mom comes up behind me,"
+  ],
+  "174": [
+   "elle me bloquait et...",
+   "she stops me and..."
+  ],
+  "175": [
+   "« Mais rajoute de l'eau, au secours ! »",
+   "\"Just add water, for heaven's sake!\""
+  ],
+  "176": [
+   "",
+   ""
+  ],
+  "177": [
+   "On était tellement pauvres, on a acheté",
+   "We were so poor, we bought"
+  ],
+  "178": [
+   "ce paquet de gâteaux, je sais pas si vous",
+   "this pack of cookies, I don't know if you"
+  ],
+  "179": [
+   "connaissez, un euro les gâteaux secs.",
+   "know them, one euro dry cookies."
+  ],
+  "180": [
+   "Tu le mets dans l'armoire, personne",
+   "You put it in the cupboard, nobody"
+  ],
+  "181": [
+   "ne veut le manger.",
+   "wants to eat it."
+  ],
+  "182": [
+   "Ce paquet qui fait changer les cafards",
+   "That pack that makes cockroaches"
+  ],
+  "183": [
+   "de direction : « non, pas celui-là ! »",
+   "change direction: \"not that one!\""
+  ],
+  "184": [
+   "",
+   ""
+  ],
+  "185": [
+   "Ce paquet, tu le reconnais, il y a écrit dessus",
+   "You know that pack, it says on it"
+  ],
+  "186": [
+   "« Premier prix, pour les plus",
+   "\"Basic brand, for the poorest"
+  ],
+  "187": [
+   "",
+   ""
+  ],
+  "188": [
+   "pauvres d'entre vous », il y a un pouce",
+   "of you\", there's a thumb"
+  ],
+  "189": [
+   "dessus.",
+   "on it."
+  ],
+  "190": [
+   "Ce pouce, quand tu le vois, tu te dis : « Hé,",
+   "That thumb, when you see it, you think: \"Hey,"
+  ],
+  "191": [
+   "t'es en galère, toi ! »",
+   "you're struggling!\""
+  ],
+  "192": [
+   "Ma mère n'est jamais allée à l'école,",
+   "My mom never went to school,"
+  ],
+  "193": [
+   "elle ne parle pas français.",
+   "she doesn't speak French."
+  ],
+  "194": [
+   "",
+   ""
+  ],
+  "195": [
+   "Si, elle parle français.",
+   "Actually, she does speak French."
+  ],
+  "196": [
+   "Seulement quand elle est énervée.",
+   "Only when she's angry."
+  ],
+  "197": [
+   "Elle m'insulte en arabe et elle finit",
+   "She insults me in Arabic and always"
+  ],
+  "198": [
+   "toujours ses phrases en français.",
+   "ends her sentences in French."
+  ],
+  "199": [
+   "C'est bizarre.",
+   "Weird, right?"
+  ]
+ },
+ "effects": []
+}

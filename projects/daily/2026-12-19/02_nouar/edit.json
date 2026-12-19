@@ -1,0 +1,66 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.2,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-19_02_nouar_pauvre",
+  "comedian": "Mohamed Nouar",
+  "source": {
+    "file": "source.mp4",
+    "title": "Mohamed Nouar - Jamel Comedy Club",
+    "url": "https://www.youtube.com/watch?v=-vBZ5-FM6aw",
+    "channel": "Jamel Comedy Club"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "shampoing",
+    "gâteaux",
+    "pouce"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "Nouar : chez moi on jette pas le shampoing 😂 #shorts",
+    "caption": "chez moi on jette pas le shampoing 😂 #mohamednouar #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 255.35,
+      "out": 264.12
+    },
+    {
+      "in": 266.06,
+      "out": 304.34
+    },
+    {
+      "in": 308.52,
+      "out": 332.72
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Chez moi, on jette pas le shampoing 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
