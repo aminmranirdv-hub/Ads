@@ -1,0 +1,143 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   34,
+   64
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "La tête qu'on fait tous dans l'ascenseur 😂",
+ "highlight_words": [
+  "ascenseur",
+  "495",
+  "moucher"
+ ],
+ "cues": {
+  "34": [
+   "Au fond, tu vois un mec se moucher, et",
+   "Across the room, you see a guy blow his nose, and"
+  ],
+  "35": [
+   "après il regarde… pourquoi ?",
+   "then he looks… why?"
+  ],
+  "36": [
+   "Il y a vraiment une chance pour",
+   "Is there really a chance"
+  ],
+  "37": [
+   "que ce qu'il y trouve n'ait rien à voir",
+   "that what he finds in there has nothing to do"
+  ],
+  "38": [
+   "avec ce qu'il a envoyé, sérieux ?",
+   "with what he sent in, seriously?"
+  ],
+  "39": [
+   "Allez, je continue juste pour voir si",
+   "Okay, I'll keep going just to see if"
+  ],
+  "40": [
+   "on est profondément les mêmes.",
+   "we're deeply the same."
+  ],
+  "41": [
+   "Vous êtes dans un ascenseur, il y a quelqu",
+   "You're in an elevator, someone"
+  ],
+  "42": [
+   "'un qui court pour le prendre,",
+   "is running to catch it,"
+  ],
+  "43": [
+   "vous appuyez sur le bouton qui ferme les",
+   "you press the button that closes the"
+  ],
+  "44": [
+   "portes, on est d'accord ?",
+   "doors, right?"
+  ],
+  "45": [
+   "Il t'a rien fait, tu le connais pas, tu",
+   "He did nothing to you, you don't know him, you"
+  ],
+  "46": [
+   "deviens méchant.",
+   "turn mean."
+  ],
+  "47": [
+   "Et t'es là : allez, lui, j",
+   "And you're like: come on, him,"
+  ],
+  "48": [
+   "'aime pas.",
+   "I don't like him."
+  ],
+  "49": [
+   "Il y en a même qui rajoutent un truc",
+   "Some even add something"
+  ],
+  "50": [
+   "terrible.",
+   "terrible."
+  ],
+  "51": [
+   "",
+   ""
+  ],
+  "52": [
+   "",
+   ""
+  ],
+  "53": [
+   "",
+   ""
+  ],
+  "54": [
+   "Tu rentres dans l'ascenseur, hein ?",
+   "You step into the elevator, right?"
+  ],
+  "55": [
+   "Tu fais ta tête d'ascenseur.",
+   "You put on your elevator face."
+  ],
+  "56": [
+   "Je sais pas qui a inventé cette tête d",
+   "I don't know who invented this elevator"
+  ],
+  "57": [
+   "'ascenseur. On fait tous la même tête dans",
+   "face. We all make the same face in"
+  ],
+  "58": [
+   "un ascenseur.",
+   "an elevator."
+  ],
+  "59": [
+   "Dès que nos regards se croisent,",
+   "As soon as our eyes meet,"
+  ],
+  "60": [
+   "",
+   ""
+  ],
+  "61": [
+   "tu te mets à lire la pancarte.",
+   "you start reading the sign."
+  ],
+  "62": [
+   "6 personnes.",
+   "6 people."
+  ],
+  "63": [
+   "495 kilos.",
+   "495 kilos."
+  ],
+  "64": [
+   "Tu te mets à peser les gens, peut-être.",
+   "You start weighing people, maybe."
+  ]
+ },
+ "effects": []
+}

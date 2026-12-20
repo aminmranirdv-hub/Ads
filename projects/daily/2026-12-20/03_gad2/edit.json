@@ -1,0 +1,78 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.2,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-20_03_gad_ascenseur",
+  "comedian": "Gad Elmaleh",
+  "source": {
+    "file": "source.mp4",
+    "title": "Gad Elmaleh - Sans tambour ni trompette",
+    "url": "https://www.youtube.com/watch?v=2SH6c6ccdRA",
+    "channel": "Comédie+"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "ascenseur",
+    "495",
+    "moucher"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "Gad Elmaleh : la tête dans l'ascenseur 😂 #shorts",
+    "caption": "la tête qu'on fait tous dans l'ascenseur 😂 #gadelmaleh #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 78.7,
+      "out": 83.21
+    },
+    {
+      "in": 85.04,
+      "out": 90.48
+    },
+    {
+      "in": 91.5,
+      "out": 111.98
+    },
+    {
+      "in": 119.81,
+      "out": 130.47
+    },
+    {
+      "in": 135.4,
+      "out": 141.28
+    },
+    {
+      "in": 142.92,
+      "out": 147.62
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "La tête qu'on fait tous dans l'ascenseur 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

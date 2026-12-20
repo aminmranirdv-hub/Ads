@@ -1,0 +1,82 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.2,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-20_04_alban_vodka",
+  "comedian": "Alban Ivanov",
+  "source": {
+    "file": "source.mp4",
+    "title": "Alban Ivanov - Vie privée - Jamel Comedy Club",
+    "url": "https://www.youtube.com/watch?v=yTwjEiwA3PU",
+    "channel": "Jamel Comedy Club"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "vodka",
+    "couple",
+    "bonbon"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "Alban Ivanov : Ivanov, c'est aussi une vodka 😂 #shorts",
+    "caption": "ivanov c'est aussi une marque de vodka 😂 #albanivanov #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 74.72,
+      "out": 89.77
+    },
+    {
+      "in": 91.37,
+      "out": 94.84
+    },
+    {
+      "in": 162.28,
+      "out": 172.49
+    },
+    {
+      "in": 173.16,
+      "out": 184.85
+    },
+    {
+      "in": 186.13,
+      "out": 203.56
+    },
+    {
+      "in": 220.9,
+      "out": 226.36
+    },
+    {
+      "in": 226.9,
+      "out": 242.78
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Ivanov, c'est aussi une marque de vodka 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
