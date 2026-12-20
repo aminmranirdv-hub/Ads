@@ -1281,5 +1281,18 @@
    "YOUTUBE(pending 08:05Z)"
   ],
   "uploadId": "37e7f747-a70e-49ca-bccf-18012c7b2f67"
+ },
+ {
+  "date": "2026-12-20",
+  "project": "04_alban_vodka",
+  "postId": "6eafe2be-8b73-49d3-bba1-70fc9fe97a20",
+  "publishAt": "2026-12-20T14:30:00Z",
+  "hook": "Ivanov, c'est aussi une marque de vodka 😂",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE"
+  ],
+  "uploadId": "8895f37a-7677-462b-bcab-be5b3b246f46"
  }
 ]
