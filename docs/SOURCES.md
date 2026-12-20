@@ -116,3 +116,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - Malik C est pas sorcier yqI5hfBExw8 4:37-5:30 publié 2026-12-18 12:00Z (TikTok+FB+YT). Source épuisée (suite = cannabis/vulgaire, évitée).
 - 2026-12-19 imports: Haroun qdqIc-uzdbA, Mohamed Nouar -vBZ5-FM6aw, Amelle Chahbi z3_-Xt4fhwo (1080p). Foresti OZE5gLXcNZc et Gad SYmhFWN8Rbc: introuvables.
 - Amelle Chahbi z3_-Xt4fhwo cues 34-54,59-73 publié 12-19 17:00Z; Mohamed Nouar -vBZ5-FM6aw cues 153-199 publié 12-19 19:00Z. Haroun qdqIc-uzdbA: écarté (racisme/religion).
+- 2026-12-20 imports: Gad « Sans tambour » 2SH6c6ccdRA cues 1-33 publié 12-20 12:00Z (reste: ascenseur 1:32-2:30). Waly Dia Suisse D0rCkxnPM28 (1080p): écarté, sous-titres/logo incrustés + contenu politique/pédophile. Basse résolution rejetées: Foresti/Jamel wJhiSYeRSb0 (480p), La barre de fer GH6Bf3sVwDg (240p), Gad iPhone _HzsF4crtQc (320p). vQxm9dJcjoE introuvable.
