@@ -1,0 +1,219 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   49,
+   65
+  ],
+  [
+   83,
+   93
+  ],
+  [
+   223,
+   238
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "En Suisse, même les pauvres roulent en BMW 😂",
+ "highlight_words": [
+  "BMW",
+  "Genève",
+  "Nutella"
+ ],
+ "cues": {
+  "49": [
+   "Vous êtes riches ?",
+   "Are you rich?"
+  ],
+  "50": [
+   "Ah, votre parking, c'est un cliché déjà.",
+   "Ah, your parking lot is already a cliché."
+  ],
+  "51": [
+   "Maserati, Porsche, Ferrari, il y a",
+   "Maserati, Porsche, Ferrari, there are"
+  ],
+  "52": [
+   "quelques pauvres en BMW, mais c'est tout,",
+   "a few poor people in BMWs, but that's it,"
+  ],
+  "53": [
+   "quoi. Je vais déplacer la voiture.",
+   "okay. I'll go move the car."
+  ],
+  "54": [
+   "Euh non, non, ça va. Tu sais, on a",
+   "Uh no, no, it's fine. You know, we have"
+  ],
+  "55": [
+   "la route de la soie, la route des épices, ici",
+   "the Silk Road, the spice route, here"
+  ],
+  "56": [
+   "c'est la route du blé, d'accord ?",
+   "it's the road of the dough, okay?"
+  ],
+  "57": [
+   "Tous les chemins mènent à Rome, mais tous",
+   "All roads lead to Rome, but all"
+  ],
+  "58": [
+   "les comptes mènent à Genève, hein.",
+   "accounts lead to Geneva, right."
+  ],
+  "59": [
+   "On a vérifié : rien qu'au canton",
+   "We checked: in the canton"
+  ],
+  "60": [
+   "de Genève, il y a 20 % de millionnaires.",
+   "of Geneva alone, there are 20% millionaires."
+  ],
+  "61": [
+   "Peut-être que tu compares à la France, c'",
+   "Maybe you're comparing to France,"
+  ],
+  "62": [
+   "est 0,1 % de millionnaires.",
+   "it's 0.1% millionaires."
+  ],
+  "63": [
+   "Ouais, bon, en même temps, les millionnaires",
+   "Yeah, well, the millionaires"
+  ],
+  "64": [
+   "de chez nous, ils viennent se planquer",
+   "from our country come hide"
+  ],
+  "65": [
+   "chez vous, hein.",
+   "at yours, right."
+  ],
+  "83": [
+   "Suisse, j'y peux rien si tout le monde vient planquer la thune chez vous,",
+   "Switzerland, I can't help it if everyone comes to hide their cash at yours,"
+  ],
+  "84": [
+   "c'est que les gens vous font confiance, en",
+   "it's that people trust you,"
+  ],
+  "85": [
+   "même temps.",
+   "after all."
+  ],
+  "86": [
+   "Ouais, ça doit être l'accent, ça.",
+   "Yeah, it must be the accent."
+  ],
+  "87": [
+   "Ouais, c'est lent, c'est nonchalant, c'est",
+   "Yeah, it's slow, it's nonchalant, it's"
+  ],
+  "88": [
+   "doux, c'est rassurant, mais je suis sûr",
+   "soft, it's reassuring, but I'm sure"
+  ],
+  "89": [
+   "que quand il n'y a pas d'étrangers autour",
+   "that when there are no foreigners around"
+  ],
+  "90": [
+   "de vous, vous ne parlez pas comme ça.",
+   "you don't talk like that."
+  ],
+  "91": [
+   "C'est juste pour qu'on ne se méfie pas.",
+   "It's just so we don't get suspicious."
+  ],
+  "92": [
+   "Bienvenue en Suisse, faites comme chez",
+   "Welcome to Switzerland, make yourself at"
+  ],
+  "93": [
+   "vous.",
+   "home."
+  ],
+  "94": [
+   "Mais n'oubliez pas que c'est chez nous.",
+   "But don't forget it's our home."
+  ],
+  "95": [
+   "C'est cela, oui, oui, oui.",
+   "That's right, yes, yes, yes."
+  ],
+  "96": [
+   "Bon, c'est bon, ils sont partis, on peut",
+   "Okay, they're gone, we can"
+  ],
+  "97": [
+   "arrêter de parler comme des débiles.",
+   "stop talking like idiots."
+  ],
+  "223": [
+   "Mais c'est vrai qu'en France, on est",
+   "But it's true that in France, we're"
+  ],
+  "224": [
+   "tendus, quoi. On ne se voit pas comme on",
+   "tense, you know. We don't see ourselves as we"
+  ],
+  "225": [
+   "est. Nous, les Français, c'est…",
+   "are. Us French, it's…"
+  ],
+  "226": [
+   "Comment dire ?",
+   "How to put it?"
+  ],
+  "227": [
+   "On est le seul pays où les mères de",
+   "We're the only country where mothers of"
+  ],
+  "228": [
+   "famille se mettent des coups de",
+   "big families headbutt each other"
+  ],
+  "229": [
+   "tête parce qu'il y avait une promo sur le",
+   "because there was a sale on"
+  ],
+  "230": [
+   "Nutella.",
+   "Nutella."
+  ],
+  "231": [
+   "Et heureusement que le Nutella, il n'est",
+   "And luckily Nutella isn't"
+  ],
+  "232": [
+   "pas au prix suisse.",
+   "at Swiss prices."
+  ],
+  "233": [
+   "L'immigration ici, vous ne la régulez pas",
+   "Immigration here, you don't regulate it"
+  ],
+  "234": [
+   "par la loi. Vous la régulez par les prix.",
+   "by law. You regulate it with prices."
+  ],
+  "235": [
+   "Sur les étiquettes, il n'y a pas des",
+   "On the labels, there aren't"
+  ],
+  "236": [
+   "chiffres. Il y a juste écrit : tu n'as pas",
+   "numbers. It just says: you can't"
+  ],
+  "237": [
+   "les moyens de vivre ici.",
+   "afford to live here."
+  ],
+  "238": [
+   "Dégage, on va juste regarder.",
+   "Get lost, we're just looking."
+  ]
+ },
+ "effects": []
+}

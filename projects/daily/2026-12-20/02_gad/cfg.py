@@ -1,0 +1,41 @@
+import json
+fr={};en={}
+def a(n,f,e): fr[n]=f; en[n]=e
+a(1,"Est-ce que vous aussi, quand vous allez à","Do you also, when you go to")
+a(2,"la station-service, par exemple, vous","the gas station, for example, you")
+a(3,"voulez absolument arrondir le montant sur","absolutely want to round the amount on")
+a(4,"la pompe ?","the pump?")
+a(5,"","")
+a(6,"Ça n'a aucun intérêt, c'est totalement","It's pointless, it's totally")
+a(7,"ridicule, ça veut rien dire.","ridiculous, it means nothing.")
+a(8,"Si tu veux mettre 20 €, tu","If you want to put in 20 €, you")
+a(9,"commences tranquille,","start out easy,")
+a(10,"et à 18, tu dis : hop, fais gaffe","and at 18, you go: okay, careful")
+a(11,"!","!")
+a(12,"Tu fais gaffe, quoi…","You're careful, right…")
+a(13,"et là, il t'envoie des petits coups de","and then it gives you little")
+a(14,"pistolet, brûlants, et ça…","burning squeezes of the nozzle, and…")
+a(15,"Oh là !","Whoa!")
+a(16,"Oh là là !","Whoa whoa!")
+a(17,"À 19, ta femme te parle, à 19 tu dis :","At 19, your wife talks to you, at 19 you say:")
+a(18,"chérie, je suis en finale, déconne pas !","honey, I'm in the final, don't mess around!")
+a(19,"Mais il a quoi, le gars ?","What's wrong with this guy?")
+a(20,"Les cerises qui s'alignent, avec l'argent qui","The cherries lining up, with the money")
+a(21,"va tomber…","about to fall…")
+a(22,"20… non, 20,02… merde, l'échec !","20… no, 20.02… damn, failure!")
+a(23,"En général à 20,02, tu dis : je m'en fous, 21.","Usually at 20.02 you say: whatever, 21.")
+a(24,"Un","One")
+a(25,"jour je suis arrivé jusqu'à 97, par fierté,","day I got all the way to 97, out of pride,")
+a(26,"question d'honneur, je dis : je lâche pas","a matter of honor, I say: I'm not letting")
+a(27,"l'affaire ! Rien à foutre, le carburant est","go! Who cares, the fuel is")
+a(28,"sorti du réservoir.","out of the tank.")
+a(29,"On fait tous des choses comme ça, des","We all do things like that,")
+a(30,"trucs bizarres, des trucs inutiles.","weird, useless things.")
+a(31,"Est-ce que toi aussi, si ça t'arrive, tu","Do you also, when it happens, look at")
+a(32,"regardes ta montre sans avoir aucune","your watch without having any")
+a(33,"idée de l'heure qu'il est, sérieux ?","idea what time it is, seriously?")
+cues={str(n):[fr[n],en[n]] for n in fr}
+json.dump({"trans_lang":"en","ranges":[[1,33]],"end_pad":1.2,
+ "hook":"Toi aussi, tu arrondis à la pompe 😂",
+ "highlight_words":["pompe","20","carburant"],"cues":cues,"effects":[]},
+ open("config.json","w"),ensure_ascii=False,indent=1)
