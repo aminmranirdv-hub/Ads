@@ -27,7 +27,7 @@ Rules for this episode:
 
 ## 1. Voice-over script (~150 words · about 68 s at a documentary pace)
 
-Voice: deep, warm, confident, General American male. Slow, steady delivery with ~0.5 s pauses at line breaks.
+Voice: the owner's own ElevenLabs voice "Amine M'rani Alaoui" (voice_id QvttfacesCT0OTAo3Px0), model eleven_v3, text prefixed with "[American accent]", one take. Deep, warm, confident delivery with ~0.5 s pauses at line breaks. In the TTS text, write "Seven" and "Twelve Monkeys" and "Thelma and Louise" so they are read correctly. At ~2.3 words/s this voice runs about 65–70 s.
 
 > **[HOOK]** Before the world knew his name, Brad Pitt was just another aspiring actor trying to make it in Hollywood.
 > But what happened between that unknown young man… and the Hollywood legend?
