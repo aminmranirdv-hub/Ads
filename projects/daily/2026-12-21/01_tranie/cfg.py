@@ -1,0 +1,40 @@
+import json
+fr={};en={}
+def a(n,f,e): fr[n]=f; en[n]=e
+a(3,"Parce que vous ne m'avez jamais","Because you have never")
+a(4,"respecté, le festival de Montreux. Jamais.","respected me, Montreux festival. Never.")
+a(5,"C'est la quatrième fois que je viens ici,","This is the fourth time I've come here,")
+a(6,"les trois fois d'avant,","the three times before,")
+a(7,"trois bides. Oui,","three flops. Yes,")
+a(8,"oui, je suis venu avec une pipe, j'ai","yes, I came with a pipe, I")
+a(9,"bidé. Je suis venu en nuque longue, j'ai","flopped. I came with a mullet, I")
+a(10,"bidé. Je suis même venu tout nu,","flopped. I even came totally naked,")
+a(11,"j'ai bidé. Alors que tout nu, je suis","I flopped. And naked, I'm")
+a(12,"vraiment très marrant.","really very funny.")
+a(28,"Même les organisateurs du festival,","Even the festival organizers,")
+a(29,"ils m'ont jamais respecté.","they never respected me.")
+a(30,"Vous avez vu la vidéo de mon","Did you see the video of my")
+a(31,"dernier sketch à Montreux ?","last sketch at Montreux?")
+a(32,"Non, hein. Voilà, allez.","No, right. Yeah, okay.")
+a(35,"C'est parce qu'il est sur la chaîne","It's because it's on the festival's")
+a(36,"YouTube secondaire du festival.","secondary YouTube channel.")
+a(37,"Alors je m'explique : t'as la chaîne","Let me explain: you have the")
+a(38,"YouTube principale avec les vrais","main YouTube channel with the real")
+a(39,"humoristes, visiblement, et t'as la chaîne","comedians, apparently, and you have the")
+a(40,"YouTube secondaire où t'as des vidéos de","secondary YouTube channel with videos of")
+a(41,"techos qui t'apprennent à démonter une","techies teaching you how to take down a")
+a(42,"scène,","stage,")
+a(43,"qui font des comparatifs entre","who do comparisons between")
+a(44,"Sainte-Bose et Sennheiser.","Bose and Sennheiser.")
+a(45,"À partir de combien de temps, sans se","After how long without")
+a(46,"laver, peut-on parler d'un professionnel","washing can you call yourself a")
+a(47,"de la technique ?","technical professional?")
+a(49,"Ça veut dire que les organisateurs,","That means the organizers")
+a(50,"ils ont regardé ma vidéo, ils se sont dit :","watched my video and said to themselves:")
+a(51,"« Allez, c'est du bricolage,","\"Come on, it's DIY,")
+a(52,"chaîne secondaire ! »","secondary channel!\"")
+cues={str(n):[fr[n],en[n]] for n in fr}
+json.dump({"trans_lang":"en","ranges":[[3,12],[28,32],[35,47],[49,52]],"end_pad":1.2,
+ "hook":"Benjamin Tranié : 3 bides à Montreux 😂",
+ "highlight_words":["Montreux","bidé","YouTube"],"cues":cues,"effects":[]},
+ open("config.json","w"),ensure_ascii=False,indent=1)

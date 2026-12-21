@@ -1,0 +1,155 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   53,
+   79
+  ],
+  [
+   83,
+   88
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Ceux qui me suivent : 85 % de mecs 😂",
+ "highlight_words": [
+  "réseaux",
+  "nude",
+  "disque"
+ ],
+ "cues": {
+  "53": [
+   "Non, mais heureusement, il y a quand même",
+   "But luckily, there are still"
+  ],
+  "54": [
+   "des gens qui me respectent.",
+   "people who respect me."
+  ],
+  "55": [
+   "Merci, heureusement.",
+   "Thank you, luckily."
+  ],
+  "56": [
+   "Je pense notamment à tous les gens qui me",
+   "I'm thinking especially of everyone who"
+  ],
+  "57": [
+   "suivent sur les réseaux sociaux.",
+   "follows me on social media."
+  ],
+  "58": [
+   "Je sais pas s'il y en a ici ce soir qui me",
+   "I don't know if any of you tonight"
+  ],
+  "59": [
+   "suivent sur les réseaux.",
+   "follow me on social media."
+  ],
+  "60": [
+   "Est-ce qu'il y en a ?",
+   "Are there any?"
+  ],
+  "61": [
+   "Allez, yes ! Vous êtes cinq, ça fait",
+   "Yes! There are five of you,"
+  ],
+  "62": [
+   "plaisir.",
+   "that's nice."
+  ],
+  "63": [
+   "Non, je me fais ma petite carrière, petit",
+   "No, I'm building my little career, little"
+  ],
+  "64": [
+   "à petit, ça commence à monter, ouais.",
+   "by little, it's starting to climb, yeah."
+  ],
+  "65": [
+   "Non mais voilà, je pense à ces cinq",
+   "I'm thinking of these five"
+  ],
+  "66": [
+   "personnes entre autres dans la salle, qui",
+   "people in the room, who"
+  ],
+  "67": [
+   "partagent mes sketches, mes chroniques,",
+   "share my sketches, my columns,"
+  ],
+  "68": [
+   "vraiment ça fait hyper plaisir.",
+   "it really makes me so happy."
+  ],
+  "69": [
+   "Alors j'essaie de répondre à tout le",
+   "So I try to answer everyone"
+  ],
+  "70": [
+   "monde qui m'écrit en message",
+   "who writes me a private"
+  ],
+  "71": [
+   "privé,",
+   "message,"
+  ],
+  "72": [
+   "voilà. Alors si vous voulez avoir un peu",
+   "okay. So if you want a"
+  ],
+  "73": [
+   "plus de chance que je voie votre message",
+   "better chance that I see your"
+  ],
+  "74": [
+   "privé, n'hésitez pas à glisser un nude, ça",
+   "private message, feel free to slip in a nude,"
+  ],
+  "75": [
+   "fait toujours plaisir.",
+   "it's always nice."
+  ],
+  "76": [
+   "Je rigole évidemment,",
+   "I'm joking, of course,"
+  ],
+  "77": [
+   "parce que 85 % des gens qui me suivent sur",
+   "because 85% of the people who follow me on"
+  ],
+  "78": [
+   "les réseaux sociaux,",
+   "social media"
+  ],
+  "79": [
+   "c'est des mecs, voilà.",
+   "are guys, there you go."
+  ],
+  "83": [
+   "Alors, j'adore le rugby, les conducteurs",
+   "Now, I love rugby, Tesla"
+  ],
+  "84": [
+   "de Tesla, c'est pas le problème.",
+   "drivers, that's not the problem."
+  ],
+  "85": [
+   "J'en suis à mon cinquième disque dur",
+   "I'm on my fifth external hard drive"
+  ],
+  "86": [
+   "externe en un mois.",
+   "in one month."
+  ],
+  "87": [
+   "Pourquoi je les garde, ça ne te regarde",
+   "Why do I keep them? None of your"
+  ],
+  "88": [
+   "pas.",
+   "business."
+  ]
+ },
+ "effects": []
+}

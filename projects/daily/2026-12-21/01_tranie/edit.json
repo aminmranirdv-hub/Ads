@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.2,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-21_01_tranie_bides",
+  "comedian": "Benjamin Tranié",
+  "source": {
+    "file": "source.mp4",
+    "title": "Benjamin Tranié - Montreux Comedy",
+    "url": "https://www.youtube.com/watch?v=AemMdxJ3a5s",
+    "channel": "Montreux Comedy"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "Montreux",
+    "bidé",
+    "YouTube"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "Benjamin Tranié : 3 bides à Montreux 😂 #shorts",
+    "caption": "trois bides à montreux 😂 #benjamintranie #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 18.88,
+      "out": 43.3
+    },
+    {
+      "in": 68.93,
+      "out": 81.25
+    },
+    {
+      "in": 95.28,
+      "out": 125.78
+    },
+    {
+      "in": 130.09,
+      "out": 139.3
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Benjamin Tranié : 3 bides à Montreux 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

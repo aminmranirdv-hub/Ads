@@ -1,0 +1,41 @@
+import json
+fr={};en={}
+def a(n,f,e): fr[n]=f; en[n]=e
+a(53,"Non, mais heureusement, il y a quand même","But luckily, there are still")
+a(54,"des gens qui me respectent.","people who respect me.")
+a(55,"Merci, heureusement.","Thank you, luckily.")
+a(56,"Je pense notamment à tous les gens qui me","I'm thinking especially of everyone who")
+a(57,"suivent sur les réseaux sociaux.","follows me on social media.")
+a(58,"Je sais pas s'il y en a ici ce soir qui me","I don't know if any of you tonight")
+a(59,"suivent sur les réseaux.","follow me on social media.")
+a(60,"Est-ce qu'il y en a ?","Are there any?")
+a(61,"Allez, yes ! Vous êtes cinq, ça fait","Yes! There are five of you,")
+a(62,"plaisir.","that's nice.")
+a(63,"Non, je me fais ma petite carrière, petit","No, I'm building my little career, little")
+a(64,"à petit, ça commence à monter, ouais.","by little, it's starting to climb, yeah.")
+a(65,"Non mais voilà, je pense à ces cinq","I'm thinking of these five")
+a(66,"personnes entre autres dans la salle, qui","people in the room, who")
+a(67,"partagent mes sketches, mes chroniques,","share my sketches, my columns,")
+a(68,"vraiment ça fait hyper plaisir.","it really makes me so happy.")
+a(69,"Alors j'essaie de répondre à tout le","So I try to answer everyone")
+a(70,"monde qui m'écrit en message","who writes me a private")
+a(71,"privé,","message,")
+a(72,"voilà. Alors si vous voulez avoir un peu","okay. So if you want a")
+a(73,"plus de chance que je voie votre message","better chance that I see your")
+a(74,"privé, n'hésitez pas à glisser un nude, ça","private message, feel free to slip in a nude,")
+a(75,"fait toujours plaisir.","it's always nice.")
+a(76,"Je rigole évidemment,","I'm joking, of course,")
+a(77,"parce que 85 % des gens qui me suivent sur","because 85% of the people who follow me on")
+a(78,"les réseaux sociaux,","social media")
+a(79,"c'est des mecs, voilà.","are guys, there you go.")
+a(83,"Alors, j'adore le rugby, les conducteurs","Now, I love rugby, Tesla")
+a(84,"de Tesla, c'est pas le problème.","drivers, that's not the problem.")
+a(85,"J'en suis à mon cinquième disque dur","I'm on my fifth external hard drive")
+a(86,"externe en un mois.","in one month.")
+a(87,"Pourquoi je les garde, ça ne te regarde","Why do I keep them? None of your")
+a(88,"pas.","business.")
+cues={str(n):[fr[n],en[n]] for n in fr}
+json.dump({"trans_lang":"en","ranges":[[53,79],[83,88]],"end_pad":1.2,
+ "hook":"Ceux qui me suivent : 85 % de mecs 😂",
+ "highlight_words":["réseaux","nude","disque"],"cues":cues,"effects":[]},
+ open("config.json","w"),ensure_ascii=False,indent=1)

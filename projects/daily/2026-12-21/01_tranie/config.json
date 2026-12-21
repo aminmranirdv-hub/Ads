@@ -1,0 +1,159 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   3,
+   12
+  ],
+  [
+   28,
+   32
+  ],
+  [
+   35,
+   47
+  ],
+  [
+   49,
+   52
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Benjamin Tranié : 3 bides à Montreux 😂",
+ "highlight_words": [
+  "Montreux",
+  "bidé",
+  "YouTube"
+ ],
+ "cues": {
+  "3": [
+   "Parce que vous ne m'avez jamais",
+   "Because you have never"
+  ],
+  "4": [
+   "respecté, le festival de Montreux. Jamais.",
+   "respected me, Montreux festival. Never."
+  ],
+  "5": [
+   "C'est la quatrième fois que je viens ici,",
+   "This is the fourth time I've come here,"
+  ],
+  "6": [
+   "les trois fois d'avant,",
+   "the three times before,"
+  ],
+  "7": [
+   "trois bides. Oui,",
+   "three flops. Yes,"
+  ],
+  "8": [
+   "oui, je suis venu avec une pipe, j'ai",
+   "yes, I came with a pipe, I"
+  ],
+  "9": [
+   "bidé. Je suis venu en nuque longue, j'ai",
+   "flopped. I came with a mullet, I"
+  ],
+  "10": [
+   "bidé. Je suis même venu tout nu,",
+   "flopped. I even came totally naked,"
+  ],
+  "11": [
+   "j'ai bidé. Alors que tout nu, je suis",
+   "I flopped. And naked, I'm"
+  ],
+  "12": [
+   "vraiment très marrant.",
+   "really very funny."
+  ],
+  "28": [
+   "Même les organisateurs du festival,",
+   "Even the festival organizers,"
+  ],
+  "29": [
+   "ils m'ont jamais respecté.",
+   "they never respected me."
+  ],
+  "30": [
+   "Vous avez vu la vidéo de mon",
+   "Did you see the video of my"
+  ],
+  "31": [
+   "dernier sketch à Montreux ?",
+   "last sketch at Montreux?"
+  ],
+  "32": [
+   "Non, hein. Voilà, allez.",
+   "No, right. Yeah, okay."
+  ],
+  "35": [
+   "C'est parce qu'il est sur la chaîne",
+   "It's because it's on the festival's"
+  ],
+  "36": [
+   "YouTube secondaire du festival.",
+   "secondary YouTube channel."
+  ],
+  "37": [
+   "Alors je m'explique : t'as la chaîne",
+   "Let me explain: you have the"
+  ],
+  "38": [
+   "YouTube principale avec les vrais",
+   "main YouTube channel with the real"
+  ],
+  "39": [
+   "humoristes, visiblement, et t'as la chaîne",
+   "comedians, apparently, and you have the"
+  ],
+  "40": [
+   "YouTube secondaire où t'as des vidéos de",
+   "secondary YouTube channel with videos of"
+  ],
+  "41": [
+   "techos qui t'apprennent à démonter une",
+   "techies teaching you how to take down a"
+  ],
+  "42": [
+   "scène,",
+   "stage,"
+  ],
+  "43": [
+   "qui font des comparatifs entre",
+   "who do comparisons between"
+  ],
+  "44": [
+   "Sainte-Bose et Sennheiser.",
+   "Bose and Sennheiser."
+  ],
+  "45": [
+   "À partir de combien de temps, sans se",
+   "After how long without"
+  ],
+  "46": [
+   "laver, peut-on parler d'un professionnel",
+   "washing can you call yourself a"
+  ],
+  "47": [
+   "de la technique ?",
+   "technical professional?"
+  ],
+  "49": [
+   "Ça veut dire que les organisateurs,",
+   "That means the organizers"
+  ],
+  "50": [
+   "ils ont regardé ma vidéo, ils se sont dit :",
+   "watched my video and said to themselves:"
+  ],
+  "51": [
+   "« Allez, c'est du bricolage,",
+   "\"Come on, it's DIY,"
+  ],
+  "52": [
+   "chaîne secondaire ! »",
+   "secondary channel!\""
+  ]
+ },
+ "effects": []
+}

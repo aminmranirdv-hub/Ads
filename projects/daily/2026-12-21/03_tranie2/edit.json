@@ -1,0 +1,66 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.2,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-21_03_tranie_reseaux",
+  "comedian": "Benjamin Tranié",
+  "source": {
+    "file": "source.mp4",
+    "title": "Benjamin Tranié - Montreux Comedy",
+    "url": "https://www.youtube.com/watch?v=AemMdxJ3a5s",
+    "channel": "Montreux Comedy"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "réseaux",
+    "nude",
+    "disque"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "Benjamin Tranié : 85 % de mecs me suivent 😂 #shorts",
+    "caption": "85 % de mecs me suivent 😂 #benjamintranie #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 137.85,
+      "out": 159.26
+    },
+    {
+      "in": 160.35,
+      "out": 192.5
+    },
+    {
+      "in": 199.22,
+      "out": 214.37
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Ceux qui me suivent : 85 % de mecs 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
