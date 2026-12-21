@@ -1,9 +1,9 @@
 """Render QWIZLORA Episode 001 (LEVEL UP #1) as a 1080x1920 MP4.
 
-Usage: python3 render_ep001.py OUT_DIR
+Usage: python3 render_episode.py OUT_DIR [EPISODE_JSON]
 Produces OUT_DIR/video_silent.mp4 and OUT_DIR/sfx.wav; mux with ffmpeg.
 """
-import math, random, subprocess, sys, wave
+import json, math, random, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -16,25 +16,10 @@ FD = "/usr/share/fonts/opentype/inter/"
 def F(w, s): return ImageFont.truetype(FD + f"Inter-{w}.otf", max(8, int(s)))
 
 # ---------------- episode data ----------------
-LEVELS = [
-    # (question, options, correct index, explanation, countdown s, start)
-    ("What's the largest planet in our solar system?", ["Mars", "Jupiter", "Saturn"], 1,
-     "More than 1,300 Earths could fit inside it.", 4, 8),
-    ("Which is the largest ocean on Earth?", ["Atlantic", "Indian", "Pacific"], 2,
-     "It covers about a third of Earth's surface.", 4, 16),
-    ("Plants absorb which gas to make their food?", ["Oxygen", "Carbon dioxide", "Nitrogen"], 1,
-     "And they give us oxygen in return.", 4, 24),
-    ("How many bones are in the adult human body?", ["186", "206", "226"], 1,
-     "Babies start with about 300. Many fuse as we grow.", 5, 32),
-    ("What is the only mammal that can truly fly?", ["Flying squirrel", "Bat", "Sugar glider"], 1,
-     "Flying squirrels and sugar gliders only glide.", 5, 41),
-    ("TRUE or FALSE: Botanically, a banana is a berry.", ["TRUE", "FALSE"], 0,
-     "And a strawberry? Technically not a berry!", 5, 50),
-    ("Which letter appears in NO U.S. state name?", ["J", "Q", "Z"], 1,
-     "Not one of the 50 states uses the letter Q.", 6, 59),
-    ("What is the national animal of Scotland?", ["Red deer", "Golden eagle", "Unicorn"], 2,
-     "A Scottish symbol for centuries, still on the Royal Coat of Arms.", 6, 69),
-]
+EP = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else json.load(open(__file__.rsplit("/", 2)[0] + "/episodes/ep001.json"))
+_CD = [4, 4, 4, 5, 5, 5, 6, 6]; _ST = [8, 16, 24, 32, 41, 50, 59, 69]
+LEVELS = [(L["q"], L["options"], L["answer"], L["explain"], _CD[i], _ST[i]) for i, L in enumerate(EP["levels"])]
+assert len(LEVELS) == 8
 READ = 2.0
 END = 84.0
 CTA = 79.0
