@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 from pathlib import Path
 
@@ -51,6 +52,12 @@ def main(argv=None):
     p = sub.add_parser("variations", help="3 new concepts from a winning video's structure"); p.add_argument("concept_id")
     p = sub.add_parser("dashboard", help="run the web dashboard"); p.add_argument("--port", type=int, default=8787)
     sub.add_parser("brand", help="render brand assets")
+    p = sub.add_parser("publish", help="publish a rendered episode to your accounts (dry run unless --yes)")
+    p.add_argument("concept_id"); p.add_argument("--to", default="all", help="comma list of platforms or account names, or 'all'")
+    p.add_argument("--at", help="post time, e.g. '2026-12-22 22:00' (Paris time unless an offset is given)")
+    p.add_argument("--video", help="video file (default: output/episodes/<id>/<id>_final.mp4)")
+    p.add_argument("--yes", action="store_true", help="actually publish (without it: dry run)")
+    sub.add_parser("accounts", help="list publishing accounts from data/accounts.json")
     args = ap.parse_args(argv)
     con = db.connect()
 
@@ -123,6 +130,28 @@ def main(argv=None):
     if args.cmd == "brand":
         from . import brand
         print("\n".join(brand.build_all())); return
+    if args.cmd == "accounts":
+        from . import publish
+        for a in publish.load_accounts():
+            ok = "token set" if os.environ.get(a.get("token_env", "")) else "NO TOKEN"
+            print(f"{a['name']:<16} {a['platform']:<10} {'enabled' if a.get('enabled', True) else 'disabled':<9} {ok}")
+        return
+    if args.cmd == "publish":
+        from . import publish
+        s = db.get_script(con, args.concept_id)
+        if not s:
+            print(f"{args.concept_id}: no script — run `python -m rulezero init`"); return
+        c = next((x for x in db.concepts(con) if x["id"] == args.concept_id), None)
+        meta = production.publishing_metadata(s, c, episode_no(con, args.concept_id))
+        video = Path(args.video) if args.video else config.OUTPUT_DIR / "episodes" / args.concept_id / f"{args.concept_id}_final.mp4"
+        try:
+            res = publish.publish(args.concept_id, video, meta, args.to.split(","), args.at, args.yes)
+        except publish.PublishError as e:
+            print(f"error: {e}"); raise SystemExit(1)
+        print(json.dumps(res, indent=2, ensure_ascii=False))
+        if not args.yes:
+            print("\nDRY RUN — nothing was posted. Re-run with --yes to publish.")
+        return
     if args.cmd == "dashboard":
         from . import dashboard
         dashboard.serve(args.port)

@@ -1,0 +1,11 @@
+[
+  {"name": "rulezero_fb", "platform": "facebook", "page_id": "1524170994108015",
+   "token_env": "RZ_FB_RULEZERO_PAGE_TOKEN", "enabled": true},
+  {"name": "rulezero_ig", "platform": "instagram", "ig_user_id": "SET_ME",
+   "token_env": "RZ_FB_RULEZERO_PAGE_TOKEN", "enabled": false},
+  {"name": "rulezero_yt", "platform": "youtube", "privacy": "public",
+   "token_env": "RZ_YT_RULEZERO_REFRESH_TOKEN", "client_id_env": "RZ_GOOGLE_CLIENT_ID",
+   "client_secret_env": "RZ_GOOGLE_CLIENT_SECRET", "enabled": false},
+  {"name": "rulezero_tt", "platform": "tiktok", "privacy": "SELF_ONLY",
+   "token_env": "RZ_TT_RULEZERO_TOKEN", "enabled": false}
+]
