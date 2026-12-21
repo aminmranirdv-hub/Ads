@@ -1319,5 +1319,45 @@
    "YOUTUBE(pending 08:05Z)"
   ],
   "uploadId": "f04f574a-caed-436b-b52e-19c28a3c0487"
+ },
+ {
+  "date": "2026-12-21",
+  "project": "01_tranie_bides_IG",
+  "postId": "40b50340-5ff1-4671-a6da-5b8854a8294c",
+  "publishAt": "2026-12-21T14:30:00Z",
+  "hook": "3 bides à Montreux",
+  "platforms": [
+   "INSTAGRAM"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "project": "04_alban_vodka_IG",
+  "postId": "844577e0-2cf8-4e8c-85c5-98c774ff97b2",
+  "publishAt": "2026-12-21T17:00:00Z",
+  "hook": "vodka Ivanov",
+  "platforms": [
+   "INSTAGRAM"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "project": "02_gad_pompe_IG",
+  "postId": "07e34eaa-620a-4a85-bd68-460a32420ee8",
+  "publishAt": "2026-12-21T19:00:00Z",
+  "hook": "Gad pompe",
+  "platforms": [
+   "INSTAGRAM"
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "project": "03_tranie_reseaux_IG",
+  "postId": "3ec1f476-33bf-41da-8f49-888286ee79a6",
+  "publishAt": "2026-12-21T20:30:00Z",
+  "hook": "85 % de mecs",
+  "platforms": [
+   "INSTAGRAM"
+  ]
  }
 ]

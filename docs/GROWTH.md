@@ -111,3 +111,4 @@ Best reel: 67K views, 43K viewers, ~55 s long, retention stays ~50 % to the end 
 Audience: 25-34 32 %, 35-44 29 %, 45-54 15.5 % (older than TikTok). Countries: France 31.6 %, **Cameroon 19.2 %, DR Congo 8.5 %**, other 41 %.
 ACTIONS: FB stays 45-60 s single bit; regular 4-6/day; add African francophone comedians (Cameroon/Congo: e.g. Michel Gohou, Le Magnific, Eric Blanc, Digbeu Cravate, Moussa Petit Sergent, Agalawal, Les Bobodiouf) alongside French stars; family/couple topics for 25-44.
 - Owner 2026-12-19: reels > 1 min (65-80 s).
+- 2026-12-21 OWNER: « Non publie » = publier aussi les extraits d'humoristes sur Instagram (risque 'contenu non original' expliqué). Instagram réactivé pour tous les clips: Tranié 14:30Z, Ivanov 17:00Z, Gad 19:00Z, Tranié2 20:30Z.
