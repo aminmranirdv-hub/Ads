@@ -35,3 +35,29 @@ Caption templates (replace THEME / HOOK):
 
 ## 5. Log & report
 Append `id,slot_utc,youtube_id,facebook_id,instagram_id,status` to `publish_log.csv`, commit, push. If any platform failed, log `failed:<platform>:<short reason>` and do not retry more than once.
+
+---
+# Long-form YouTube episodes (2 per week: Wednesday 6:00 PM ET, Saturday 1:00 PM ET)
+
+1. Next id = highest `episodes/long_LNNN.json` + 1. Same JSON shape as `episodes/long_L001.json`: 4 rounds × 10 questions (exactly one TRUE/FALSE per round, at position 6), difficulty rising inside each round, last question of each round a surprising "discussion" fact.
+2. Rotate the format by id (mod 4): 0 General Knowledge (4 mixed rounds) · 1 Geography & Countries (Capitals, Flags-described-in-words, Landmarks, Wonders) · 2 Science & Nature · 3 USA vs UK vs Canada vs Australia (one round per country, culture/history/geography; respectful, no stereotypes).
+3. Same fact-check and no-repeat rules as Shorts (grep all `episodes/`). Questions ≤ 60 chars, explanations ≤ 70 chars.
+4. Title ≤ 70 chars, curiosity-driven, no false claims (e.g. "50-Question Geography Quiz 🌍 Can You Beat 40? | QWIZLORA"). Set `thumb_text`, `thumb_sub`, `thumb_badge` (≤ 20 chars).
+5. Render: `qwizlora/render/produce_long.sh qwizlora/episodes/long_LNNN.json`. Inspect frames at t=15, 100, 400 and the thumbnail.
+6. Commit + push; verify raw URLs for the mp4 and `_thumb.jpg` return 200.
+7. Publish **YouTube only** (`youtube_upload_video`, connection `0268214b-c72e-80b7-afca-f2bd6aaa64f2`): title, thumbnail = thumb URL, privacy public, made_for_kids false, default_language en, category Entertainment if available, description below with chapters (compute each round's start: intro 10 s, round card 4 s, 14.5 s per question):
+```
+40 questions, 4 rounds, one final score. Keep count and tell us your result in the comments! 🧠
+
+0:00 Intro
+<m:ss> Round 1 – <name>
+<m:ss> Round 2 – <name>
+<m:ss> Round 3 – <name>
+<m:ss> Round 4 – <name>
+<m:ss> Final score
+
+New QWIZLORA Shorts 3x a day and full quizzes every Wednesday & Saturday.
+THINK. PLAY. PROVE IT.
+#quiz #trivia #generalknowledge #qwizlora
+```
+8. Log a row `LNNN,slot_utc,youtube_id,,,long` in `publish_log.csv`, push.

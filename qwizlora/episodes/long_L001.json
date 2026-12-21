@@ -1,0 +1,425 @@
+{
+ "id": "L001",
+ "title": "40-Question General Knowledge Quiz 🧠 How Smart Are You? | QWIZLORA",
+ "thumb_text": "40 QUESTIONS",
+ "thumb_sub": "Can you get them all?",
+ "thumb_badge": "HOW FAR CAN YOU GET?",
+ "rounds": [
+  {
+   "name": "Round 1 · Science & Space",
+   "questions": [
+    {
+     "q": "Which planet is known as the Red Planet?",
+     "options": [
+      "Venus",
+      "Mars",
+      "Mercury"
+     ],
+     "answer": 1,
+     "explain": "Iron oxide (rust) dust gives Mars its reddish color."
+    },
+    {
+     "q": "What is H₂O more commonly called?",
+     "options": [
+      "Salt",
+      "Water",
+      "Hydrogen peroxide"
+     ],
+     "answer": 1,
+     "explain": "Two hydrogen atoms + one oxygen atom."
+    },
+    {
+     "q": "How many planets are in our solar system?",
+     "options": [
+      "7",
+      "8",
+      "9"
+     ],
+     "answer": 1,
+     "explain": "Pluto was reclassified as a dwarf planet in 2006."
+    },
+    {
+     "q": "What is the closest star to Earth?",
+     "options": [
+      "Sirius",
+      "The Sun",
+      "Polaris"
+     ],
+     "answer": 1,
+     "explain": "The Sun is a star, about 93 million miles away."
+    },
+    {
+     "q": "Which force keeps us on the ground?",
+     "options": [
+      "Magnetism",
+      "Gravity",
+      "Friction"
+     ],
+     "answer": 1,
+     "explain": "Gravity pulls everything toward Earth's center."
+    },
+    {
+     "q": "TRUE or FALSE: Sound travels faster in water than in air.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "About four times faster in water!"
+    },
+    {
+     "q": "What is the chemical symbol for gold?",
+     "options": [
+      "Ag",
+      "Au",
+      "Gd"
+     ],
+     "answer": 1,
+     "explain": "From the Latin word for gold: aurum."
+    },
+    {
+     "q": "Which planet has the shortest year?",
+     "options": [
+      "Mercury",
+      "Venus",
+      "Mars"
+     ],
+     "answer": 0,
+     "explain": "Mercury orbits the Sun in just 88 Earth days."
+    },
+    {
+     "q": "Which part of a cell holds most of its DNA?",
+     "options": [
+      "Nucleus",
+      "Membrane",
+      "Ribosome"
+     ],
+     "answer": 0,
+     "explain": "The nucleus is the cell's control center."
+    },
+    {
+     "q": "How long does sunlight take to reach Earth?",
+     "options": [
+      "8 seconds",
+      "About 8 minutes",
+      "8 hours"
+     ],
+     "answer": 1,
+     "explain": "Roughly 8 minutes and 20 seconds."
+    }
+   ]
+  },
+  {
+   "name": "Round 2 · Geography",
+   "questions": [
+    {
+     "q": "What is the capital of Canada?",
+     "options": [
+      "Toronto",
+      "Ottawa",
+      "Vancouver"
+     ],
+     "answer": 1,
+     "explain": "Ottawa has been Canada's capital since 1857."
+    },
+    {
+     "q": "What is the capital of Australia?",
+     "options": [
+      "Sydney",
+      "Canberra",
+      "Melbourne"
+     ],
+     "answer": 1,
+     "explain": "Canberra was purpose-built as a compromise capital."
+    },
+    {
+     "q": "Which is the largest U.S. state by area?",
+     "options": [
+      "Texas",
+      "Alaska",
+      "California"
+     ],
+     "answer": 1,
+     "explain": "Alaska is more than twice the size of Texas."
+    },
+    {
+     "q": "Mount Everest sits on the border of Nepal and…?",
+     "options": [
+      "India",
+      "China",
+      "Bhutan"
+     ],
+     "answer": 1,
+     "explain": "Specifically the Tibet region of China."
+    },
+    {
+     "q": "What is the smallest country in the world?",
+     "options": [
+      "Monaco",
+      "Vatican City",
+      "San Marino"
+     ],
+     "answer": 1,
+     "explain": "About 0.17 square miles (0.44 km²)."
+    },
+    {
+     "q": "TRUE or FALSE: Africa is the second-largest continent.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Only Asia is bigger by land area."
+    },
+    {
+     "q": "How many states are in the United States?",
+     "options": [
+      "48",
+      "50",
+      "52"
+     ],
+     "answer": 1,
+     "explain": "Hawaii became the 50th state in 1959."
+    },
+    {
+     "q": "What is the largest desert on Earth?",
+     "options": [
+      "Sahara",
+      "Antarctica",
+      "Gobi"
+     ],
+     "answer": 1,
+     "explain": "A desert is defined by low precipitation, not heat!"
+    },
+    {
+     "q": "Machu Picchu is in which country?",
+     "options": [
+      "Mexico",
+      "Peru",
+      "Chile"
+     ],
+     "answer": 1,
+     "explain": "Built by the Inca in the 15th century."
+    },
+    {
+     "q": "The Great Barrier Reef lies off which country?",
+     "options": [
+      "Australia",
+      "Indonesia",
+      "Philippines"
+     ],
+     "answer": 0,
+     "explain": "It's the largest coral reef system on Earth."
+    }
+   ]
+  },
+  {
+   "name": "Round 3 · History",
+   "questions": [
+    {
+     "q": "Who was the first President of the United States?",
+     "options": [
+      "Abraham Lincoln",
+      "George Washington",
+      "Thomas Jefferson"
+     ],
+     "answer": 1,
+     "explain": "He took office in 1789."
+    },
+    {
+     "q": "In what year did humans first land on the Moon?",
+     "options": [
+      "1965",
+      "1969",
+      "1972"
+     ],
+     "answer": 1,
+     "explain": "Apollo 11 landed on July 20, 1969."
+    },
+    {
+     "q": "The Great Pyramid of Giza is in which country?",
+     "options": [
+      "Egypt",
+      "Mexico",
+      "Sudan"
+     ],
+     "answer": 0,
+     "explain": "Built about 4,500 years ago."
+    },
+    {
+     "q": "Which ship sank in 1912 after hitting an iceberg?",
+     "options": [
+      "Lusitania",
+      "Titanic",
+      "Britannic"
+     ],
+     "answer": 1,
+     "explain": "It sank on its maiden voyage."
+    },
+    {
+     "q": "Who wrote \"Romeo and Juliet\"?",
+     "options": [
+      "Charles Dickens",
+      "William Shakespeare",
+      "Jane Austen"
+     ],
+     "answer": 1,
+     "explain": "Written in the 1590s."
+    },
+    {
+     "q": "TRUE or FALSE: The Declaration of Independence was adopted in 1776.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Adopted on July 4, 1776."
+    },
+    {
+     "q": "Which civilization built the Colosseum?",
+     "options": [
+      "Ancient Greeks",
+      "Ancient Romans",
+      "Ancient Egyptians"
+     ],
+     "answer": 1,
+     "explain": "Completed in Rome in 80 AD."
+    },
+    {
+     "q": "Who got the first U.S. telephone patent in 1876?",
+     "options": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla"
+     ],
+     "answer": 1,
+     "explain": "Patent No. 174,465, March 1876."
+    },
+    {
+     "q": "In what year did the Berlin Wall fall?",
+     "options": [
+      "1985",
+      "1989",
+      "1991"
+     ],
+     "answer": 1,
+     "explain": "It fell on November 9, 1989."
+    },
+    {
+     "q": "Which country gave the Statue of Liberty to the U.S.?",
+     "options": [
+      "France",
+      "United Kingdom",
+      "Spain"
+     ],
+     "answer": 0,
+     "explain": "Dedicated in New York Harbor in 1886."
+    }
+   ]
+  },
+  {
+   "name": "Round 4 · Animals & Everyday",
+   "questions": [
+    {
+     "q": "What is the largest animal known to have ever lived?",
+     "options": [
+      "African elephant",
+      "Blue whale",
+      "T. rex"
+     ],
+     "answer": 1,
+     "explain": "Blue whales can reach about 100 feet long."
+    },
+    {
+     "q": "How many legs does a spider have?",
+     "options": [
+      "6",
+      "8",
+      "10"
+     ],
+     "answer": 1,
+     "explain": "Insects have 6 legs; spiders are arachnids."
+    },
+    {
+     "q": "What sweet food do honeybees make?",
+     "options": [
+      "Jam",
+      "Honey",
+      "Maple syrup"
+     ],
+     "answer": 1,
+     "explain": "Made from flower nectar."
+    },
+    {
+     "q": "What is the fastest land animal?",
+     "options": [
+      "Lion",
+      "Cheetah",
+      "Pronghorn"
+     ],
+     "answer": 1,
+     "explain": "Cheetahs can sprint around 60–70 mph."
+    },
+    {
+     "q": "How many minutes are in one day?",
+     "options": [
+      "1,240",
+      "1,440",
+      "1,640"
+     ],
+     "answer": 1,
+     "explain": "24 hours × 60 minutes = 1,440."
+    },
+    {
+     "q": "TRUE or FALSE: An octopus has three hearts.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Two pump blood to the gills, one to the body."
+    },
+    {
+     "q": "What is a group of lions called?",
+     "options": [
+      "A pack",
+      "A pride",
+      "A herd"
+     ],
+     "answer": 1,
+     "explain": "Prides are usually led by related females."
+    },
+    {
+     "q": "How many sides does a hexagon have?",
+     "options": [
+      "5",
+      "6",
+      "8"
+     ],
+     "answer": 1,
+     "explain": "Like the cells in a honeycomb."
+    },
+    {
+     "q": "Which continent has no native ants?",
+     "options": [
+      "Africa",
+      "Antarctica",
+      "Australia"
+     ],
+     "answer": 1,
+     "explain": "It's simply too cold for them."
+    },
+    {
+     "q": "What color is a polar bear's skin?",
+     "options": [
+      "White",
+      "Pink",
+      "Black"
+     ],
+     "answer": 2,
+     "explain": "Black skin absorbs heat; the fur looks white."
+    }
+   ]
+  }
+ ]
+}
