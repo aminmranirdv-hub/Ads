@@ -8,6 +8,11 @@ import json, math, re, subprocess, sys, wave, os, tempfile, random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
+# layout: portrait (Shorts) or landscape (long-form, ORIENT=landscape)
+L = dict(vy=1000, vr=290, bigv=430, big=820, subv=1470, sub=1080, cap=1660, surf=560, floor=1450, cov=1600, bigsz=150, subsz=46, capsz=78)
+if os.environ.get('ORIENT') == 'landscape':
+    W, H = 1920, 1080
+    L = dict(vy=540, vr=220, bigv=160, big=430, subv=860, sub=620, cap=950, surf=300, floor=860, cov=880, bigsz=130, subsz=44, capsz=64)
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE = os.path.join(HERE, "voices", "en_US-ryan-high.onnx")
 VOICES = {"space":"en_US-ryan-high","ocean":"en_GB-alan-medium","time":"en_US-ryan-high","money":"en_US-amy-medium"}
@@ -41,7 +46,7 @@ def gradient(top, bot):
     return np.repeat(g, W, axis=1)
 
 def tts(text, path):
-    subprocess.run([sys.executable, "-m", "piper", "-m", VOICE, "-f", path, "--length-scale", "0.92",
+    subprocess.run([sys.executable, "-m", "piper", "-m", VOICE, "-f", path, "--length-scale", os.environ.get("VOICE_SCALE", "0.92"),
                     "--sentence-silence", "0.12"], input=text.encode(), check=True, capture_output=True)
     with wave.open(path) as w: return w.getnframes() / w.getframerate()
 
@@ -105,33 +110,33 @@ def clock(d, x, y, r, t, col):
 def draw_visual(im, s, t, dur, th):
     d = ImageDraw.Draw(im); v = s.get("visual"); p = ease(t / 0.7)
     if v == "planets":  # [[label,size,rgb,kind],...]
-        objs = s["objs"]; mx = max(o[1] for o in objs); base = 290
+        objs = s["objs"]; mx = max(o[1] for o in objs); base = L['vr']
         xs = [W * (i + 1) / (len(objs) + 1) for i in range(len(objs))]
         if len(objs) == 2 and objs[0][1] / objs[1][1] > 20: xs = [W * .38, W * .86]
         for (lab, size, col, kind), x in zip(objs, xs):
             r = base * (size / mx) * back(t / 0.6)
-            planet(im, x, 1000, r, tuple(col), kind)
-            ImageDraw.Draw(im).text((x, 1000 + max(r, 14) + 36), lab, font=F(42), fill=WHITE, anchor="mt")
+            planet(im, x, L['vy'], r, tuple(col), kind)
+            ImageDraw.Draw(im).text((x, L['vy'] + max(r, 14) + 36), lab, font=F(42), fill=WHITE, anchor="mt")
     elif v == "distance":  # two dots with an expanding ruler line
         x0, x1 = 120, 120 + (W - 240) * p
-        planet(im, x0, 1000, 8, (60, 140, 255)); d.line((x0, 1000, x1, 1000), fill=th["acc"], width=6)
+        planet(im, x0, L['vy'], 8, (60, 140, 255)); d.line((x0, L['vy'], x1, L['vy']), fill=th["acc"], width=6)
         for k in range(1, 11):
-            if x0 + (W-240)*k/10 <= x1: d.line((x0 + (W-240)*k/10, 985, x0 + (W-240)*k/10, 1015), fill=th["sub"], width=4)
-        planet(im, x1, 1000, 40, (255, 190, 40), "sun")
+            if x0 + (W-240)*k/10 <= x1: d.line((x0 + (W-240)*k/10, L['vy']-15, x0 + (W-240)*k/10, L['vy']+15), fill=th["sub"], width=4)
+        planet(im, x1, L['vy'], 40, (255, 190, 40), "sun")
     elif v == "depth":  # sea surface, mountain sinking into trench
-        surf = 560; floor = 1450; depth_px = floor - surf
+        surf = L['surf']; floor = L['floor']; depth_px = floor - surf
         d.rectangle((0, 0, W, surf), fill=(90, 150, 210))
         d.line((0, surf, W, surf), fill=WHITE, width=4)
         sink = s.get("sink", 0) * ease(t / max(dur, .1)); eh = depth_px * 8849 / 10935
-        mountain(d, W * .4, floor - (0 if s.get("sink") else 0), eh * p, 520)
+        mountain(d, W * .4, floor, eh * p, 520)
         if s.get("ship"): ship(d, W * .75, surf + depth_px * 3800 / 10935, 70)
         d.rectangle((0, floor, W, floor + 20), fill=(40, 30, 25))
         for k, lab in [(0, "0 m"), (.5, "5,467 m"), (1, "10,935 m")]:
             d.text((W - 30, surf + depth_px * k), lab, font=F(30), fill=th["sub"], anchor="rm")
     elif v == "clock":
-        clock(d, W / 2, 1000, 280, t * s.get("speed", 1), th["acc"])
+        clock(d, W / 2, L['vy'], int(L['vr'] * .97), t * s.get("speed", 1), th["acc"])
     elif v == "fakeout":
-        q = F(400); d.text((W/2 + random.uniform(-6, 6), 1000), "?", font=q, fill=th["acc"], anchor="mm")
+        q = F(400); d.text((W/2 + random.uniform(-6, 6), L['vy']), "?", font=q, fill=th["acc"], anchor="mm")
 
 def particles(d, th, t, seed=3):
     r = random.Random(seed)
@@ -152,23 +157,23 @@ def frame(bg, s, t, dur, words, th, brand, gt, gdur, twist):
     p = ease(t / 0.7)
     if s.get("big"):
         txt = countup(s["big"], ease(t / 0.9)) if s.get("count") else s["big"]
-        sz = 150 if len(s["big"]) < 9 else 110; y = 430 if s.get("visual") else 820
+        sz = L['bigsz'] if len(s["big"]) < 9 else int(L['bigsz'] * .73); y = L['bigv'] if s.get("visual") else L['big']
         f = F(sz * (0.6 + 0.4 * back(t / 0.5)))
         for i, ln in enumerate(wrap(d, txt, f, W - 100)):
             d.text((W/2, y + i * sz * 1.05), ln, font=f, fill=th["acc"], anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0))
     if s.get("sub") and t > 0.3:
-        f = F(46); y = 1470 if s.get("visual") else 1080
+        f = F(L['subsz']); y = L['subv'] if s.get("visual") else L['sub']
         for i, ln in enumerate(wrap(d, s["sub"], f, W - 160)):
             d.text((W/2, y + i * 60), ln, font=f, fill=th["sub"], anchor="mm")
     if words and words[0]:  # karaoke captions timed by Whisper
         WT, now = words
         idx = max([k for k, w_ in enumerate(WT) if w_[0] <= now + 0.05] or [0])
         if now <= WT[idx][1] + 0.6:
-            c0 = idx - idx % 3; chunk = WT[c0:c0 + 3]; f = F(78)
+            c0 = idx - idx % 3; chunk = WT[c0:c0 + 3]; f = F(L['capsz'])
             tot = sum(d.textlength(w_[2] + " ", font=f) for w_ in chunk); x = (W - tot) / 2
             for j, w_ in enumerate(chunk):
                 on = c0 + j == idx
-                d.text((x, 1660 - (8 if on else 0)), w_[2], font=f, fill=YEL if on else WHITE, stroke_width=7, stroke_fill=(0, 0, 0))
+                d.text((x, L['cap'] - (8 if on else 0)), w_[2], font=f, fill=YEL if on else WHITE, stroke_width=7, stroke_fill=(0, 0, 0))
                 x += d.textlength(w_[2] + " ", font=f)
     d.rectangle((0, 0, W * gt / gdur, 12), fill=th["acc"])  # progress bar
     d.text((W/2 + 40, 80), brand, font=F(38), fill=th["sub"], anchor="mm")
@@ -218,7 +223,7 @@ def main(src, out):
     WT = [(w.start, w.end, w.word.strip()) for sg in segs for w in sg.words]
     bg = gradient(th["top"], th["bot"]); gdur = sum(durs); gt = 0.0
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-        "-i", "-", "-i", f"{tmp}/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+        "-i", "-", "-i", f"{tmp}/mix.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", os.environ.get("CRF", "20"), "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "160k", "-shortest", out], stdin=subprocess.PIPE)
     n = len(sc["scenes"])
     for i, (s, dur) in enumerate(zip(sc["scenes"], durs)):
@@ -231,8 +236,13 @@ def main(src, out):
     # cover: hook frame + big hook text
     c = frame(bg, sc["scenes"][0], 1.0, 2, None, th, brand, 0.1, 1, False); d = ImageDraw.Draw(c)
     for i, ln in enumerate(wrap(d, sc.get("cover", sc["title"]).upper(), F(96), W - 120)):
-        d.text((W/2, 1600 + i * 110), ln, font=F(96), fill=YEL, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
+        d.text((W/2, L['cov'] + i * 110), ln, font=F(96), fill=YEL, anchor="mm", stroke_width=8, stroke_fill=(0, 0, 0))
     c.convert("RGB").save(out.replace(".mp4", "-cover.jpg"), quality=90)
+    chap, t0 = ["0:00 Intro"], 0.0
+    for s_, d_ in zip(sc["scenes"], durs):
+        if str(s_.get("big", "")).startswith("Chapter"): chap.append(f"{int(t0//60)}:{int(t0%60):02d} {s_.get('sub', s_['big'])}")
+        t0 += d_
+    if len(chap) > 2: json.dump(chap, open(out.replace(".mp4", ".chapters.json"), "w"))
     print(f"{out}: {gdur:.1f}s")
 
 if __name__ == "__main__": main(*sys.argv[1:3])
