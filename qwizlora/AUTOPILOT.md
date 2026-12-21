@@ -23,8 +23,9 @@ Verify with `curl -sI` that it returns 200 before publishing.
 
 ## 4. Publish (Zapier) — ALWAYS pass these exact IDs (other brands share the logins)
 - **YouTube** `youtube_upload_video`, connection_id `0268214b-c72e-80b7-afca-f2bd6aaa64f2` (channel QwizLora UCmk4z-mPiqceXVDwbSdlrWQ). title = episode title (add `#Shorts`), description = YouTube text below, privacy_status public, made_for_kids false, tags quiz,trivia,shorts,general knowledge,qwizlora, default_language en.
-- **Facebook** `facebook_pages_create_page_video`, page `1494209243780841` (QwizLora), source = URL, title, description = Facebook text.
-- **Instagram** `instagram_for_business_publish_video`, connection_id `0299424e-8a10-897d-9e0f-dea40c2be76c`, instagramPageId `17841441042641536` (@qwizlora), video = URL, caption = Instagram text.
+- **Facebook** `facebook_pages_create_page_video`, connection_id `022a1139-b5c7-82c8-b104-2dae1e2a6de9`, page `1494209243780841` (QwizLora), source = URL, title, description = Facebook text.
+- **Instagram** `instagram_for_business_publish_video`, connection_id `0200aceb-6f8c-8e08-a12c-3eeecb5145d9`, instagramPageId `17841441042641536` (@qwizlora), video = URL, caption = Instagram text.
+  - If it errors with "Video is still processing", do NOT call it again. Instead: POST `https://graph.facebook.com/v19.0/17841441042641536/media` (query media_type=REELS, video_url, caption) via `instagram_for_business_make_api_mutating_request`, poll GET `/<container_id>?fields=status_code` every ~60 s (up to 10 min) until FINISHED, then POST `/17841441042641536/media_publish?creation_id=<container_id>`. Then GET `/17841441042641536/media` to confirm exactly one new post.
 - Before each write, confirm the account ID matches the table above; if it doesn't, stop and do not post.
 
 Caption templates (replace THEME / HOOK):
