@@ -1146,5 +1146,30 @@
       "owner-written"
     ],
     "experimental": false
+  },
+  {
+    "id": "RZ045",
+    "category": "A",
+    "hook_type": "mystery",
+    "title": "The 2-Minute Memory",
+    "rule": "Every night at midnight, everyone loses two minutes of memory.",
+    "logline": "A man discovers his lost two minutes each night are someone trying to reach him.",
+    "twist": "He is the one who erased her.",
+    "question": "What would you do if your missing memories were hiding a secret?",
+    "scores": {
+      "hook": 19,
+      "curiosity": 15,
+      "emotion": 12,
+      "originality": 13,
+      "visual": 9,
+      "shareability": 9,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "memory",
+      "owner-written"
+    ],
+    "experimental": false
   }
 ]
