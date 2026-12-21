@@ -1294,5 +1294,30 @@
    "YOUTUBE"
   ],
   "uploadId": "8895f37a-7677-462b-bcab-be5b3b246f46"
+ },
+ {
+  "date": "2026-12-21",
+  "project": "01_tranie_bides",
+  "postId": "d6d847f6-21cd-4283-81f3-b919805b284a",
+  "publishAt": "2026-12-21T07:00:00Z",
+  "hook": "Benjamin Tranié : 3 bides à Montreux 😂",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES"
+  ],
+  "uploadId": "630a6dad-059f-46bb-acf1-a5ba45c445c5"
+ },
+ {
+  "date": "2026-12-21",
+  "project": "03_tranie_reseaux",
+  "postId": "fff59aa6-26eb-433d-b32d-7ca991b4308a",
+  "publishAt": "2026-12-21T12:00:00Z",
+  "hook": "Ceux qui me suivent : 85 % de mecs 😂",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK_PAGES",
+   "YOUTUBE(pending 08:05Z)"
+  ],
+  "uploadId": "f04f574a-caed-436b-b52e-19c28a3c0487"
  }
 ]
