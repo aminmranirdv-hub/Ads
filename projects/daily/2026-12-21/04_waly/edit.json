@@ -1,0 +1,66 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.38,
+      "x1": 0.82,
+      "y0": 0.26,
+      "y1": 0.82
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-21_04_waly_suisse",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Waly Dia - Montreux Comedy",
+    "url": "https://www.youtube.com/watch?v=D0rCkxnPM28",
+    "channel": "Montreux Comedy"
+  },
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "highlight_words": [
+    "BMW",
+    "Genève",
+    "Nutella"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "Waly Dia : « Même les pauvres roulent en BMW » 🇨🇭 #shorts",
+    "caption": "même les pauvres roulent en BMW 😂 #walydia #pourtoi #creatorsearchinsights #reel"
+  },
+  "context_note": "Gad Elmaleh (French comedian): introducing his mum to his ex-in-laws at the Monaco palace.",
+  "segments": [
+    {
+      "in": 75.19,
+      "out": 108.94
+    },
+    {
+      "in": 136.91,
+      "out": 154.93
+    },
+    {
+      "in": 403.86,
+      "out": 430.28
+    }
+  ],
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "En Suisse, même les pauvres roulent en BMW 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
