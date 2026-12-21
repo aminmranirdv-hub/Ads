@@ -90,6 +90,10 @@ def _check(r: requests.Response, what: str) -> dict:
     return body
 
 
+def _meta_headers(acct) -> dict:
+    return {"Authorization": f"Bearer {token(acct)}"}
+
+
 def log(entry: dict) -> None:
     LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
     entry = {"ts": datetime.now(timezone.utc).isoformat(), **entry}
@@ -99,33 +103,33 @@ def log(entry: dict) -> None:
 
 # ---------------------------------------------------------------- platforms
 def facebook(acct, video: Path, meta: dict, when):
-    page, tok = acct["page_id"], token(acct)
-    start = _check(requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=60), "FB start")
+    page, h = acct["page_id"], _meta_headers(acct)
+    start = _check(requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "start"}, headers=h, timeout=60), "FB start")
     vid = start["video_id"]
     with video.open("rb") as f:
         _check(requests.post(f"{RUPLOAD}/video-upload/v21.0/{vid}", data=f, timeout=600,
-                             headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(video.stat().st_size)}), "FB upload")
+                             headers={**h, "offset": "0", "file_size": str(video.stat().st_size)}), "FB upload")
     fin = {"upload_phase": "finish", "video_id": vid, "description": meta["facebook_reels"]["caption"] + "\n\n" + " ".join(meta["hashtags"]),
-           "video_state": "SCHEDULED" if when else "PUBLISHED", "access_token": tok}
+           "video_state": "SCHEDULED" if when else "PUBLISHED"}
     if when:
         fin["scheduled_publish_time"] = str(int(when.timestamp()))
-    _check(requests.post(f"{GRAPH}/{page}/video_reels", data=fin, timeout=60), "FB finish")
+    _check(requests.post(f"{GRAPH}/{page}/video_reels", data=fin, headers=h, timeout=60), "FB finish")
     return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
 
 
 def instagram(acct, video: Path, meta: dict, when):
     if when:
         raise PublishError("Instagram API has no scheduling — run this command at the post time (or omit --at)")
-    ig, tok = acct["ig_user_id"], token(acct)
+    ig, h = acct["ig_user_id"], _meta_headers(acct)
     c = _check(requests.post(f"{GRAPH}/{ig}/media", timeout=60, data={
         "media_type": "REELS", "upload_type": "resumable", "caption": meta["instagram_reels"]["caption"],
-        "share_to_feed": "true", "access_token": tok}), "IG container")
+        "share_to_feed": "true"}, headers=h), "IG container")
     cid = c["id"]
     with video.open("rb") as f:
         _check(requests.post(f"{RUPLOAD}/ig-api-upload/v21.0/{cid}", data=f, timeout=600,
-                             headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(video.stat().st_size)}), "IG upload")
+                             headers={**h, "offset": "0", "file_size": str(video.stat().st_size)}), "IG upload")
     for _ in range(60):
-        st = _check(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": tok}, timeout=30), "IG status")
+        st = _check(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status"}, headers=h, timeout=30), "IG status")
         if st.get("status_code") == "FINISHED":
             break
         if st.get("status_code") == "ERROR":
@@ -133,7 +137,7 @@ def instagram(acct, video: Path, meta: dict, when):
         time.sleep(5)
     else:
         raise PublishError("IG processing timed out (5 min)")
-    p = _check(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60), "IG publish")
+    p = _check(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid}, headers=h, timeout=60), "IG publish")
     return {"id": p["id"]}
 
 
