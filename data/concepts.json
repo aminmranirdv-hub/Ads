@@ -1171,5 +1171,30 @@
       "owner-written"
     ],
     "experimental": false
+  },
+  {
+    "id": "RZ046",
+    "category": "A",
+    "hook_type": "mystery",
+    "title": "The Borrowed Shadow",
+    "rule": "Your shadow moves a few seconds before you do.",
+    "logline": "A man's shadow warns him of danger.",
+    "twist": "The shadow vanishes when the real danger arrives.",
+    "question": "Would you trust something that knows what happens next?",
+    "scores": {
+      "hook": 18,
+      "curiosity": 14,
+      "emotion": 11,
+      "originality": 13,
+      "visual": 9,
+      "shareability": 8,
+      "clarity": 9,
+      "follow": 4
+    },
+    "tags": [
+      "shadow",
+      "30-day-plan"
+    ],
+    "experimental": false
   }
 ]

@@ -1,0 +1,168 @@
+{
+  "concept_id": "RZ046",
+  "title": "The Borrowed Shadow",
+  "rule": "Your shadow moves a few seconds before you do.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 45,
+  "status": "scripted",
+  "cover_text": "THE BORROWED SHADOW",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 5,
+      "narration": "Your shadow is supposed to follow you. But Daniel's started moving first.",
+      "on_screen_text": "HIS SHADOW MOVED FIRST.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment kitchen",
+        "action": "shadow reaches for glass before Daniel",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 5,
+      "end": 13,
+      "narration": "At breakfast, it reached for a glass before he did. On the street, it pointed toward an empty crossing.",
+      "on_screen_text": "IT WAS POINTING.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "city street",
+        "action": "shadow points at crossing",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 13,
+      "end": 18,
+      "narration": "Daniel ignored it. Then a bus tore through the red light.",
+      "on_screen_text": "HE IGNORED IT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "crossing",
+        "action": "bus runs red light",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "conflict",
+      "start": 18,
+      "end": 23,
+      "narration": "He froze on the pavement, inches from the road. His shadow was shaking.",
+      "on_screen_text": "IT WAS SHAKING.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "pavement",
+        "action": "Daniel frozen, shadow trembling",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "escalation",
+      "start": 23,
+      "end": 29,
+      "narration": "That night, he turned on every light in his apartment. But his shadow was gone.",
+      "on_screen_text": "NO SHADOW.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment at night",
+        "action": "bright room, no shadow",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "twist",
+      "start": 29,
+      "end": 33,
+      "narration": "On the wall, one word appeared in its shape: RUN.",
+      "on_screen_text": "RUN.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "apartment wall",
+        "action": "shadow letters spell RUN",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 7,
+      "phase": "twist",
+      "start": 33,
+      "end": 40,
+      "narration": "Daniel heard footsteps in the hallway. And this time, there was no shadow to warn him.",
+      "on_screen_text": "NO WARNING THIS TIME.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "hallway",
+        "action": "footsteps, dark doorway",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 8,
+      "phase": "question",
+      "start": 40,
+      "end": 45,
+      "narration": "Rule Zero. Would you trust something that knows what happens next?",
+      "on_screen_text": "WOULD YOU TRUST IT?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "black",
+        "action": "Daniel alone",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shadow",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "His shadow started moving before he did. 👤\n\nWould you trust something that knows what happens next?\n\nWelcome to RULE ZERO. Every world has one impossible rule. 🔴 Fictional story."
+}
