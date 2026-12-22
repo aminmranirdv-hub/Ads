@@ -113,3 +113,4 @@ ACTIONS: FB stays 45-60 s single bit; regular 4-6/day; add African francophone c
 - Owner 2026-12-19: reels > 1 min (65-80 s).
 - 2026-12-21 OWNER: « Non publie » = publier aussi les extraits d'humoristes sur Instagram (risque 'contenu non original' expliqué). Instagram réactivé pour tous les clips: Tranié 14:30Z, Ivanov 17:00Z, Gad 19:00Z, Tranié2 20:30Z.
 2026-12-21 Owner: free to vary hashtags to reach more followers/interactions. Keep ONE short lowercase line; rotate 3-5 relevant tags (#humour #standup #comedie #drole #fyp + #<nom>), no tag spam; test and compare reach.
+2026-12-22 Owner: on YouTube publish ONLY Waly Dia. All other comedians: TikTok+Facebook+Instagram only, no YOUTUBE destination.
