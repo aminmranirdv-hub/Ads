@@ -1,0 +1,13 @@
+{
+ "id": "C004",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "What is the largest bird in the world?",
+ "options": [
+  "Emu",
+  "Ostrich",
+  "Albatross"
+ ],
+ "answer": 1,
+ "explain": "Ostriches can stand about 9 feet tall."
+}

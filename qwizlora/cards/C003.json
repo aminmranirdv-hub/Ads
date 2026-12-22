@@ -1,0 +1,13 @@
+{
+ "id": "C003",
+ "kind": "QUIZ",
+ "category": "History",
+ "q": "Which U.S. president is on the $1 bill?",
+ "options": [
+  "Abraham Lincoln",
+  "George Washington",
+  "Benjamin Franklin"
+ ],
+ "answer": 1,
+ "explain": "Washington has been on the $1 bill since 1869."
+}

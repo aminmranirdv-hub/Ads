@@ -1,0 +1,12 @@
+{
+ "id": "C002",
+ "kind": "TRUE OR FALSE",
+ "category": "Science",
+ "q": "Lightning is hotter than the surface of the Sun.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "Lightning hits ~30,000 K, about 5x the Sun's surface."
+}

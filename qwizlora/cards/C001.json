@@ -1,0 +1,13 @@
+{
+ "id": "C001",
+ "kind": "QUIZ",
+ "category": "Geography",
+ "q": "Which country has the most natural lakes?",
+ "options": [
+  "Russia",
+  "Canada",
+  "USA"
+ ],
+ "answer": 1,
+ "explain": "Canada holds roughly 60% of the world's lakes."
+}
