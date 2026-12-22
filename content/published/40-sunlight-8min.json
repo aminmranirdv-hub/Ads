@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #23","theme":"space","cover":"You are seeing the past","title":"The Sun you see is 8 minutes old",
+"scenes":[
+{"say":"When you look at the Sun, you are not seeing it as it is right now.","big":"Look again","sub":"Sunlight is old news","visual":"planets","objs":[["Earth",1,[80,140,255],"earth"],["Sun",109,[255,200,60],"sun"]]},
+{"say":"The Sun is about one hundred and fifty million kilometers away.","big":"150 million km","sub":"Earth to Sun"},
+{"say":"Even moving at the speed of light, its light needs about eight minutes and twenty seconds to reach you.","big":"8 min 20 s","sub":"Travel time of sunlight"},
+{"say":"So if the Sun vanished, you would keep seeing it, and feel its warmth, for eight more minutes.","big":"8 more minutes","sub":"Before anyone noticed"},
+{"say":"Every time you look up, you are looking into the past. Follow for more to scale.","big":"Looking into the past","sub":"Follow for more"}]}
