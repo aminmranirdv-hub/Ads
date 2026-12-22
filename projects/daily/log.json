@@ -1382,5 +1382,15 @@
   "platforms": [
    "INSTAGRAM"
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "project": "05_poll",
+  "postId": "6bbd2f2c-c19f-4165-b11b-b80442d7e0f8",
+  "publishAt": "2026-12-22T12:00:00Z",
+  "hook": "humoriste préféré poll",
+  "platforms": [
+   "FACEBOOK"
+  ]
  }
 ]
