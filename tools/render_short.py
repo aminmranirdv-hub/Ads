@@ -10,6 +10,9 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 # layout: portrait (Shorts) or landscape (long-form, ORIENT=landscape)
 L = dict(vy=1000, vr=290, bigv=430, big=820, subv=1470, sub=1080, cap=1660, surf=560, floor=1450, cov=1600, bigsz=150, subsz=46, capsz=78)
+if os.environ.get('ORIENT') == 'post':  # 4:5 feed image / carousel slide
+    W, H = 1080, 1350
+    L = dict(vy=700, vr=220, bigv=250, big=520, subv=1100, sub=720, cap=1240, surf=400, floor=1100, cov=1130, bigsz=130, subsz=46, capsz=60)
 if os.environ.get('ORIENT') == 'landscape':
     W, H = 1920, 1080
     L = dict(vy=540, vr=220, bigv=160, big=430, subv=860, sub=620, cap=950, surf=300, floor=860, cov=880, bigsz=130, subsz=44, capsz=64)
