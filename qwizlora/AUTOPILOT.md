@@ -63,10 +63,10 @@ THINK. PLAY. PROVE IT.
 8. Log a row `LNNN,slot_utc,youtube_id,,,long` in `publish_log.csv`, push.
 
 ---
-# Picture posts (4 per day: 9:00 AM, 1:30 PM, 5:00 PM, 9:00 PM ET) — Facebook + Instagram only
+# Picture posts (4 per day, ~8:50 AM, 1:50 PM, 4:50 PM, 8:50 PM ET) — Facebook + Instagram only
 
 1. Next card = first `cards/CNNN.json` whose id is not in `publish_log.csv`. If none is left, write 4 new cards (next ids): rotate kind QUIZ / TRUE OR FALSE / QUIZ / QUIZ and category Geography, Science, History, Animals, Food, Language, Space, Sports-rules (no logos, no living people's private info). Same fact-check and no-repeat rules as videos (grep `episodes/` and `cards/`). Question ≤ 55 chars, explain ≤ 60 chars.
-2. Render: `python3 qwizlora/render/render_card.py qwizlora/cards/CNNN.json qwizlora/out/cards/CNNN` → `_q.jpg` (question) and `_a.jpg` (answer). View both before posting. Commit, push, check both raw URLs return 200.
-3. **Instagram** carousel: `instagram_for_business_publish_photo_s` (connection `0200aceb-6f8c-8e08-a12c-3eeecb5145d9`, account `17841441042641536`) with both image URLs in order q, a. Caption: `<QUESTION> 🤔 Comment A, B or C (or TRUE/FALSE) — then swipe for the answer ➡️ Follow @qwizlora for daily quizzes. THINK. PLAY. PROVE IT. #quiz #trivia #quiztime #<category> #qwizlora`
-4. **Facebook**: `facebook_pages_create_page_photo` (connection `022a1139-b5c7-82c8-b104-2dae1e2a6de9`, page `1494209243780841`) with both image URLs, description: `<QUESTION> 🤔 Comment your answer, then check the 2nd photo! #quiz #trivia #qwizlora`
+2. Render: `python3 qwizlora/render/render_card.py qwizlora/cards/CNNN.json qwizlora/out/cards/CNNN` → post ONLY `_q.jpg` (the question). **Never post the answer image or reveal the answer** in the picture or caption — viewers answer in the comments. Delete `_a.jpg`. View the image, commit, push, check the raw URL returns 200.
+3. **Instagram** single photo: `instagram_for_business_publish_photo_s` (connection `0200aceb-6f8c-8e08-a12c-3eeecb5145d9`, account `17841441042641536`) with only the `_q.jpg` URL. Caption: `<QUESTION> 🤔 Comment A, B or C (or TRUE/FALSE) in the comments 👇 Follow @qwizlora for daily quizzes. THINK. PLAY. PROVE IT. #quiz #trivia #quiztime #<category> #qwizlora`
+4. **Facebook**: `facebook_pages_create_page_photo` (connection `022a1139-b5c7-82c8-b104-2dae1e2a6de9`, page `1494209243780841`) with only the `_q.jpg` URL, description: `<QUESTION> 🤔 Comment your answer below 👇 #quiz #trivia #qwizlora`
 5. Log `CNNN,slot_utc,,facebook_id,instagram_id,picture` and push.

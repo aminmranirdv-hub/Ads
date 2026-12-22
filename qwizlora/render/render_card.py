@@ -85,7 +85,7 @@ def slide(answer):
         ctext(d, yb, C["explain"], F("SemiBold", 44), CHAMP, 900)
         ctext(d, H - 130, "Did you get it right? Tell us in the comments!", F("Bold", 36), WHITE)
     else:
-        ctext(d, yb + 10, "Comment your answer · Swipe for it →", F("Bold", 40), CHAMP)
+        ctext(d, yb + 10, "Comment your answer below!", F("Bold", 40), CHAMP)
         ctext(d, H - 130, "THINK. PLAY. PROVE IT.", F("ExtraBold", 40), WHITE)
     return img.convert("RGB")
 
