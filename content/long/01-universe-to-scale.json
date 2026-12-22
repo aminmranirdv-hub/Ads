@@ -29,6 +29,18 @@
 ]
 },
 {
+"say": "Its circumference is about forty thousand kilometers. A commercial jet flying nonstop would need around two days to go all the way around.",
+"big": "40,075 km",
+"sub": "Around the equator",
+"count": true
+},
+{
+"say": "Earth also spins fast. At the equator, you are moving at about one thousand six hundred seventy kilometers per hour, and you do not feel a thing.",
+"big": "1,670 km/h",
+"sub": "Spin speed at the equator",
+"count": true
+},
+{
 "say": "If you could drive straight through it at highway speed, it would take you about five days.",
 "big": "~5 days",
 "sub": "Driving through Earth at 100 km/h"
@@ -145,6 +157,11 @@
 "sub": "The planets"
 },
 {
+"say": "Mercury, the closest planet to the Sun, is only a little bigger than our Moon. Yet it is not the hottest planet. Venus is, because its thick carbon dioxide atmosphere traps heat at around four hundred sixty degrees Celsius.",
+"big": "~460 \u00b0C",
+"sub": "Surface of Venus"
+},
+{
 "say": "Mars is about half the width of Earth. Its volcano, Olympus Mons, is about two and a half times taller than Mount Everest.",
 "big": "~22 km",
 "sub": "Height of Olympus Mons",
@@ -234,6 +251,12 @@
 "planet"
 ]
 ]
+},
+{
+"say": "Saturn's rings look solid, but they are mostly chunks of ice. They stretch hundreds of thousands of kilometers wide, yet in many places they are only about ten meters thick.",
+"big": "~10 m",
+"sub": "Typical ring thickness",
+"count": true
 },
 {
 "say": "And Neptune is so far away that sunlight takes about four hours to reach it.",
@@ -377,6 +400,16 @@
 "sub": "The nearest star"
 },
 {
+"say": "To get there, we need to leave the planets behind. Past Neptune lies the Kuiper Belt, home to Pluto and countless icy worlds.",
+"big": "Kuiper Belt",
+"sub": "Beyond Neptune"
+},
+{
+"say": "Even farther out, the Oort Cloud is thought to surround the Sun in a giant shell of icy objects, possibly reaching more than a light year away.",
+"big": "~1 light year+",
+"sub": "The Oort Cloud, estimated"
+},
+{
 "say": "The closest star to the Sun is Proxima Centauri.",
 "big": "Proxima Centauri",
 "sub": "Our nearest stellar neighbor"
@@ -445,6 +478,11 @@
 "sub": "The Milky Way"
 },
 {
+"say": "On a dark night, away from city lights, you can see the Milky Way as a faint band across the sky. That band is the disk of our own galaxy, seen from the inside.",
+"big": "Seen from inside",
+"sub": "The band in the night sky"
+},
+{
 "say": "The Sun is one of somewhere between one hundred and four hundred billion stars in the Milky Way.",
 "big": "100-400 billion",
 "sub": "Stars in our galaxy"
@@ -486,6 +524,11 @@
 "say": "Chapter six. Beyond.",
 "big": "Chapter 6",
 "sub": "Beyond the Milky Way"
+},
+{
+"say": "For most of history, people thought the Milky Way was the whole universe. Only about a hundred years ago did astronomers prove that other galaxies exist.",
+"big": "~100 years ago",
+"sub": "We learned other galaxies exist"
 },
 {
 "say": "Our nearest big neighbor, the Andromeda galaxy, is about two and a half million light years away.",
@@ -533,6 +576,11 @@
 "say": "Now zoom all the way back in, past the galaxies, past the stars, past the Sun, to one small blue dot. That is everything you have ever known.",
 "big": "One small dot",
 "sub": "Home"
+},
+{
+"say": "In nineteen ninety, Voyager one turned around and photographed Earth from about six billion kilometers away. It appeared as a tiny pale blue speck, smaller than a single pixel.",
+"big": "Pale blue dot",
+"sub": "Earth from 6 billion km"
 },
 {
 "say": "If this changed how you see the world, subscribe. A new to-scale video every Saturday, and short ones every day.",
