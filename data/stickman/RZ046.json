@@ -1,0 +1,10 @@
+[
+ [{"el":"ground"},{"el":"lamp","x":110},{"el":"figure","x":330,"pose":"stand"},{"el":"shadow","x":740,"pose":"reach","red":true},{"el":"circle","x":950,"y":1080,"r":40,"w":8}],
+ [{"el":"ground"},{"el":"rect","box":[640,1540,1060,1580],"w":6},{"el":"figure","x":260,"pose":"walk"},{"el":"shadow","x":560,"pose":"point","red":true}],
+ [{"el":"ground"},{"el":"rect","box":[420,860,1070,1490],"w":10,"glow":true},{"el":"rect","box":[470,920,620,1080],"w":6},{"el":"rect","box":[660,920,810,1080],"w":6},{"el":"rect","box":[850,920,1000,1080],"w":6},{"el":"circle","x":560,"y":1500,"r":60,"w":9},{"el":"circle","x":930,"y":1500,"r":60,"w":9},{"el":"circle","x":1010,"y":800,"r":36,"red":true,"w":12},{"el":"figure","x":190,"pose":"walk","scale":0.95}],
+ [{"el":"ground"},{"el":"rays","x":380,"y":640,"n":10,"red":true},{"el":"figure","x":380,"pose":"frozen","scale":1.05},{"el":"shadow","x":760,"pose":"fear","red":true}],
+ [{"el":"ground"},{"el":"lamp","x":90},{"el":"lamp","x":900},{"el":"rect","box":[300,700,780,1560],"w":8,"glow":true},{"el":"figure","x":540,"pose":"look_back"}],
+ [{"el":"ground"},{"el":"word","text":"RUN.","x":540,"y":480,"size":320,"red":true},{"el":"figure","x":540,"pose":"fear","scale":0.95}],
+ [{"el":"ground"},{"el":"dark","amt":0.45},{"el":"rect","box":[680,620,1010,1560],"w":10,"red":true,"glow":true},{"el":"figure","x":300,"pose":"look_back"}],
+ [{"el":"ground"},{"el":"moon","x":540,"y":420,"r":120,"red":true},{"el":"figure","x":540,"pose":"stand","scale":1.05}]
+]

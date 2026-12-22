@@ -1,0 +1,138 @@
+{
+  "concept_id": "RZ003",
+  "title": "The Memory Market",
+  "rule": "You can buy any memory \u2014 but you must sell one of yours.",
+  "category": "A",
+  "hook_type": "emotional",
+  "duration": 35,
+  "voice_style": "emotional",
+  "characters": [
+    "ada",
+    "june"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "You can buy any memory \u2014 but only by selling one of yours.",
+      "on_screen_text": "BUY A MEMORY. SELL A MEMORY.",
+      "visual": {
+        "shot": "extreme close-up",
+        "setting": "dim market stall",
+        "action": "glass vials of glowing memories on velvet",
+        "camera": "slow lateral dolly",
+        "mood": "warm",
+        "motif": "glass",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "glass chime, low hit",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 8,
+      "narration": "Ada has never seen the ocean. The memory costs more than she has.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "medium shot",
+        "setting": "memory market at night",
+        "action": "Ada staring at a vial glowing ocean-blue",
+        "camera": "static",
+        "mood": "warm",
+        "motif": "glass",
+        "figures": 1,
+        "characters": [
+          "ada"
+        ]
+      },
+      "sfx": "market murmur",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 8,
+      "end": 15,
+      "narration": "So she sells the only thing she has that's worth enough: the sound of her mother's voice.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "close-up",
+        "setting": "trader's counter",
+        "action": "Ada hands over an amber vial; her face goes blank for a second",
+        "camera": "slow push-in",
+        "mood": "melancholy",
+        "motif": "glass",
+        "figures": 1,
+        "characters": [
+          "ada"
+        ]
+      },
+      "sfx": "vial clink, sharp silence",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 15,
+      "end": 22,
+      "narration": "She sees the ocean. It's beautiful. And she can't remember why she ever cried at her mother's phone calls.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "wide",
+        "setting": "beach at dusk",
+        "action": "Ada standing at the shoreline, waves glowing",
+        "camera": "slow crane up",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "ada"
+        ]
+      },
+      "sfx": "waves",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 22,
+      "end": 31,
+      "narration": "Across town, an old woman uncorks an amber vial. June forgot her own voice to dementia years ago. She's been saving to buy it back.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "medium close",
+        "setting": "small flat, lamplight",
+        "action": "June opens Ada's vial, amber light on her face, she starts humming",
+        "camera": "slow push-in",
+        "mood": "warm",
+        "motif": "glass",
+        "figures": 1,
+        "characters": [
+          "june"
+        ]
+      },
+      "sfx": "a woman humming softly",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 31,
+      "end": 35,
+      "narration": "Which memory would you never sell?",
+      "on_screen_text": "WHICH MEMORY WOULD YOU NEVER SELL?",
+      "visual": {
+        "shot": "extreme close-up",
+        "setting": "June's hands",
+        "action": "the empty vial on the table, still faintly glowing",
+        "camera": "static",
+        "mood": "warm",
+        "motif": "glass",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}

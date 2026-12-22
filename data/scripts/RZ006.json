@@ -1,0 +1,135 @@
+{
+  "concept_id": "RZ006",
+  "title": "Heavy Secrets",
+  "rule": "Every secret you keep makes you physically heavier.",
+  "category": "A",
+  "hook_type": "comedy",
+  "duration": 33,
+  "voice_style": "playful",
+  "characters": [
+    "pip"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2,
+      "narration": "In this town, every secret you keep makes you heavier.",
+      "on_screen_text": "SECRETS HAVE WEIGHT",
+      "visual": {
+        "shot": "wide",
+        "setting": "small-town main street",
+        "action": "the mayor is carried to work on a forklift",
+        "camera": "static wide",
+        "mood": "surreal",
+        "motif": "",
+        "figures": 2,
+        "characters": []
+      },
+      "sfx": "forklift beep",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2,
+      "end": 8,
+      "narration": "The mayor needs a forklift. The priest can't climb his own stairs. The bank manager hasn't left his chair since 2014.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "quick medium shots",
+        "setting": "town hall steps, church, bank",
+        "action": "three people straining under their own weight",
+        "camera": "snap zooms",
+        "mood": "surreal",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "creaking floorboards, comedic thud",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 8,
+      "end": 16,
+      "narration": "And then there's Pip. Pip weighs four kilos. Pip floats a little when he laughs.",
+      "on_screen_text": "PIP: 4 KG",
+      "visual": {
+        "shot": "medium shot",
+        "setting": "sunny square",
+        "action": "Pip in a yellow raincoat, feet hovering above the cobblestones, laughing",
+        "camera": "slow tilt up",
+        "mood": "warm",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "pip"
+        ]
+      },
+      "sfx": "wind chimes",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 16,
+      "end": 22,
+      "narration": "Everyone loves Pip. Everyone trusts Pip. Nobody ever tells Pip anything.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "over-the-shoulder",
+        "setting": "caf\u00e9 terrace",
+        "action": "neighbours stop whispering as Pip walks past, smiling politely",
+        "camera": "slow dolly",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 3,
+        "characters": [
+          "pip"
+        ]
+      },
+      "sfx": "conversation cuts to silence",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 22,
+      "end": 30,
+      "narration": "On the windiest day of the year, Pip floats away. Nobody even knew his address.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "extreme wide",
+        "setting": "sky above the town",
+        "action": "a tiny yellow figure drifting above rooftops like a lost balloon",
+        "camera": "slow crane up",
+        "mood": "surreal",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "pip"
+        ]
+      },
+      "sfx": "wind, a lone kazoo-like note",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 30,
+      "end": 33,
+      "narration": "How much would you weigh?",
+      "on_screen_text": "HOW MUCH WOULD YOU WEIGH?",
+      "visual": {
+        "shot": "wide",
+        "setting": "empty square",
+        "action": "a single yellow button falls from the sky",
+        "camera": "static",
+        "mood": "warm",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}
