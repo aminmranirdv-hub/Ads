@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #2","theme":"space","cover":"The Sun is a door. The biggest star is…","title":"If the Sun were a door, how big is the biggest star?",
+"scenes":[
+{"say":"Imagine the Sun shrunk down to the size of a front door.","big":"2 m","count":true,"sub":"The Sun, as tall as a door","visual":"planets","objs":[["Sun",1,[255,170,30],"sun"]]},
+{"say":"On that scale, Earth is smaller than a pea.","big":"1.8 cm","sub":"Earth is 109 times smaller than the Sun","visual":"planets","objs":[["Sun",109,[255,170,30],"sun"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"Now meet U Y Scuti, one of the largest stars we know.","big":"UY Scuti","sub":"A red supergiant about 9,500 light years away","visual":"fakeout"},
+{"say":"Next to your door sized Sun, it would stand almost two kilometers tall.","big":"1.8 km","count":true,"sub":"About 900 times wider than the Sun (estimate)","visual":"planets","objs":[["UY Scuti",909,[220,60,40],"sun"],["Sun",1,[255,170,30],"sun"]]},
+{"say":"And some astronomers think even bigger stars are out there.","big":"Bigger?","sub":"Star sizes this large are hard to measure precisely"}]}

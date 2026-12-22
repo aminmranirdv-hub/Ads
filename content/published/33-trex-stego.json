@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TIME","theme":"time","cover":"Dinosaur time is huge","title":"T. rex lived closer to us than to Stegosaurus",
+"scenes":[
+{"say":"Stegosaurus lived about one hundred fifty million years ago.","big":"~150M years","count":true,"sub":"Stegosaurus, Late Jurassic"},
+{"say":"Tyrannosaurus rex lived about sixty eight to sixty six million years ago.","big":"~67M years","count":true,"sub":"T. rex, Late Cretaceous","visual":"clock"},
+{"say":"So T. rex and Stegosaurus were separated by about eighty million years.","big":"~80M years","sub":"Stegosaurus to T. rex"},
+{"say":"But only about sixty six million years separate T. rex from you.","big":"~66M years","sub":"T. rex to today"},
+{"say":"For a T. rex, Stegosaurus was ancient history. Follow for more.","big":"Zoom out","sub":"Deep time"}]}

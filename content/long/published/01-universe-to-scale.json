@@ -1,0 +1,592 @@
+{
+"brand": "ZOOM OUT \u00b7 THE UNIVERSE TO SCALE",
+"theme": "space",
+"cover": "From Earth to the edge of the universe",
+"title": "From Earth to the Edge of the Universe, To Scale",
+"scenes": [
+{
+"say": "Everything you think is big is actually tiny. In the next few minutes, we are going to zoom out from Earth to the edge of the observable universe, step by step, and everything is to scale.",
+"big": "Zoom Out",
+"sub": "From Earth to the edge of the universe"
+},
+{
+"say": "Let's start at home. Earth is about twelve thousand seven hundred kilometers wide.",
+"big": "12,742 km",
+"sub": "Earth's diameter",
+"count": true,
+"visual": "planets",
+"objs": [
+[
+"Earth",
+1,
+[
+50,
+120,
+230
+],
+"earth"
+]
+]
+},
+{
+"say": "Its circumference is about forty thousand kilometers. A commercial jet flying nonstop would need around two days to go all the way around.",
+"big": "40,075 km",
+"sub": "Around the equator",
+"count": true
+},
+{
+"say": "Earth also spins fast. At the equator, you are moving at about one thousand six hundred seventy kilometers per hour, and you do not feel a thing.",
+"big": "1,670 km/h",
+"sub": "Spin speed at the equator",
+"count": true
+},
+{
+"say": "If you could drive straight through it at highway speed, it would take you about five days.",
+"big": "~5 days",
+"sub": "Driving through Earth at 100 km/h"
+},
+{
+"say": "The deepest hole humans ever dug, the Kola Superdeep Borehole, reached just over twelve kilometers.",
+"big": "12 km",
+"sub": "Deepest hole ever dug",
+"count": true
+},
+{
+"say": "That is only about two tenths of one percent of the way to Earth's center.",
+"big": "~0.2%",
+"sub": "Of the way to the core"
+},
+{
+"say": "The crust we live on is, relative to Earth's size, thinner than the skin of an apple. Under the oceans, it can be as thin as about five to ten kilometers.",
+"big": "Apple skin",
+"sub": "Earth's crust, to scale"
+},
+{
+"say": "Below it, the mantle runs almost three thousand kilometers deep, and the core at the center is roughly as hot as the surface of the Sun.",
+"big": "~5,000 \u00b0C+",
+"sub": "Temperature near Earth's center"
+},
+{
+"say": "Even the deepest ocean, at about eleven kilometers, is just a scratch on that scale. If Earth were a basketball, the Mariana Trench would be shallower than the grooves on the ball.",
+"big": "~11 km",
+"sub": "Deepest ocean point",
+"count": true
+},
+{
+"say": "And the air you breathe? Most of the atmosphere is packed into the lowest twelve kilometers or so. On a basketball Earth, that is about as thin as a sheet of paper.",
+"big": "Paper thin",
+"sub": "Most of our atmosphere"
+},
+{
+"say": "The International Space Station orbits about four hundred kilometers up. On that basketball, it would be skimming barely a centimeter above the surface.",
+"big": "~400 km",
+"sub": "ISS altitude",
+"count": true
+},
+{
+"say": "Chapter one. The Moon.",
+"big": "Chapter 1",
+"sub": "The Moon"
+},
+{
+"say": "The Moon is about a quarter the width of Earth.",
+"big": "~1/4",
+"sub": "Moon vs Earth width",
+"visual": "planets",
+"objs": [
+[
+"Earth",
+4,
+[
+50,
+120,
+230
+],
+"earth"
+],
+[
+"Moon",
+1.08,
+[
+200,
+200,
+200
+],
+"moon"
+]
+]
+},
+{
+"say": "And it sits, on average, three hundred eighty four thousand kilometers away.",
+"big": "384,400 km",
+"sub": "Average distance",
+"count": true,
+"visual": "distance"
+},
+{
+"say": "That gap is so big that every planet in the solar system could fit in it, lined up side by side.",
+"big": "Every planet",
+"sub": "Fits between Earth and the Moon"
+},
+{
+"say": "Light covers that distance in about one point three seconds. Remember that number. Light is going to become our ruler.",
+"big": "1.3 seconds",
+"sub": "Light travel time to the Moon"
+},
+{
+"say": "Twelve astronauts have walked on the Moon, all between nineteen sixty nine and nineteen seventy two. Their footprints are probably still there, because there is no wind to erase them.",
+"big": "12 people",
+"sub": "Have walked on the Moon",
+"count": true
+},
+{
+"say": "The Moon is also slowly drifting away from us, by about three point eight centimeters every year. Roughly as fast as your fingernails grow.",
+"big": "3.8 cm",
+"sub": "Per year, the Moon moves away",
+"count": true
+},
+{
+"say": "By coincidence, the Sun is about four hundred times wider than the Moon, and also about four hundred times farther away. That is why total solar eclipses fit so perfectly.",
+"big": "~400x",
+"sub": "The eclipse coincidence",
+"count": true
+},
+{
+"say": "Chapter two. The planets.",
+"big": "Chapter 2",
+"sub": "The planets"
+},
+{
+"say": "Mercury, the closest planet to the Sun, is only a little bigger than our Moon. Yet it is not the hottest planet. Venus is, because its thick carbon dioxide atmosphere traps heat at around four hundred sixty degrees Celsius.",
+"big": "~460 \u00b0C",
+"sub": "Surface of Venus"
+},
+{
+"say": "Mars is about half the width of Earth. Its volcano, Olympus Mons, is about two and a half times taller than Mount Everest.",
+"big": "~22 km",
+"sub": "Height of Olympus Mons",
+"count": true,
+"visual": "planets",
+"objs": [
+[
+"Earth",
+2,
+[
+50,
+120,
+230
+],
+"earth"
+],
+[
+"Mars",
+1.06,
+[
+210,
+100,
+60
+],
+"planet"
+]
+]
+},
+{
+"say": "Then comes Jupiter. About eleven Earths fit across it.",
+"big": "11 Earths",
+"sub": "Across Jupiter",
+"visual": "planets",
+"objs": [
+[
+"Earth",
+1,
+[
+50,
+120,
+230
+],
+"earth"
+],
+[
+"Jupiter",
+11,
+[
+210,
+170,
+130
+],
+"planet"
+]
+]
+},
+{
+"say": "By volume, more than thirteen hundred Earths would fit inside.",
+"big": "1,300+",
+"sub": "Earths inside Jupiter",
+"count": true
+},
+{
+"say": "Saturn is so light for its size that its average density is lower than water.",
+"big": "Less than water",
+"sub": "Saturn's average density",
+"visual": "planets",
+"objs": [
+[
+"Earth",
+1,
+[
+50,
+120,
+230
+],
+"earth"
+],
+[
+"Saturn",
+9.4,
+[
+220,
+195,
+140
+],
+"planet"
+]
+]
+},
+{
+"say": "Saturn's rings look solid, but they are mostly chunks of ice. They stretch hundreds of thousands of kilometers wide, yet in many places they are only about ten meters thick.",
+"big": "~10 m",
+"sub": "Typical ring thickness",
+"count": true
+},
+{
+"say": "And Neptune is so far away that sunlight takes about four hours to reach it.",
+"big": "~4 hours",
+"sub": "Sunlight travel time to Neptune",
+"count": true
+},
+{
+"say": "Between Mars and Jupiter lies the asteroid belt. Movies show it as crowded, but the asteroids are usually hundreds of thousands of kilometers apart. Spacecraft fly through it without dodging anything.",
+"big": "Mostly empty",
+"sub": "The asteroid belt"
+},
+{
+"say": "Jupiter's Great Red Spot is a storm wider than Earth, and it has been raging for at least about two hundred years.",
+"big": "Wider than Earth",
+"sub": "Jupiter's Great Red Spot",
+"visual": "planets",
+"objs": [
+[
+"Earth",
+1,
+[
+50,
+120,
+230
+],
+"earth"
+],
+[
+"Storm",
+1.3,
+[
+200,
+90,
+70
+],
+"planet"
+]
+]
+},
+{
+"say": "A day on Venus lasts longer than its year. It takes two hundred forty three Earth days to spin once, but only two hundred twenty five to orbit the Sun.",
+"big": "243 days",
+"sub": "One spin of Venus",
+"count": true
+},
+{
+"say": "And on Neptune, the winds are the fastest measured on any planet, over two thousand kilometers per hour.",
+"big": "2,000+ km/h",
+"sub": "Neptune's winds",
+"count": true
+},
+{
+"say": "Since it was discovered in eighteen forty six, Neptune has completed just about one orbit around the Sun. Its year is about one hundred sixty five Earth years.",
+"big": "165 years",
+"sub": "One year on Neptune",
+"count": true
+},
+{
+"say": "Chapter three. The Sun.",
+"big": "Chapter 3",
+"sub": "The Sun"
+},
+{
+"say": "All of that is dwarfed by the Sun. It is about one point four million kilometers wide.",
+"big": "1,391,000 km",
+"sub": "Sun's diameter",
+"count": true,
+"visual": "planets",
+"objs": [
+[
+"Earth",
+1,
+[
+50,
+120,
+230
+],
+"earth"
+],
+[
+"Sun",
+109,
+[
+255,
+190,
+60
+],
+"sun"
+]
+]
+},
+{
+"say": "That is one hundred nine Earths across, and about one point three million Earths by volume.",
+"big": "1.3 million",
+"sub": "Earths inside the Sun",
+"count": true
+},
+{
+"say": "The Sun holds about ninety nine point eight percent of all the mass in our solar system.",
+"big": "99.8%",
+"sub": "Of the solar system's mass",
+"count": true
+},
+{
+"say": "Every second, the Sun turns about four million tonnes of its mass into energy. And it has enough fuel to keep shining for roughly another five billion years.",
+"big": "4 million t",
+"sub": "Mass turned to energy each second"
+},
+{
+"say": "Yet the light leaving the Sun's surface today may have been created in its core many thousands of years ago, bouncing its way out slowly before taking just eight minutes to reach us.",
+"big": "Thousands of years",
+"sub": "Light's trip out of the Sun"
+},
+{
+"say": "Its light takes about eight minutes and twenty seconds to reach us. When you look at the Sun, you see it as it was eight minutes ago.",
+"big": "8 min 20 s",
+"sub": "Light travel time from the Sun",
+"visual": "distance"
+},
+{
+"say": "Now shrink Earth to the size of a marble. On that scale, the Sun is a ball about one and a half meters wide, roughly one hundred sixty meters away.",
+"big": "~160 m",
+"sub": "Marble Earth to the Sun",
+"count": true
+},
+{
+"say": "On that same scale, Jupiter is a grapefruit-sized ball more than eight hundred meters from the Sun. And Neptune would be almost five kilometers away.",
+"big": "~5 km",
+"sub": "Marble-scale Neptune",
+"count": true
+},
+{
+"say": "Most of the solar system is not planets at all. It is empty space.",
+"big": "Empty",
+"sub": "Almost all of it"
+},
+{
+"say": "Chapter four. The nearest star.",
+"big": "Chapter 4",
+"sub": "The nearest star"
+},
+{
+"say": "To get there, we need to leave the planets behind. Past Neptune lies the Kuiper Belt, home to Pluto and countless icy worlds.",
+"big": "Kuiper Belt",
+"sub": "Beyond Neptune"
+},
+{
+"say": "Even farther out, the Oort Cloud is thought to surround the Sun in a giant shell of icy objects, possibly reaching more than a light year away.",
+"big": "~1 light year+",
+"sub": "The Oort Cloud, estimated"
+},
+{
+"say": "The closest star to the Sun is Proxima Centauri.",
+"big": "Proxima Centauri",
+"sub": "Our nearest stellar neighbor"
+},
+{
+"say": "Its light takes about four point two years to reach us.",
+"big": "4.2 years",
+"sub": "Light travel time",
+"count": true,
+"visual": "distance"
+},
+{
+"say": "On our marble scale, Proxima would be about forty three thousand kilometers away. More than once around the whole real Earth.",
+"big": "~43,000 km",
+"sub": "On the marble scale",
+"count": true
+},
+{
+"say": "Voyager one, our fastest-traveling probe leaving the solar system, would need around seventy thousand years to get that far.",
+"big": "~70,000 years",
+"sub": "Voyager 1 to Proxima's distance",
+"count": true
+},
+{
+"say": "Space between stars is so empty that if the Sun were a grain of sand, the next star would be another grain of sand about thirty kilometers away.",
+"big": "Sand grains",
+"sub": "About 30 km apart"
+},
+{
+"say": "Some stars make the Sun look tiny. The red supergiant Betelgeuse, if placed where our Sun is, could stretch out past the orbit of Mars.",
+"big": "Past Mars",
+"sub": "Betelgeuse in our solar system",
+"visual": "planets",
+"objs": [
+[
+"Sun",
+1,
+[
+255,
+190,
+60
+],
+"sun"
+],
+[
+"Betelgeuse",
+700,
+[
+230,
+90,
+50
+],
+"sun"
+]
+]
+},
+{
+"say": "And when you look at the night sky, almost every star you can see with your naked eye is within about a thousand light years of us. A tiny local neighborhood.",
+"big": "~1,000 ly",
+"sub": "Most naked-eye stars",
+"count": true
+},
+{
+"say": "Chapter five. The galaxy.",
+"big": "Chapter 5",
+"sub": "The Milky Way"
+},
+{
+"say": "On a dark night, away from city lights, you can see the Milky Way as a faint band across the sky. That band is the disk of our own galaxy, seen from the inside.",
+"big": "Seen from inside",
+"sub": "The band in the night sky"
+},
+{
+"say": "The Sun is one of somewhere between one hundred and four hundred billion stars in the Milky Way.",
+"big": "100-400 billion",
+"sub": "Stars in our galaxy"
+},
+{
+"say": "The galaxy is about one hundred thousand light years across. Light itself needs a hundred thousand years to cross it.",
+"big": "100,000 ly",
+"sub": "Width of the Milky Way",
+"count": true,
+"visual": "distance"
+},
+{
+"say": "The Sun takes about two hundred thirty million years to orbit once around the galactic center.",
+"big": "~230 million yrs",
+"sub": "One galactic orbit"
+},
+{
+"say": "The last time the Sun was in this part of its orbit, the first dinosaurs were just appearing.",
+"big": "Dinosaurs",
+"sub": "One galactic year ago"
+},
+{
+"say": "At the center of the galaxy sits a supermassive black hole called Sagittarius A star, about four million times the mass of the Sun.",
+"big": "4 million Suns",
+"sub": "Our galaxy's black hole"
+},
+{
+"say": "We are not near it. We are about twenty six thousand light years out, in a quiet suburb of the galaxy.",
+"big": "26,000 ly",
+"sub": "Our distance to the center",
+"count": true
+},
+{
+"say": "And the Milky Way and Andromeda are heading toward each other. In around four to five billion years, they are expected to merge.",
+"big": "4-5 billion yrs",
+"sub": "Until the galaxies meet"
+},
+{
+"say": "Chapter six. Beyond.",
+"big": "Chapter 6",
+"sub": "Beyond the Milky Way"
+},
+{
+"say": "For most of history, people thought the Milky Way was the whole universe. Only about a hundred years ago did astronomers prove that other galaxies exist.",
+"big": "~100 years ago",
+"sub": "We learned other galaxies exist"
+},
+{
+"say": "Our nearest big neighbor, the Andromeda galaxy, is about two and a half million light years away.",
+"big": "2.5 million ly",
+"sub": "Distance to Andromeda",
+"visual": "distance"
+},
+{
+"say": "The light you see from it tonight left before our species, Homo sapiens, existed.",
+"big": "Older than us",
+"sub": "Andromeda's light"
+},
+{
+"say": "And the observable universe is about ninety three billion light years across.",
+"big": "93 billion ly",
+"sub": "Observable universe",
+"count": true
+},
+{
+"say": "It may contain up to two trillion galaxies, each with billions of stars.",
+"big": "~2 trillion",
+"sub": "Galaxies, by some estimates"
+},
+{
+"say": "The Hubble Deep Field photographed a patch of sky about the size of a grain of sand held at arm's length. It found thousands of galaxies in it.",
+"big": "Thousands",
+"sub": "Galaxies in one tiny patch"
+},
+{
+"say": "The most distant light we see is the cosmic microwave background, the afterglow of the early universe, released about three hundred eighty thousand years after the Big Bang.",
+"big": "380,000 yrs",
+"sub": "After the Big Bang"
+},
+{
+"say": "The universe is about thirteen point eight billion years old. Yet the observable universe is much wider than thirteen point eight billion light years, because space itself has been expanding the whole time.",
+"big": "13.8 billion",
+"sub": "Years since the Big Bang"
+},
+{
+"say": "Squeeze all of cosmic history into one calendar year, and all of recorded human history fits into the last few seconds of December thirty first.",
+"big": "Last seconds",
+"sub": "Humans on the cosmic calendar"
+},
+{
+"say": "Now zoom all the way back in, past the galaxies, past the stars, past the Sun, to one small blue dot. That is everything you have ever known.",
+"big": "One small dot",
+"sub": "Home"
+},
+{
+"say": "In nineteen ninety, Voyager one turned around and photographed Earth from about six billion kilometers away. It appeared as a tiny pale blue speck, smaller than a single pixel.",
+"big": "Pale blue dot",
+"sub": "Earth from 6 billion km"
+},
+{
+"say": "If this changed how you see the world, subscribe. A new to-scale video every Saturday, and short ones every day.",
+"big": "Subscribe",
+"sub": "New long video every Saturday"
+}
+],
+"voice_scale": 1.0
+}

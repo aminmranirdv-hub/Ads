@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · MONEY","theme":"money","cover":"How heavy is a billion dollars?","title":"How much does one billion dollars weigh?",
+"scenes":[
+{"say":"One hundred dollar bill. It weighs about one gram.","big":"1 g","sub":"A single US $100 bill"},
+{"say":"A million dollars is ten thousand bills. About ten kilograms. You could carry it.","big":"10 kg","count":true,"sub":"$1,000,000 in $100 bills"},
+{"say":"So how heavy is a billion?","big":"A billion?","sub":"Take a guess","visual":"fakeout"},
+{"say":"Ten million bills. About ten tonnes.","big":"10 tonnes","count":true,"sub":"$1,000,000,000 in $100 bills"},
+{"say":"Heavier than an elephant. You would need a truck. Follow for more.","big":"🐘 + truck","sub":"Same money, 1,000× the weight"}]}

@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #5","theme":"space","cover":"How many Earths fit inside the Sun?","title":"How many Earths fit inside the Sun?",
+"scenes":[
+{"say":"This is Earth. Now let's fill the Sun with Earths.","big":"1 Earth","sub":"Diameter: 12,742 km","visual":"planets","objs":[["Earth",1,[50,120,230],"earth"]]},
+{"say":"The Sun is about one hundred nine times wider than Earth.","big":"109x","sub":"Sun diameter: about 1.39 million km","visual":"planets","objs":[["Sun",109,[255,170,30],"sun"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"So how many Earths fit inside? A thousand? Ten thousand?","big":"Guess?","sub":"Volume grows with the cube of width","visual":"fakeout"},
+{"say":"About one point three million Earths.","big":"1,300,000","count":true,"sub":"By volume"},
+{"say":"And the Sun holds more than ninety nine percent of all the mass in our solar system.","big":"99.8%","count":true,"sub":"Of the solar system's mass is the Sun"}]}

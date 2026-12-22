@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TIME","theme":"time","cover":"If the Sun vanished right now...","title":"If the Sun disappeared, how long until we notice?",
+"scenes":[
+{"say":"Imagine the Sun disappears. Right now.","big":"Gone.","sub":"A thought experiment","visual":"clock"},
+{"say":"How long until we notice? Instantly?","big":"Instantly?","sub":"Take a guess","visual":"fakeout"},
+{"say":"No. About eight minutes and twenty seconds.","big":"8 min 20 s","sub":"Light needs ~499 seconds to reach Earth","visual":"clock"},
+{"say":"Sunlight crosses one hundred fifty million kilometers to get here.","big":"150,000,000 km","count":true,"sub":"Average Sun to Earth distance","visual":"distance"},
+{"say":"Even gravity travels at light speed, so Earth keeps orbiting nothing for eight minutes. Follow for more.","big":"8 minutes","sub":"Every sunrise is old light"}]}

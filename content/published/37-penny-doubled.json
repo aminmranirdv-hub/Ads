@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · MONEY TO SCALE","theme":"money","cover":"$1 million today, or a penny doubled for 30 days?","title":"A penny doubled every day for 30 days vs $1 million",
+"scenes":[
+{"say":"Would you take one million dollars right now, or one penny that doubles every day for thirty days?","big":"$1M or 1 cent?","sub":"Choose now"},
+{"say":"After one week, the penny is worth just sixty four cents.","big":"$0.64","count":true,"sub":"Day 7"},
+{"say":"After twenty days, it is about five thousand two hundred dollars. The million still looks better.","big":"$5,243","count":true,"sub":"Day 20"},
+{"say":"But by day thirty, the penny has become more than five point three million dollars.","big":"$5,368,709","count":true,"sub":"Day 30"},
+{"say":"That is the power of doubling. Follow for more money to scale.","big":"Doubling wins","sub":"Follow for more"}]}

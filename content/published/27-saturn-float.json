@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #15","theme":"space","cover":"The planet that could float","title":"Saturn is less dense than water",
+"scenes":[
+{"say":"Saturn is huge. About seven hundred sixty Earths could fit inside it.","big":"~760 Earths","count":true,"sub":"By volume","visual":"planets","objs":[["Saturn",9,[220,190,130],"saturn"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"But it is mostly hydrogen and helium gas.","big":"Gas giant","sub":"Hydrogen + helium"},
+{"say":"Its average density is about zero point seven grams per cubic centimeter.","big":"0.69 g/cm3","sub":"Water: 1.0 g/cm3"},
+{"say":"Less dense than water. In a big enough bathtub, Saturn would float.","big":"It floats","sub":"In theory"},
+{"say":"A giant planet, lighter than water. Follow for more.","big":"Zoom out","sub":"Space is strange"}]}

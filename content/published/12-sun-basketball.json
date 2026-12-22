@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #6","theme":"space","cover":"If the Sun were a basketball...","title":"If the Sun were a basketball, where is the nearest star?",
+"scenes":[
+{"say":"Shrink the Sun down to a basketball.","big":"24 cm","sub":"The Sun, as a basketball","visual":"planets","objs":[["Sun",109,[255,170,30],"sun"]]},
+{"say":"Earth becomes a grain of sand, about two millimeters wide.","big":"2 mm","sub":"Earth at the same scale","visual":"planets","objs":[["Sun",109,[255,170,30],"sun"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"And it sits about twenty six meters away. Roughly the length of a basketball court.","big":"26 m","count":true,"sub":"Sun to Earth, scaled down","visual":"distance"},
+{"say":"So where is the next star? The next town? The next country?","big":"Next star?","sub":"Proxima Centauri, 4.2 light years away","visual":"fakeout"},
+{"say":"About seven thousand kilometers away. Another basketball on another continent.","big":"~7,000 km","count":true,"sub":"Space is mostly empty"}]}

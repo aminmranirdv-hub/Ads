@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · DEEP OCEAN #1","theme":"ocean","cover":"Everest vs the deepest ocean","title":"Drop Mount Everest into the deepest ocean",
+"scenes":[
+{"say":"Take Mount Everest, the tallest mountain on Earth.","big":"8,849 m","count":true,"sub":"Height of Mount Everest","visual":"depth"},
+{"say":"Now drop it into the Mariana Trench.","big":"10,935 m","count":true,"sub":"Challenger Deep, the deepest point we know of","visual":"depth"},
+{"say":"The peak would still be two kilometers underwater.","big":"2,086 m","count":true,"sub":"of water above the summit","visual":"depth"},
+{"say":"The Titanic rests at less than half that depth.","big":"3,800 m","count":true,"sub":"Titanic wreck","visual":"depth","ship":true},
+{"say":"And here is the twist. Only about a quarter of the seafloor has been mapped in detail.","big":"~26%","sub":"Seafloor mapped in high resolution (Seabed 2030, 2024)"}]}
