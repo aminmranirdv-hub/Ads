@@ -134,6 +134,11 @@ def main(argv=None):
         from . import publish
         for a in publish.load_accounts():
             ok = "token set" if os.environ.get(a.get("token_env", "")) else "NO TOKEN"
+            if a.get("enabled", True) and ok == "token set":
+                try:
+                    ok = publish.check(a)
+                except Exception as e:  # noqa: BLE001
+                    ok = f"FAIL {e}"
             print(f"{a['name']:<16} {a['platform']:<10} {'enabled' if a.get('enabled', True) else 'disabled':<9} {ok}")
         return
     if args.cmd == "publish":

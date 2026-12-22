@@ -102,34 +102,55 @@ def log(entry: dict) -> None:
 
 
 # ---------------------------------------------------------------- platforms
+GRAPH_VIDEO = "https://graph-video.facebook.com/v21.0"
+
+
+def _page_token(acct) -> str:
+    """Fetch the Page token at run time from the stored user/system-user token (never stored or logged)."""
+    r = _check(requests.get(f"{GRAPH}/{acct['page_id']}", params={"fields": "access_token"},
+                            headers=_meta_headers(acct), timeout=30), "FB page token")
+    if not r.get("access_token"):
+        raise PublishError("token has no access to this Page — regrant the Page to the app/system user")
+    return r["access_token"]
+
+
 def facebook(acct, video: Path, meta: dict, when):
-    page, h = acct["page_id"], _meta_headers(acct)
-    start = _check(requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "start"}, headers=h, timeout=60), "FB start")
-    vid = start["video_id"]
-    with video.open("rb") as f:
-        _check(requests.post(f"{RUPLOAD}/video-upload/v21.0/{vid}", data=f, timeout=600,
-                             headers={**h, "offset": "0", "file_size": str(video.stat().st_size)}), "FB upload")
-    fin = {"upload_phase": "finish", "video_id": vid, "description": meta["facebook_reels"]["caption"] + "\n\n" + " ".join(meta["hashtags"]),
-           "video_state": "SCHEDULED" if when else "PUBLISHED"}
+    page, pt = acct["page_id"], _page_token(acct)
+    data = {"access_token": pt, "title": meta["episode_title"],
+            "description": meta["facebook_reels"]["caption"] + "\n\n" + " ".join(meta["hashtags"])}
     if when:
-        fin["scheduled_publish_time"] = str(int(when.timestamp()))
-    _check(requests.post(f"{GRAPH}/{page}/video_reels", data=fin, headers=h, timeout=60), "FB finish")
-    return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
+        data.update(published="false", scheduled_publish_time=str(int(when.timestamp())))
+    with video.open("rb") as f:
+        v = _check(requests.post(f"{GRAPH_VIDEO}/{page}/videos", data=data, timeout=900,
+                                 files={"source": (video.name, f, "video/mp4")}), "FB upload")
+    return {"id": v["id"], "url": f"https://www.facebook.com/{page}/videos/{v['id']}"}
+
+
+def _public_video_url(acct, video: Path, pt: str) -> str:
+    """Instagram fetches the file from a URL: upload it to the Page unpublished and use Facebook's CDN link."""
+    with video.open("rb") as f:
+        v = _check(requests.post(f"{GRAPH_VIDEO}/{acct['page_id']}/videos", timeout=900,
+                                 data={"access_token": pt, "published": "false", "no_story": "true"},
+                                 files={"source": (video.name, f, "video/mp4")}), "IG staging upload")
+    for _ in range(60):
+        src = requests.get(f"{GRAPH}/{v['id']}", params={"fields": "source", "access_token": pt}, timeout=30).json().get("source")
+        if src:
+            return src
+        time.sleep(5)
+    raise PublishError("staging video never got a source URL")
 
 
 def instagram(acct, video: Path, meta: dict, when):
     if when:
         raise PublishError("Instagram API has no scheduling — run this command at the post time (or omit --at)")
-    ig, h = acct["ig_user_id"], _meta_headers(acct)
+    ig, pt = acct["ig_user_id"], _page_token(acct)
+    url = _public_video_url(acct, video, pt)
     c = _check(requests.post(f"{GRAPH}/{ig}/media", timeout=60, data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": meta["instagram_reels"]["caption"],
-        "share_to_feed": "true"}, headers=h), "IG container")
+        "media_type": "REELS", "video_url": url, "caption": meta["instagram_reels"]["caption"],
+        "share_to_feed": "true", "access_token": pt}), "IG container")
     cid = c["id"]
-    with video.open("rb") as f:
-        _check(requests.post(f"{RUPLOAD}/ig-api-upload/v21.0/{cid}", data=f, timeout=600,
-                             headers={**h, "offset": "0", "file_size": str(video.stat().st_size)}), "IG upload")
     for _ in range(60):
-        st = _check(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status"}, headers=h, timeout=30), "IG status")
+        st = _check(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": pt}, timeout=30), "IG status")
         if st.get("status_code") == "FINISHED":
             break
         if st.get("status_code") == "ERROR":
@@ -137,8 +158,16 @@ def instagram(acct, video: Path, meta: dict, when):
         time.sleep(5)
     else:
         raise PublishError("IG processing timed out (5 min)")
-    p = _check(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid}, headers=h, timeout=60), "IG publish")
+    p = _check(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": pt}, timeout=60), "IG publish")
     return {"id": p["id"]}
+
+
+def check(acct) -> str:
+    """Cheap token health check before a batch."""
+    if acct["platform"] in ("facebook", "instagram"):
+        r = requests.get(f"{GRAPH}/{acct['page_id']}", params={"fields": "name", "access_token": _page_token(acct)}, timeout=30).json()
+        return "ok" if "name" in r else f"FAIL {r.get('error', {}).get('message', r)}"
+    return "not checked"
 
 
 def _google_access_token(acct) -> str:
