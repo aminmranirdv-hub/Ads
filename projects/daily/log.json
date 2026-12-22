@@ -1392,5 +1392,17 @@
   "platforms": [
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "project": "01_waly_macron",
+  "postId": "ec0dbb48-ffd3-42e7-874a-7bf99823d838",
+  "publishAt": "2026-12-22T09:30:00Z",
+  "hook": "Fallait pas nous envoyer Macron",
+  "platforms": [
+   "TIKTOK"
+  ],
+  "uploadId": "32a3a581-fd64-4111-80a4-ad59dc07eb49",
+  "note": "FB disconnected; YT pending 12-23 08:05Z"
  }
 ]

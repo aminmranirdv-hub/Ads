@@ -1,0 +1,191 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   98,
+   118
+  ],
+  [
+   123,
+   143
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Fallait pas nous envoyer Macron 😂",
+ "highlight_words": [
+  "Macron",
+  "Montreux",
+  "président"
+ ],
+ "cues": {
+  "98": [
+   "Oh, stop, stop, stop, mais c'est",
+   "Oh, stop, stop, stop, but that's"
+  ],
+  "99": [
+   "pas ça, le texte, Wally, regarde en",
+   "not the script, Wally, look,"
+  ],
+  "100": [
+   "plus.",
+   "what's more."
+  ],
+  "101": [
+   "Mais regarde, tu leur fais peur, regarde",
+   "But look, you're scaring them, look at"
+  ],
+  "102": [
+   "la dame, là.",
+   "that lady."
+  ],
+  "103": [
+   "Elle pleure.",
+   "She's crying."
+  ],
+  "104": [
+   "Ou elle transpire.",
+   "Or she's sweating."
+  ],
+  "105": [
+   "Ou elle fuit, je ne sais pas, mais il y a",
+   "Or she's leaking, I don't know, but there's"
+  ],
+  "106": [
+   "du fuite corporel, hein.",
+   "some body leakage, huh."
+  ],
+  "107": [
+   "Un mouchoir pour le deuxième rang, ça",
+   "A tissue for the second row, it's"
+  ],
+  "108": [
+   "devient urgent.",
+   "getting urgent."
+  ],
+  "109": [
+   "Non, s'il te plaît Wally, reste sur le",
+   "No, please Wally, stick to the"
+  ],
+  "110": [
+   "texte, le texte.",
+   "script, the script."
+  ],
+  "111": [
+   "On s'en fout du texte, c'est une répète.",
+   "Who cares about the script, it's a rehearsal."
+  ],
+  "112": [
+   "Non,",
+   "No,"
+  ],
+  "113": [
+   "non, en fait.",
+   "no, actually."
+  ],
+  "114": [
+   "Non, c'est pas une répète, j'ai pas dit",
+   "No, it's not a rehearsal, I didn't tell"
+  ],
+  "115": [
+   "aux gens que c'était une répète.",
+   "people it was a rehearsal."
+  ],
+  "116": [
+   "Mais les gens le voient bien que c'est pas",
+   "But people can see it's not"
+  ],
+  "117": [
+   "sérieux. Déjà il y a écrit Montreux, on",
+   "serious. It says Montreux, we're"
+  ],
+  "118": [
+   "est à Lausanne, déjà.",
+   "in Lausanne, for a start."
+  ],
+  "123": [
+   "Pas du tout. Je vous explique le concept.",
+   "Not at all. Let me explain the concept."
+  ],
+  "124": [
+   "En fait, on essaye de faire une révolution",
+   "We're trying to start a revolution"
+  ],
+  "125": [
+   "par l'humour en France.",
+   "through humor in France."
+  ],
+  "126": [
+   "Sauf qu'en France, niveau liberté d'",
+   "Except in France, when it comes to"
+  ],
+  "127": [
+   "expression, c'est pas ça.",
+   "freedom of speech, it's not great."
+  ],
+  "128": [
+   "Donc ce qu'on peut pas dire chez nous, on",
+   "So what we can't say back home, we"
+  ],
+  "129": [
+   "vient le dire chez vous.",
+   "come say at your place."
+  ],
+  "130": [
+   "Et si vous êtes pas content, il fallait",
+   "And if you're not happy, you shouldn't"
+  ],
+  "131": [
+   "pas nous envoyer Macron.",
+   "have sent us Macron."
+  ],
+  "132": [
+   "Mais il est pas suisse Macron ?",
+   "But isn't Macron Swiss?"
+  ],
+  "133": [
+   "Ah bon, il aime tellement les riches, moi",
+   "Really? He loves the rich so much, I"
+  ],
+  "134": [
+   "je croyais qu'il était de chez vous.",
+   "thought he was from your country."
+  ],
+  "135": [
+   "Macron, c'est cadeau de la France.",
+   "Macron is a gift from France."
+  ],
+  "136": [
+   "Mais on le reprend pas, hein.",
+   "But we're not taking him back."
+  ],
+  "137": [
+   "Juridique, le juridique.",
+   "Legal, the legal part."
+  ],
+  "138": [
+   "Parce qu'on vous a envié les Suisses en",
+   "Because we envied you Swiss in"
+  ],
+  "139": [
+   "fait. Parce que vous, votre président, ils",
+   "fact. Because your presidents"
+  ],
+  "140": [
+   "changent tous les ans.",
+   "change every year."
+  ],
+  "141": [
+   "Et vous savez même pas qui c'est.",
+   "And you don't even know who they are."
+  ],
+  "142": [
+   "Nous, on a le même président depuis 8 ans",
+   "We've had the same president for 8 years"
+  ],
+  "143": [
+   "et on sait très bien qui c'est.",
+   "and we know exactly who he is."
+  ]
+ },
+ "effects": []
+}
