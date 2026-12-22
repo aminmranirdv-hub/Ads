@@ -2,3 +2,4 @@ id,slot_utc,youtube_id,facebook_id,instagram_id,status
 001,2026-12-21T12:58Z,be3TaMH9ZrY,1143218215196685,18120742049464051,ok (FB+IG posted ~13:10Z after reconnect)
 -,2026-12-22T01:51Z,,,,failed:youtube+facebook+instagram:Zapier tools not loaded in session (EP002 rendered and still unpublished)
 C001,2026-12-22T02:50Z,,1494209243780841_122103173721587877,18029434556748838,picture (posted with answer slide; before no-answer rule)
+C001,2026-12-22T03:12Z,,1494209243780841_122103186879587877,17984313642137052,picture (repost question-only)
