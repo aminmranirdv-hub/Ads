@@ -1,0 +1,17 @@
+id,slot_utc,youtube_id,facebook_id,instagram_id,status
+001,2026-12-21T12:58Z,be3TaMH9ZrY,1143218215196685,18120742049464051,ok (FB+IG posted ~13:10Z after reconnect)
+-,2026-12-22T01:51Z,,,,failed:youtube+facebook+instagram:Zapier tools not loaded in session (EP002 rendered and still unpublished)
+C001,2026-12-22T02:50Z,,1494209243780841_122103173721587877,18029434556748838,picture (posted with answer slide; before no-answer rule)
+C001,2026-12-22T03:12Z,,1494209243780841_122103186879587877,17984313642137052,picture (repost question-only)
+-,2026-12-22T11:20Z,,,,failed:youtube+facebook+instagram:Zapier connected but tools not loaded in session (EP002 rendered and still unpublished)
+-,2026-12-22T11:21Z,,,,failed:youtube+facebook+instagram:Zapier connected but tools not loaded in session (EP002 rendered and still unpublished; manual run of 12:30 ET slot)
+-,2026-12-22T11:22Z,,,,failed:youtube+facebook+instagram:Zapier connected but tools not loaded in session (EP002 rendered+URL 200; still unpublished)
+002,2026-12-22T13:00Z,O7XS29Tdw-8,2686627951806085,18102608396408116,ok
+C002,2026-12-22T13:51Z,,1494209243780841_122103660009587877,18181193449456780,picture
+C001,2026-12-22T15:31Z,,,18170635633491999,picture (IG repost)
+003,2026-12-22T17:56Z,VXe2nPq3bDQ,2224180111643145,17933846904179821,ok (late ~26 min; IG cover at 9 s)
+C003,2026-12-22T18:51Z,,1494209243780841_122103859059587877,17954167734084901,picture
+001,2026-12-22T20:06Z,,,17974904616193589,IG reel repost
+C004,2026-12-22T21:51Z,,1494209243780841_122103982605587877,18113506805351198,picture
+004,2026-12-23T00:53Z,,1812604533721332,17918305959586886,partial: failed:youtube:429 Too Many Requests x3 (00:55Z,00:57Z,01:24Z)
+C005,2026-12-23T01:53Z,,1494209243780841_122104134675587877,18010653411009990,picture

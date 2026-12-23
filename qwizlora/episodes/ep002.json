@@ -1,0 +1,85 @@
+{
+ "id": "002",
+ "title": "Can You Pass Level 7? 🧠 History Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which city was buried by Mount Vesuvius in 79 AD?",
+   "options": [
+    "Athens",
+    "Pompeii",
+    "Sparta"
+   ],
+   "answer": 1,
+   "explain": "Excavations of the lost city began in 1748."
+  },
+  {
+   "q": "Who issued the Emancipation Proclamation?",
+   "options": [
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "Theodore Roosevelt"
+   ],
+   "answer": 0,
+   "explain": "It took effect on January 1, 1863."
+  },
+  {
+   "q": "The ancient Olympic Games began in which country?",
+   "options": [
+    "Italy",
+    "Egypt",
+    "Greece"
+   ],
+   "answer": 2,
+   "explain": "Traditionally dated to 776 BC, at Olympia."
+  },
+  {
+   "q": "Who was the first woman to win a Nobel Prize?",
+   "options": [
+    "Rosa Parks",
+    "Marie Curie",
+    "Florence Nightingale"
+   ],
+   "answer": 1,
+   "explain": "She won for Physics in 1903, then Chemistry in 1911."
+  },
+  {
+   "q": "In what year was Magna Carta sealed?",
+   "options": [
+    "1215",
+    "1066",
+    "1492"
+   ],
+   "answer": 0,
+   "explain": "King John sealed it at Runnymede, England."
+  },
+  {
+   "q": "TRUE or FALSE: Vikings reached America before Columbus.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Norse ruins in Newfoundland are about 1,000 years old."
+  },
+  {
+   "q": "Which war ended with the 1783 Treaty of Paris?",
+   "options": [
+    "War of 1812",
+    "Seven Years' War",
+    "American Revolution"
+   ],
+   "answer": 2,
+   "explain": "Britain formally recognized U.S. independence."
+  },
+  {
+   "q": "Which of these is the oldest?",
+   "options": [
+    "Machu Picchu",
+    "Oxford University",
+    "The Aztec Empire"
+   ],
+   "answer": 1,
+   "explain": "Teaching at Oxford dates to 1096. The Aztec capital: 1325."
+  }
+ ]
+}

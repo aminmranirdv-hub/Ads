@@ -1,0 +1,85 @@
+{
+ "id": "001",
+ "title": "Can You Reach Level 8? 🧠 General Knowledge Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "What's the largest planet in our solar system?",
+   "options": [
+    "Mars",
+    "Jupiter",
+    "Saturn"
+   ],
+   "answer": 1,
+   "explain": "More than 1,300 Earths could fit inside it."
+  },
+  {
+   "q": "Which is the largest ocean on Earth?",
+   "options": [
+    "Atlantic",
+    "Indian",
+    "Pacific"
+   ],
+   "answer": 2,
+   "explain": "It covers about a third of Earth's surface."
+  },
+  {
+   "q": "Plants absorb which gas to make their food?",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen"
+   ],
+   "answer": 1,
+   "explain": "And they give us oxygen in return."
+  },
+  {
+   "q": "How many bones are in the adult human body?",
+   "options": [
+    "186",
+    "206",
+    "226"
+   ],
+   "answer": 1,
+   "explain": "Babies start with about 300. Many fuse as we grow."
+  },
+  {
+   "q": "What is the only mammal that can truly fly?",
+   "options": [
+    "Flying squirrel",
+    "Bat",
+    "Sugar glider"
+   ],
+   "answer": 1,
+   "explain": "Flying squirrels and sugar gliders only glide."
+  },
+  {
+   "q": "TRUE or FALSE: Botanically, a banana is a berry.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "And a strawberry? Technically not a berry!"
+  },
+  {
+   "q": "Which letter appears in NO U.S. state name?",
+   "options": [
+    "J",
+    "Q",
+    "Z"
+   ],
+   "answer": 1,
+   "explain": "Not one of the 50 states uses the letter Q."
+  },
+  {
+   "q": "What is the national animal of Scotland?",
+   "options": [
+    "Red deer",
+    "Golden eagle",
+    "Unicorn"
+   ],
+   "answer": 2,
+   "explain": "A Scottish symbol for centuries, still on the Royal Coat of Arms."
+  }
+ ]
+}

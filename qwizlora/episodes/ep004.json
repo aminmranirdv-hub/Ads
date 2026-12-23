@@ -1,0 +1,85 @@
+{
+ "id": "004",
+ "title": "Can You Get 8/8? 🧠 Everyday Knowledge Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many days are in a leap year?",
+   "options": [
+    "364",
+    "365",
+    "366"
+   ],
+   "answer": 2,
+   "explain": "February gets an extra day: the 29th."
+  },
+  {
+   "q": "Which fruit wears its seeds on the outside?",
+   "options": [
+    "Strawberry",
+    "Banana",
+    "Apple"
+   ],
+   "answer": 0,
+   "explain": "A strawberry has about 200 seeds outside."
+  },
+  {
+   "q": "How many minutes are in 2 hours?",
+   "options": [
+    "100",
+    "120",
+    "140"
+   ],
+   "answer": 1,
+   "explain": "60 minutes x 2 = 120."
+  },
+  {
+   "q": "What is the main ingredient in guacamole?",
+   "options": [
+    "Avocado",
+    "Peas",
+    "Cucumber"
+   ],
+   "answer": 0,
+   "explain": "Guacamole comes from Aztec cooking in Mexico."
+  },
+  {
+   "q": "Which country is pizza originally from?",
+   "options": [
+    "Greece",
+    "USA",
+    "Italy"
+   ],
+   "answer": 2,
+   "explain": "Modern pizza was born in Naples."
+  },
+  {
+   "q": "TRUE or FALSE: Sealed honey can last for centuries.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Its low water and high acidity stop bacteria."
+  },
+  {
+   "q": "How many teaspoons make one tablespoon?",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "3 teaspoons = 1 tablespoon (US)."
+  },
+  {
+   "q": "Which of these is botanically a fruit?",
+   "options": [
+    "Carrot",
+    "Potato",
+    "Tomato"
+   ],
+   "answer": 2,
+   "explain": "Tomatoes grow from a flower and hold seeds."
+  }
+ ]
+}

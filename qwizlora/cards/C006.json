@@ -1,0 +1,12 @@
+{
+ "id": "C006",
+ "kind": "TRUE OR FALSE",
+ "category": "Language",
+ "q": "The word \"alphabet\" comes from two Greek letters.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "Alpha + beta, the first two Greek letters."
+}

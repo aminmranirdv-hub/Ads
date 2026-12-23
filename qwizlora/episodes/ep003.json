@@ -1,0 +1,85 @@
+{
+ "id": "003",
+ "title": "Only Experts Reach Level 8 🧠 Animal Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "What is a baby kangaroo called?",
+   "options": [
+    "Cub",
+    "Joey",
+    "Kit"
+   ],
+   "answer": 1,
+   "explain": "Joeys grow inside mom's pouch for months."
+  },
+  {
+   "q": "How many legs does a spider have?",
+   "options": [
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Spiders are arachnids, not insects."
+  },
+  {
+   "q": "What is the largest animal on Earth?",
+   "options": [
+    "Blue whale",
+    "Great white shark",
+    "African elephant"
+   ],
+   "answer": 0,
+   "explain": "A blue whale can weigh over 150 tons."
+  },
+  {
+   "q": "What do giant pandas mostly eat?",
+   "options": [
+    "Fish",
+    "Bamboo",
+    "Berries"
+   ],
+   "answer": 1,
+   "explain": "Bamboo makes up about 99% of their diet."
+  },
+  {
+   "q": "Which mammal can truly fly?",
+   "options": [
+    "Flying squirrel",
+    "Sugar glider",
+    "Bat"
+   ],
+   "answer": 2,
+   "explain": "Bats are the only mammals with powered flight."
+  },
+  {
+   "q": "TRUE or FALSE: A group of crows is called a murder.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "\"A murder of crows\" dates back to the 1400s."
+  },
+  {
+   "q": "What is the fastest land animal?",
+   "options": [
+    "Lion",
+    "Pronghorn",
+    "Cheetah"
+   ],
+   "answer": 2,
+   "explain": "Cheetahs can sprint about 60-70 mph."
+  },
+  {
+   "q": "Which of these is NOT a mammal?",
+   "options": [
+    "Dolphin",
+    "Platypus",
+    "Penguin"
+   ],
+   "answer": 2,
+   "explain": "Penguins are birds, even though they can't fly."
+  }
+ ]
+}
