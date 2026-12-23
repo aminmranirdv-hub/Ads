@@ -1,0 +1,13 @@
+{
+ "id": "C007",
+ "kind": "QUIZ",
+ "category": "Space",
+ "q": "Which planet is closest to the Sun?",
+ "options": [
+  "Venus",
+  "Mercury",
+  "Earth"
+ ],
+ "answer": 1,
+ "explain": "A year on Mercury lasts just 88 Earth days."
+}

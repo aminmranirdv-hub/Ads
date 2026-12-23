@@ -1,0 +1,13 @@
+{
+ "id": "C008",
+ "kind": "QUIZ",
+ "category": "Sports",
+ "q": "How many players per soccer team are on the field?",
+ "options": [
+  "9",
+  "11",
+  "12"
+ ],
+ "answer": 1,
+ "explain": "10 outfield players plus 1 goalkeeper."
+}
