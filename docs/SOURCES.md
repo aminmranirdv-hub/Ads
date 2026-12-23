@@ -121,3 +121,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 - 2026-12-21: Benjamin Tranié Montreux AemMdxJ3a5s (1080p): cues 3-12,28-32,35-52 publié 07:00Z; cues 53-79,83-88 publié 12:00Z. Reste: nudes/boxer (cru), saluts medley 130-152. Montreux 2025 etpEFBVvkSQ (humoriste non identifié, 1080p, 8:46): non utilisé. lZpsK1FAfRA Ruquier 480p rejeté.
 2026-12-21 Waly Dia D0rCkxnPM28 cues 49-65, 83-93, 223-238 PUBLISHED (recropped x0.38-0.82 to hide burned subs/logo)
 2026-12-22 Waly D0rCkxnPM28 cues 98-118,123-143 (Macron) published TikTok 09:30Z. ALERT: Facebook Page + Instagram connections expired in vidIQ -> owner must reconnect.
+2026-12-23 imports: Waly Dia Montreux 'Les sujets de division' bkwvC_EJkAU (1080p, 18min, logo Montreux haut-droite -> pre_crop), Waly hFNe6aebv4M (short 52s vertical). Bougheraba dd9FCq9rMfk crowd-work: transcription mauvaise, ecarte. Foresti cMvob7hGbvE reste: scenes sexuelles, ecarte.
