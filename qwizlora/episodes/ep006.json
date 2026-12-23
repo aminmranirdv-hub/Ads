@@ -1,0 +1,85 @@
+{
+ "id": "006",
+ "title": "Only Science Geeks Reach Level 8 🧠 Science Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "At what temperature does water boil at sea level (°C)?",
+   "options": [
+    "90",
+    "100",
+    "120"
+   ],
+   "answer": 1,
+   "explain": "100 °C, or 212 °F."
+  },
+  {
+   "q": "What is the largest organ of the human body?",
+   "options": [
+    "Liver",
+    "Skin",
+    "Lungs"
+   ],
+   "answer": 1,
+   "explain": "Skin covers about 2 square meters on an adult."
+  },
+  {
+   "q": "Which gas do plants absorb from the air?",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Helium"
+   ],
+   "answer": 1,
+   "explain": "They use CO2 for photosynthesis."
+  },
+  {
+   "q": "What is the hardest natural substance?",
+   "options": [
+    "Gold",
+    "Iron",
+    "Diamond"
+   ],
+   "answer": 2,
+   "explain": "Diamond is pure carbon in a tight lattice."
+  },
+  {
+   "q": "How many chambers does the human heart have?",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "Two atria and two ventricles."
+  },
+  {
+   "q": "TRUE or FALSE: Sound travels faster in water than in air.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "About 4 times faster in water."
+  },
+  {
+   "q": "About how long does sunlight take to reach Earth?",
+   "options": [
+    "8 seconds",
+    "8 minutes",
+    "8 hours"
+   ],
+   "answer": 1,
+   "explain": "Roughly 8 minutes 20 seconds."
+  },
+  {
+   "q": "What is the chemical symbol for gold?",
+   "options": [
+    "Go",
+    "Gd",
+    "Au"
+   ],
+   "answer": 2,
+   "explain": "From the Latin word aurum."
+  }
+ ]
+}
