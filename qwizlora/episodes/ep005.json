@@ -1,0 +1,85 @@
+{
+ "id": "005",
+ "title": "Only Word Nerds Reach Level 8 🧠 Language Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "What is the opposite of \"ancient\"?",
+   "options": [
+    "Modern",
+    "Old",
+    "Antique"
+   ],
+   "answer": 0,
+   "explain": "Ancient means very old, so modern is its opposite."
+  },
+  {
+   "q": "How many letters are in the English alphabet?",
+   "options": [
+    "24",
+    "26",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "From A to Z: 26 letters."
+  },
+  {
+   "q": "Which word means the same as \"happy\"?",
+   "options": [
+    "Angry",
+    "Joyful",
+    "Tired"
+   ],
+   "answer": 1,
+   "explain": "Joyful, cheerful and glad are all synonyms."
+  },
+  {
+   "q": "What is the plural of \"mouse\" (the animal)?",
+   "options": [
+    "Mouses",
+    "Meese",
+    "Mice"
+   ],
+   "answer": 2,
+   "explain": "One mouse, two mice. An old irregular plural."
+  },
+  {
+   "q": "Which language has the most native speakers?",
+   "options": [
+    "English",
+    "Mandarin Chinese",
+    "Spanish"
+   ],
+   "answer": 1,
+   "explain": "Mandarin has over 900 million native speakers."
+  },
+  {
+   "q": "TRUE or FALSE: \"Bookkeeper\" has 3 double letters in a row.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "b-OO-KK-EE-per: three pairs back to back."
+  },
+  {
+   "q": "What does \"carpe diem\" mean?",
+   "options": [
+    "Seize the day",
+    "Love wins",
+    "Time flies"
+   ],
+   "answer": 0,
+   "explain": "A Latin phrase from the poet Horace."
+  },
+  {
+   "q": "Which letter is used most in English?",
+   "options": [
+    "A",
+    "T",
+    "E"
+   ],
+   "answer": 2,
+   "explain": "E appears in about 1 of every 8 letters."
+  }
+ ]
+}
