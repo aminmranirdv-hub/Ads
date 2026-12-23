@@ -122,3 +122,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-21 Waly Dia D0rCkxnPM28 cues 49-65, 83-93, 223-238 PUBLISHED (recropped x0.38-0.82 to hide burned subs/logo)
 2026-12-22 Waly D0rCkxnPM28 cues 98-118,123-143 (Macron) published TikTok 09:30Z. ALERT: Facebook Page + Instagram connections expired in vidIQ -> owner must reconnect.
 2026-12-23 imports: Waly Dia Montreux 'Les sujets de division' bkwvC_EJkAU (1080p, 18min, logo Montreux haut-droite -> pre_crop), Waly hFNe6aebv4M (short 52s vertical). Bougheraba dd9FCq9rMfk crowd-work: transcription mauvaise, ecarte. Foresti cMvob7hGbvE reste: scenes sexuelles, ecarte.
+2026-12-23 Waly bkwvC_EJkAU cues 2-8,11-22,50-59,68-83 PUBLISHED TikTok+FB 20:00Z (pre_crop y1 0.84 hides yellow Montreux banner). Reste: religion/racisme/homophobie/GHB = evites; tigre deja publie 11-30.

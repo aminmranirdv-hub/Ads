@@ -1404,5 +1404,18 @@
   ],
   "uploadId": "32a3a581-fd64-4111-80a4-ad59dc07eb49",
   "note": "FB disconnected; YT pending 12-23 08:05Z"
+ },
+ {
+  "date": "2026-12-23",
+  "project": "02_waly_fleministe",
+  "postId": "cdf81a11-ac98-4755-88e6-9b10c56599b6",
+  "publishAt": "2026-12-23T20:00:00Z",
+  "hook": "patriarcat mais j'ai faim",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ],
+  "uploadId": "d2fe03d3-b205-4acd-8bcd-1363aaffd333",
+  "note": "YouTube draft pub 8feb8347-b7d6-46d8-b38f-4a85bd81fe01 pending"
  }
 ]

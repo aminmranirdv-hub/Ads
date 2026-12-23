@@ -1,78 +1,78 @@
 {
-  "language": "fr",
-  "rights": {
-    "status": "user_assumed",
-    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.28,
+   "x1": 0.74,
+   "y0": 0.05,
+   "y1": 0.84
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-23_02_waly_fleministe",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Waly Dia - Les sujets de division (Montreux Comedy)",
+  "url": "https://www.youtube.com/watch?v=bkwvC_EJkAU",
+  "channel": "Montreux Comedy"
+ },
+ "highlight_words": [
+  "féministe",
+  "patriarcat",
+  "voiture"
+ ],
+ "publishing": {
+  "hooks": [],
+  "youtube_title": "Waly Dia : « Je suis un féministe mytho » 😂 #shorts",
+  "caption": "écrasé par le patriarcat mais j'ai faim 😂 #walydia #humour #standup #drole #fyp"
+ },
+ "context_note": "Waly Dia, Montreux Comedy",
+ "segments": [
+  {
+   "in": 12.93,
+   "out": 23.67
   },
-  "framing": {
-    "mode": "blur_fill",
-    "raise_px": 0,
-    "pre_crop": {
-      "x0": 0.28,
-      "x1": 0.74,
-      "y0": 0.08,
-      "y1": 1.0
-    }
+  {
+   "in": 26.39,
+   "out": 42.93
   },
-  "subtitles_timing": "source",
-  "id": "2026-12-23_02_waly_fleministe",
-  "comedian": "Waly Dia",
-  "source": {
-    "file": "source.mp4",
-    "title": "Waly Dia - Les sujets de division (Montreux Comedy)",
-    "url": "https://www.youtube.com/watch?v=bkwvC_EJkAU",
-    "channel": "Montreux Comedy"
+  {
+   "in": 43.38,
+   "out": 51.16
   },
-  "highlight_words": [
-    "féministe",
-    "patriarcat",
-    "voiture"
-  ],
-  "publishing": {
-    "hooks": [],
-    "youtube_title": "Waly Dia : « Je suis un féministe mytho » 😂 #shorts",
-    "caption": "écrasé par le patriarcat mais j'ai faim 😂 #walydia #humour #standup #drole #fyp"
+  {
+   "in": 52.64,
+   "out": 55.37
   },
-  "context_note": "Waly Dia, Montreux Comedy",
-  "segments": [
-    {
-      "in": 12.93,
-      "out": 23.67
-    },
-    {
-      "in": 26.39,
-      "out": 42.93
-    },
-    {
-      "in": 43.38,
-      "out": 51.16
-    },
-    {
-      "in": 52.64,
-      "out": 55.37
-    },
-    {
-      "in": 108.37,
-      "out": 124.53
-    },
-    {
-      "in": 139.21,
-      "out": 162.09
-    }
-  ],
-  "subtitles": "subs.fixed.srt",
-  "translation": {
-    "file": "subs.en.srt",
-    "language": "en"
+  {
+   "in": 108.37,
+   "out": 124.53
   },
-  "zooms": [],
-  "sfx": [],
-  "overlays": [],
-  "editorial_captions": [
-    {
-      "text": "« Tu es écrasé par le patriarcat, mais j'ai faim » 😂",
-      "start": 0.0,
-      "end": 3.2
-    }
-  ]
+  {
+   "in": 139.21,
+   "out": 162.09
+  }
+ ],
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "zooms": [],
+ "sfx": [],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "« Tu es écrasé par le patriarcat, mais j'ai faim » 😂",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
 }
