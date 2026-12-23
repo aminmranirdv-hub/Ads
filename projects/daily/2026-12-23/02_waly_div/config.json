@@ -1,0 +1,211 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   2,
+   8
+  ],
+  [
+   11,
+   22
+  ],
+  [
+   50,
+   59
+  ],
+  [
+   68,
+   83
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "« Tu es écrasé par le patriarcat, mais j'ai faim » 😂",
+ "highlight_words": [
+  "féministe",
+  "patriarcat",
+  "voiture"
+ ],
+ "cues": {
+  "2": [
+   "Je suis pas vraiment féministe, en fait.",
+   "I'm not really a feminist, actually."
+  ],
+  "3": [
+   "Je suis un féministe un peu mytho, tu",
+   "I'm a bit of a fake feminist, you"
+  ],
+  "4": [
+   "sais, on fait semblant d'être indignés par",
+   "know, we pretend to be outraged by"
+  ],
+  "5": [
+   "la situation, mais on fait rien pour que ça",
+   "the situation, but we do nothing to"
+  ],
+  "6": [
+   "change. On n'est pas des féministes,",
+   "change it. We're not feminists,"
+  ],
+  "7": [
+   "on est des fléministes, tu",
+   "we're flemminists, you"
+  ],
+  "8": [
+   "sais.",
+   "know."
+  ],
+  "11": [
+   "Tu te rends compte, en 2024,",
+   "Can you believe, in 2024,"
+  ],
+  "12": [
+   "on en est là !",
+   "this is where we are!"
+  ],
+  "13": [
+   "Des écarts de salaire, les violences",
+   "The pay gap, the violence,"
+  ],
+  "14": [
+   "conjugales, la",
+   "the"
+  ],
+  "15": [
+   "charge mentale.",
+   "mental load."
+  ],
+  "16": [
+   "J'dors pas la nuit.",
+   "I can't sleep at night."
+  ],
+  "17": [
+   "Mais on mange à quelle heure ?",
+   "But what time do we eat?"
+  ],
+  "18": [
+   "Eh, tu es écrasé par le patriarcat, mais j",
+   "Hey, you're crushed by the patriarchy, but"
+  ],
+  "19": [
+   "'ai faim.",
+   "I'm hungry."
+  ],
+  "20": [
+   "Donc lequel des deux problèmes on peut",
+   "So which of the two problems can we"
+  ],
+  "21": [
+   "régler là tout de suite ?",
+   "fix right now?"
+  ],
+  "22": [
+   "C'est compliqué.",
+   "It's complicated."
+  ],
+  "50": [
+   "Parce que ce mode de réflexion, en fait,",
+   "Because this way of thinking, really,"
+  ],
+  "51": [
+   "le but, c'est de faire passer le féminisme",
+   "the goal is to make feminism look"
+  ],
+  "52": [
+   "pour un danger.",
+   "dangerous."
+  ],
+  "53": [
+   "Mais c'est quoi le danger du féminisme ?",
+   "But what's the danger of feminism?"
+  ],
+  "54": [
+   "C'est quoi, les grandes violences liées au",
+   "What are the great acts of violence linked to"
+  ],
+  "55": [
+   "féminisme ? Tu sais, après MeToo, il n'y a",
+   "feminism? After MeToo, there wasn't"
+  ],
+  "56": [
+   "pas eu la grande nuit des maricides, tu",
+   "a great night of husband-icides, you"
+  ],
+  "57": [
+   "vois ?",
+   "see?"
+  ],
+  "58": [
+   "Où toutes les meufs se réunissent pour",
+   "Where all the women get together to"
+  ],
+  "59": [
+   "étouffer leurs mecs dans leur sommeil.",
+   "smother their men in their sleep."
+  ],
+  "68": [
+   "Mais en face du féminisme, il y a le",
+   "But facing feminism, there's"
+  ],
+  "69": [
+   "masculinisme.",
+   "masculinism."
+  ],
+  "70": [
+   "Les mecs, ils font des vidéos à",
+   "The guys make videos"
+  ],
+  "71": [
+   "l'infini.",
+   "non-stop."
+  ],
+  "72": [
+   "Ils font des vidéos, je sais pas, ils",
+   "They make videos, I don't know, they"
+  ],
+  "73": [
+   "ont des arguments, je dis ils font des",
+   "have arguments, I say they make"
+  ],
+  "74": [
+   "vidéos.",
+   "videos."
+  ],
+  "75": [
+   "C'est soit des podcasts où ils sont tout",
+   "It's either podcasts where they're all"
+  ],
+  "76": [
+   "seuls, soit ils font leurs vidéos dans",
+   "alone, or they film in"
+  ],
+  "77": [
+   "leurs voitures.",
+   "their cars."
+  ],
+  "78": [
+   "Et faire ta vidéo dans ta voiture, ça veut",
+   "And filming your video in your car means"
+  ],
+  "79": [
+   "dire quelque chose, parce que quand tu",
+   "something, because when you"
+  ],
+  "80": [
+   "fais ta vidéo dans ta voiture, c'est que",
+   "film in your car, it's because"
+  ],
+  "81": [
+   "tu sais très bien que si tu faisais cette",
+   "you know very well that if you made this"
+  ],
+  "82": [
+   "vidéo chez toi, il y a quelqu'un qui te",
+   "video at home, someone would"
+  ],
+  "83": [
+   "mettrait une tarte. C'est pour ça.",
+   "slap you. That's why."
+  ]
+ },
+ "effects": []
+}
