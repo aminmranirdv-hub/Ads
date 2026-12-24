@@ -129,3 +129,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-24 REJETES: Xc9G4XQXBOY + sv2dHMgRXCw (Waly 'L'instant Vanne': sous-titres/logos/bandeaux incrustes + plans public, inutilisable).
 2026-12-24 import Elodie Arnould 'Presque femme' 91Tl2QlMUdY (Montreux 2021, 1080p 580s): clip 03 cues 43-75 (mec qui pense a rien/voiture), clip 04 cues 136-165 (compliment/poubelle). Evites: debut (pedophiles), cues 167+ (sexuel). mmsPTj0CQss introuvable.
 2026-12-24 imports Tom Villa Montreux: nJGFWapgOhg (Carte de con, 1080p 498s), rbkvhLrtl3E (Candidats TV realite, 1080p 430s). Rejete: Manu Payet 4btzVnrTghU (480p).
+2026-12-24 PUBLISHED Tom Villa: rbkvhLrtl3E cues 26-52,54-60,69-81 (TikTok+FB 17:00Z); nJGFWapgOhg cues 20-24,32-41,45-58,69-80 (TikTok+FB 19:00Z, pre_crop x0 .16 hides Kev Adams logo). Arnould 91Tl2QlMUdY clips 12:00Z + 14:30Z.

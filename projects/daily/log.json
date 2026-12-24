@@ -1437,5 +1437,25 @@
    "TIKTOK",
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "project": "06_villa_blague",
+  "postId": "7bceaaac-f32b-4fcb-ad97-c5e861569f70",
+  "publishAt": "2026-12-24T17:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "project": "05_villa_note",
+  "postId": "c1bd1ff0-dad2-416b-8b90-88afb5695dc3",
+  "publishAt": "2026-12-24T19:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]
