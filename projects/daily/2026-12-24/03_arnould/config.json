@@ -1,0 +1,151 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   43,
+   75
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "« Chéri, à quoi tu penses ? » — « Rien. » 😂",
+ "highlight_words": [
+  "rien",
+  "voiture",
+  "camion"
+ ],
+ "cues": {
+  "48": [
+   "Ah, rien du tout !",
+   "Oh, nothing at all!"
+  ],
+  "49": [
+   "La dernière fois, je regardais mon mec en",
+   "Last time, I was watching my guy"
+  ],
+  "50": [
+   "train de conduire.",
+   "driving."
+  ],
+  "51": [
+   "Je voyais le vide dans son regard.",
+   "I could see the emptiness in his eyes."
+  ],
+  "52": [
+   "Si je devais dessiner ses pensées,",
+   "If I had to draw his thoughts,"
+  ],
+  "53": [
+   "c'était ça.",
+   "it would look like this."
+  ],
+  "43": [
+   "Alors que quand tu vois un mec qui regarde",
+   "Whereas when you see a guy staring"
+  ],
+  "44": [
+   "dans le vide comme ça, et",
+   "into space like that, and"
+  ],
+  "45": [
+   "que tu lui dis : « Chéri, à quoi tu penses ? »",
+   "you ask him: \"Babe, what are you thinking about?\""
+  ],
+  "46": [
+   "Et qu'il ne dirait rien, bah c'est",
+   "And he says nothing, well, it's"
+  ],
+  "47": [
+   "vrai.",
+   "true."
+  ],
+  "54": [
+   "Voiture, voiture,",
+   "Car, car,"
+  ],
+  "55": [
+   "camion. Voilà !",
+   "truck. There you go!"
+  ],
+  "56": [
+   "Il ne pense à rien.",
+   "He's thinking about nothing."
+  ],
+  "57": [
+   "Non, c'est pas vrai, c'est pas vrai, je",
+   "No, that's not true, that's not true, I'm"
+  ],
+  "58": [
+   "suis de mauvaise foi.",
+   "being unfair."
+  ],
+  "59": [
+   "Y'a bien un moment où, messieurs, vous",
+   "There is one moment, gentlemen, when you"
+  ],
+  "60": [
+   "pensez à quelque chose.",
+   "think about something."
+  ],
+  "61": [
+   "Quand vous êtes en voiture, c'est quand",
+   "When you're driving, it's when"
+  ],
+  "62": [
+   "quelqu'un vous fait une queue de poisson.",
+   "someone cuts you off."
+  ],
+  "63": [
+   "Alors là... je sais pas ce qui se passe.",
+   "Then... I don't know what happens."
+  ],
+  "64": [
+   "Vous pétez les plombs, vous donnez tout ce",
+   "You snap, you give everything you've"
+  ],
+  "65": [
+   "que vous avez pour rattraper le",
+   "got to catch up with the"
+  ],
+  "66": [
+   "malotru. « Chérie, on doit mourir, on",
+   "jerk. \"Babe, we have to die, we"
+  ],
+  "67": [
+   "doit mourir ! »",
+   "have to die!\""
+  ],
+  "68": [
+   "Mais faut que je le punisse !",
+   "But I have to punish him!"
+  ],
+  "69": [
+   "Vous donnez tout ce que vous avez pour",
+   "You give everything you've got to"
+  ],
+  "70": [
+   "redépasser l'individu.",
+   "overtake the guy again."
+  ],
+  "71": [
+   "Oulala,",
+   "Oh la la,"
+  ],
+  "72": [
+   "vengeance extrême : le regarder méchant",
+   "extreme revenge: glaring at him"
+  ],
+  "73": [
+   "!",
+   "!"
+  ],
+  "74": [
+   "Oulala !",
+   "Oh la la!"
+  ],
+  "75": [
+   "Les sourcils en vrille !",
+   "Eyebrows all twisted!"
+  ]
+ },
+ "effects": []
+}

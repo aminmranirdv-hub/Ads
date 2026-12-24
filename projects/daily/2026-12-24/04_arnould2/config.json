@@ -1,0 +1,139 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   136,
+   165
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "« Peux-tu sortir la poubelle ? » 😂",
+ "highlight_words": [
+  "poubelle",
+  "fille",
+  "force"
+ ],
+ "cues": {
+  "136": [
+   "Mais moi la première, je ne sais pas",
+   "But me, first of all, I don't know how to"
+  ],
+  "137": [
+   "recevoir un compliment.",
+   "take a compliment."
+  ],
+  "138": [
+   "La dernière fois, un mec m'a fait un",
+   "Last time, a guy gave me a"
+  ],
+  "139": [
+   "compliment. J'avais pas l'habitude.",
+   "compliment. I wasn't used to it."
+  ],
+  "140": [
+   "J'ai pété les plombs.",
+   "I lost it."
+  ],
+  "141": [
+   "Mais franchement,",
+   "But honestly,"
+  ],
+  "142": [
+   "merci, quoi.",
+   "thank you, really."
+  ],
+  "143": [
+   "Je suis pas mal carencée.",
+   "I'm pretty starved for it."
+  ],
+  "144": [
+   "La reconnaissance.",
+   "Recognition."
+  ],
+  "145": [
+   "Mais malgré toutes les difficultés, moi,",
+   "But despite all the difficulties,"
+  ],
+  "146": [
+   "je préfère être une fille.",
+   "I prefer being a girl."
+  ],
+  "147": [
+   "Parce que nous, les filles,",
+   "Because us girls,"
+  ],
+  "148": [
+   "on peut faire",
+   "we can make people"
+  ],
+  "149": [
+   "croire qu'on n'a",
+   "believe we have"
+  ],
+  "150": [
+   "pas de force.",
+   "no strength."
+  ],
+  "151": [
+   "Mon chéri, toi qui es si fort,",
+   "Babe, you who are so strong,"
+  ],
+  "152": [
+   "et moi, qui suis si faible, est-ce que tu",
+   "and me, so weak, could you"
+  ],
+  "153": [
+   "peux, s'il te plaît ?",
+   "please?"
+  ],
+  "154": [
+   "J'arriverai jamais toute seule, est-ce que",
+   "I'll never manage on my own, could"
+  ],
+  "155": [
+   "tu peux sortir la poubelle ?",
+   "you take out the trash?"
+  ],
+  "156": [
+   "Merci, mon amour, mon héros,",
+   "Thank you, my love, my hero,"
+  ],
+  "157": [
+   "mon roi.",
+   "my king."
+  ],
+  "158": [
+   "Des années qu'on vous arnaque, on a de la",
+   "We've been scamming you for years, we have"
+  ],
+  "159": [
+   "force, ça ne veut rien dire.",
+   "strength, it means nothing."
+  ],
+  "160": [
+   "Et d'ailleurs, sa stratégie de faire",
+   "And besides, that strategy of making"
+  ],
+  "161": [
+   "croire qu'on est des petites choses",
+   "you think we're delicate little things"
+  ],
+  "162": [
+   "fragiles, elle marche hyper bien.",
+   "works really well."
+  ],
+  "163": [
+   "T'as déjà vu un mec qu'on réveille le",
+   "Ever seen a guy being woken up in the"
+  ],
+  "164": [
+   "matin ? Il est trop content d'être",
+   "morning? He's so happy to be"
+  ],
+  "165": [
+   "un garçon, là.",
+   "a boy."
+  ]
+ },
+ "effects": []
+}

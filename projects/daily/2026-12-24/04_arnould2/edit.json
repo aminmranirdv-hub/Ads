@@ -1,0 +1,82 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.3,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-24_04_arnould_poubelle",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Élodie Arnould - Presque femme (Montreux Comedy 2021)",
+    "url": "https://www.youtube.com/watch?v=91Tl2QlMUdY",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "poubelle",
+    "fille",
+    "force"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "mon héros, sors la poubelle 😂 #elodiearnould #humour #standup #drole #pourtoi"
+  },
+  "context_note": "Élodie Arnould, Montreux Comedy",
+  "segments": [
+    {
+      "in": 376.01,
+      "out": 383.58
+    },
+    {
+      "in": 385.54,
+      "out": 389.8
+    },
+    {
+      "in": 392.29,
+      "out": 394.69
+    },
+    {
+      "in": 396.89,
+      "out": 399.55
+    },
+    {
+      "in": 400.01,
+      "out": 427.05
+    },
+    {
+      "in": 428.7,
+      "out": 434.3
+    },
+    {
+      "in": 444.72,
+      "out": 459.85
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "« Peux-tu sortir la poubelle ? » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

@@ -126,3 +126,5 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-23 rejete: Kev+Gad+Jamel E8fX_PqBS74 (79 s, physique/3 personnes, mauvaise transcription). Introuvables/prives: v467A_HgR40, vvjO3J5WFpE, 1-uUSBP8wKA. Non essayes: Bentalha Nouveau Monde (playlist PL53A0Yp9-FzMn6GggH-TaAtmmSPDyNawC), Gad yCHnmtm4px0.
 2026-12-23 YouTube (Waly only): BMW post 44dafbf8 -> YT 12:00Z; Macron ec0dbb48 -> YT 14:30Z; fleministe cdf81a11 -> YT 20:00Z. Quota 3/3 used; reset 2026-12-24T08:00Z. IG toujours deconnecte (lien expire 3x).
 2026-12-24 imports Waly Xc9G4XQXBOY (Petit doigt de pied/Complot des commodes, 1080p 485s) + sv2dHMgRXCw (Canicule, 1080p 565s): transcription en cours. Etat 12-23: cdf81a11 TikTok+FB+YT OK, BMW YT OK, Macron YT OK.
+2026-12-24 REJETES: Xc9G4XQXBOY + sv2dHMgRXCw (Waly 'L'instant Vanne': sous-titres/logos/bandeaux incrustes + plans public, inutilisable).
+2026-12-24 import Elodie Arnould 'Presque femme' 91Tl2QlMUdY (Montreux 2021, 1080p 580s): clip 03 cues 43-75 (mec qui pense a rien/voiture), clip 04 cues 136-165 (compliment/poubelle). Evites: debut (pedophiles), cues 167+ (sexuel). mmsPTj0CQss introuvable.

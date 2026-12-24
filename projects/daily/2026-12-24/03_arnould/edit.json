@@ -1,0 +1,82 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.3,
+      "x1": 0.8,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-24_03_arnould_rien",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Élodie Arnould - Presque femme (Montreux Comedy 2021)",
+    "url": "https://www.youtube.com/watch?v=91Tl2QlMUdY",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "rien",
+    "voiture",
+    "camion"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "à quoi tu penses ? rien 😂 #elodiearnould #humour #standup #drole #fyp"
+  },
+  "context_note": "Élodie Arnould, Montreux Comedy",
+  "segments": [
+    {
+      "in": 104.3,
+      "out": 108.09
+    },
+    {
+      "in": 110.81,
+      "out": 117.44
+    },
+    {
+      "in": 126.72,
+      "out": 136.02
+    },
+    {
+      "in": 142.49,
+      "out": 144.73
+    },
+    {
+      "in": 146.2,
+      "out": 159.3
+    },
+    {
+      "in": 160.3,
+      "out": 182.96
+    },
+    {
+      "in": 183.72,
+      "out": 190.13
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "« Chéri, à quoi tu penses ? » — « Rien. » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
