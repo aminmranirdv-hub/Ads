@@ -33,14 +33,14 @@
    "explain": "Abraham Lincoln led during the Civil War."
   },
   {
-   "q": "The Magna Carta was signed in which country?",
+   "q": "The Great Wall was built mainly to protect which country?",
    "options": [
-    "France",
-    "England",
-    "Spain"
+    "Japan",
+    "China",
+    "Mongolia"
    ],
    "answer": 1,
-   "explain": "Signed by King John in 1215."
+   "explain": "Built over centuries against northern raids."
   },
   {
    "q": "Who made the first powered airplane flight in 1903?",
