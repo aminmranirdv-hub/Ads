@@ -1,74 +1,74 @@
 {
-  "language": "fr",
-  "rights": {
-    "status": "user_assumed",
-    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.16,
+   "x1": 0.88,
+   "y0": 0.0,
+   "y1": 1.0
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-24_05_villa_note",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Tom Villa - Carte de con (Montreux Comedy)",
+  "url": "https://www.youtube.com/watch?v=nJGFWapgOhg",
+  "channel": "Montreux Comedy"
+ },
+ "highlight_words": [
+  "note",
+  "famille",
+  "deux"
+ ],
+ "publishing": {
+  "hooks": [],
+  "youtube_title": "",
+  "caption": "on note tout… même la famille 😂 #tomvilla #humour #standup #drole #fyp"
+ },
+ "context_note": "Tom Villa, Montreux Comedy",
+ "segments": [
+  {
+   "in": 37.04,
+   "out": 45.08
   },
-  "framing": {
-    "mode": "blur_fill",
-    "raise_px": 0,
-    "pre_crop": {
-      "x0": 0.0,
-      "x1": 1.0,
-      "y0": 0.0,
-      "y1": 1.0
-    }
+  {
+   "in": 55.72,
+   "out": 69.4
   },
-  "subtitles_timing": "source",
-  "id": "2026-12-24_05_villa_note",
-  "comedian": "Waly Dia",
-  "source": {
-    "file": "source.mp4",
-    "title": "Tom Villa - Carte de con (Montreux Comedy)",
-    "url": "https://www.youtube.com/watch?v=nJGFWapgOhg",
-    "channel": "Montreux Comedy"
+  {
+   "in": 72.4,
+   "out": 96.13
   },
-  "highlight_words": [
-    "note",
-    "famille",
-    "deux"
-  ],
-  "publishing": {
-    "hooks": [],
-    "youtube_title": "",
-    "caption": "on note tout… même la famille 😂 #tomvilla #humour #standup #drole #fyp"
+  {
+   "in": 115.4,
+   "out": 122.75
   },
-  "context_note": "Tom Villa, Montreux Comedy",
-  "segments": [
-    {
-      "in": 37.04,
-      "out": 45.08
-    },
-    {
-      "in": 55.72,
-      "out": 69.4
-    },
-    {
-      "in": 72.4,
-      "out": 96.13
-    },
-    {
-      "in": 115.4,
-      "out": 122.75
-    },
-    {
-      "in": 123.36,
-      "out": 138.29
-    }
-  ],
-  "subtitles": "subs.fixed.srt",
-  "translation": {
-    "file": "subs.en.srt",
-    "language": "en"
-  },
-  "zooms": [],
-  "sfx": [],
-  "overlays": [],
-  "editorial_captions": [
-    {
-      "text": "On note tout… même la famille 😂",
-      "start": 0.0,
-      "end": 3.2
-    }
-  ]
+  {
+   "in": 123.36,
+   "out": 138.29
+  }
+ ],
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "zooms": [],
+ "sfx": [],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "On note tout… même la famille 😂",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
 }
