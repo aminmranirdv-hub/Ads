@@ -128,3 +128,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-24 imports Waly Xc9G4XQXBOY (Petit doigt de pied/Complot des commodes, 1080p 485s) + sv2dHMgRXCw (Canicule, 1080p 565s): transcription en cours. Etat 12-23: cdf81a11 TikTok+FB+YT OK, BMW YT OK, Macron YT OK.
 2026-12-24 REJETES: Xc9G4XQXBOY + sv2dHMgRXCw (Waly 'L'instant Vanne': sous-titres/logos/bandeaux incrustes + plans public, inutilisable).
 2026-12-24 import Elodie Arnould 'Presque femme' 91Tl2QlMUdY (Montreux 2021, 1080p 580s): clip 03 cues 43-75 (mec qui pense a rien/voiture), clip 04 cues 136-165 (compliment/poubelle). Evites: debut (pedophiles), cues 167+ (sexuel). mmsPTj0CQss introuvable.
+2026-12-24 imports Tom Villa Montreux: nJGFWapgOhg (Carte de con, 1080p 498s), rbkvhLrtl3E (Candidats TV realite, 1080p 430s). Rejete: Manu Payet 4btzVnrTghU (480p).
