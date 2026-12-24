@@ -125,3 +125,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-23 Waly bkwvC_EJkAU cues 2-8,11-22,50-59,68-83 PUBLISHED TikTok+FB 20:00Z (pre_crop y1 0.84 hides yellow Montreux banner). Reste: religion/racisme/homophobie/GHB = evites; tigre deja publie 11-30.
 2026-12-23 rejete: Kev+Gad+Jamel E8fX_PqBS74 (79 s, physique/3 personnes, mauvaise transcription). Introuvables/prives: v467A_HgR40, vvjO3J5WFpE, 1-uUSBP8wKA. Non essayes: Bentalha Nouveau Monde (playlist PL53A0Yp9-FzMn6GggH-TaAtmmSPDyNawC), Gad yCHnmtm4px0.
 2026-12-23 YouTube (Waly only): BMW post 44dafbf8 -> YT 12:00Z; Macron ec0dbb48 -> YT 14:30Z; fleministe cdf81a11 -> YT 20:00Z. Quota 3/3 used; reset 2026-12-24T08:00Z. IG toujours deconnecte (lien expire 3x).
+2026-12-24 imports Waly Xc9G4XQXBOY (Petit doigt de pied/Complot des commodes, 1080p 485s) + sv2dHMgRXCw (Canicule, 1080p 565s): transcription en cours. Etat 12-23: cdf81a11 TikTok+FB+YT OK, BMW YT OK, Macron YT OK.
