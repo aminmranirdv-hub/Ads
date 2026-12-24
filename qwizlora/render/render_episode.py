@@ -273,14 +273,10 @@ def sonic_logo():
     c = chime(); st = int(.6 * SR); s[st:st + len(c)] += c[:len(s) - st]
     return s
 
-# music bed: 124 BPM bass + hat pattern
-beat = 60 / 124
-bass_notes = [55, 55, 65.41, 49]
-for b in range(int(END / beat)):
-    tb = b * beat; bar = (b // 4) % 4
-    add(tone(bass_notes[bar], beat * .9, 5, "square") * .25, tb)
-    add(tone(bass_notes[bar] * 4, beat * .5, 9) * .08, tb + beat / 2)
-    add(np.random.default_rng(b).standard_normal(int(.03 * SR)) * np.exp(-np.arange(int(.03 * SR)) / 200) * .08, tb + beat / 2)
+# music bed: soft quiet chord pad
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from softbed import softbed
+_b = softbed(END, SR); mix[:len(_b)] += _b[:len(mix)]
 music_mask = np.ones_like(mix)
 for (_, _, _, _, cd, st) in LEVELS:  # duck music in countdowns
     a, b = int((st + READ) * SR), int((st + READ + cd) * SR); music_mask[a:b] = .4

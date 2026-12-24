@@ -176,9 +176,9 @@ if __name__ == "__main__":
         return (np.sign(w) * .4 if sq else w) * np.exp(-decay * tt)
     chime = sum(tone(f, 1.2, 3) for f in (1046.5, 1318.5, 1568, 2093)) * .25
     rng = np.random.default_rng(1); wh = np.convolve(rng.standard_normal(int(.5 * SR)), np.ones(40) / 40, "same") * np.linspace(0, 1, int(.5 * SR)) ** 2 * .5
-    beat = 60 / 118; notes = [55, 55, 65.41, 49]; bed = np.zeros_like(mix)
-    for b in range(int(END / beat)):
-        s = int(b * beat * SR); sig = tone(notes[(b // 4) % 4], beat * .9, 5, True) * .18; bed[s:s + len(sig)] += sig[:len(bed) - s]
+    import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from softbed import softbed
+    bed = softbed(END, SR)[:len(mix)]
     for (st, en, kind, data) in segs:
         if kind == "q": bed[int((st + READ) * SR):int((st + READ + CD) * SR)] *= .35
     mix += bed
