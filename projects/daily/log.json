@@ -1417,5 +1417,25 @@
   ],
   "uploadId": "d2fe03d3-b205-4acd-8bcd-1363aaffd333",
   "note": "YouTube draft pub 8feb8347-b7d6-46d8-b38f-4a85bd81fe01 pending"
+ },
+ {
+  "date": "2026-12-24",
+  "project": "03_arnould_rien",
+  "postId": "153a616a-1ccb-4012-ba3a-b246c7605ff8",
+  "publishAt": "2026-12-24T12:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "project": "04_arnould_poubelle",
+  "postId": "57b72c52-8748-4b49-8430-0e546cb99bf0",
+  "publishAt": "2026-12-24T14:30:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]
