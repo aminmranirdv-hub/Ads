@@ -1,0 +1,85 @@
+{
+ "id": "008",
+ "title": "Only History Buffs Reach Level 8 🏛️ History Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which ship sank on its first voyage in 1912?",
+   "options": [
+    "Titanic",
+    "Lusitania",
+    "Mayflower"
+   ],
+   "answer": 0,
+   "explain": "It hit an iceberg in the North Atlantic."
+  },
+  {
+   "q": "Which ancient wonder is still standing today?",
+   "options": [
+    "Lighthouse of Alexandria",
+    "Great Pyramid",
+    "Hanging Gardens"
+   ],
+   "answer": 1,
+   "explain": "The only one of the 7 ancient wonders left."
+  },
+  {
+   "q": "Who was the 16th U.S. President?",
+   "options": [
+    "Lincoln",
+    "Jefferson",
+    "Grant"
+   ],
+   "answer": 0,
+   "explain": "Abraham Lincoln led during the Civil War."
+  },
+  {
+   "q": "Which empire built the Colosseum?",
+   "options": [
+    "Greek",
+    "Roman",
+    "Ottoman"
+   ],
+   "answer": 1,
+   "explain": "It opened in Rome around 80 AD."
+  },
+  {
+   "q": "Who made the first powered airplane flight in 1903?",
+   "options": [
+    "Wright brothers",
+    "Edison",
+    "Ford"
+   ],
+   "answer": 0,
+   "explain": "At Kitty Hawk, North Carolina."
+  },
+  {
+   "q": "TRUE or FALSE: Cleopatra lived closer in time to the Moon landing than to the Great Pyramid.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "The pyramid was ~2,500 years old in her time."
+  },
+  {
+   "q": "Who invented the printing press around 1440?",
+   "options": [
+    "Gutenberg",
+    "Galileo",
+    "Newton"
+   ],
+   "answer": 0,
+   "explain": "Johannes Gutenberg, in Germany."
+  },
+  {
+   "q": "Napoleon was famously exiled to which island at the end?",
+   "options": [
+    "Elba",
+    "Saint Helena",
+    "Corsica"
+   ],
+   "answer": 1,
+   "explain": "He died on Saint Helena in 1821."
+  }
+ ]
+}
