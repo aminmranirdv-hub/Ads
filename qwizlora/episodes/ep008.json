@@ -33,14 +33,14 @@
    "explain": "Abraham Lincoln led during the Civil War."
   },
   {
-   "q": "Which empire built the Colosseum?",
+   "q": "The Magna Carta was signed in which country?",
    "options": [
-    "Greek",
-    "Roman",
-    "Ottoman"
+    "France",
+    "England",
+    "Spain"
    ],
    "answer": 1,
-   "explain": "It opened in Rome around 80 AD."
+   "explain": "Signed by King John in 1215."
   },
   {
    "q": "Who made the first powered airplane flight in 1903?",
