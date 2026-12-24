@@ -1,0 +1,13 @@
+{
+ "id": "C009",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "Which bird is a symbol of the USA?",
+ "options": [
+  "Bald eagle",
+  "Turkey",
+  "Robin"
+ ],
+ "answer": 0,
+ "explain": "The bald eagle has been the national bird since 1782."
+}

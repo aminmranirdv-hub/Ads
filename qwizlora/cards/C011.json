@@ -1,0 +1,13 @@
+{
+ "id": "C011",
+ "kind": "QUIZ",
+ "category": "Space",
+ "q": "Which planet is famous for its bright rings?",
+ "options": [
+  "Mars",
+  "Saturn",
+  "Venus"
+ ],
+ "answer": 1,
+ "explain": "Saturn's rings are mostly ice and rock."
+}

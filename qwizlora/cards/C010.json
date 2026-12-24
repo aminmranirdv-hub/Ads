@@ -1,0 +1,12 @@
+{
+ "id": "C010",
+ "kind": "TRUE OR FALSE",
+ "category": "Animals",
+ "q": "A giraffe's tongue can be bluish-black.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "Dark color may protect it from sunburn."
+}

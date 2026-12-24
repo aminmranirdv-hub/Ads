@@ -1,0 +1,13 @@
+{
+ "id": "C012",
+ "kind": "QUIZ",
+ "category": "History",
+ "q": "Who painted the Mona Lisa?",
+ "options": [
+  "Van Gogh",
+  "Picasso",
+  "Da Vinci"
+ ],
+ "answer": 2,
+ "explain": "Leonardo painted it in the early 1500s."
+}
