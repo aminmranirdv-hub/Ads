@@ -1,0 +1,215 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   26,
+   52
+  ],
+  [
+   54,
+   60
+  ],
+  [
+   69,
+   81
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "« Vas-y, fais-nous une blague » 😂",
+ "highlight_words": [
+  "blague",
+  "maçon",
+  "Intervilles"
+ ],
+ "cues": {
+  "26": [
+   "C'est génial, il y a juste un",
+   "It's great, there's just one"
+  ],
+  "27": [
+   "petit détail qui est un peu pénible, je",
+   "little detail that's a bit annoying, I"
+  ],
+  "28": [
+   "vous le dis, c'est quand tu es dans une",
+   "tell you, it's when you're at a"
+  ],
+  "29": [
+   "soirée, il y a des gens que tu connais",
+   "party, there are people you don't"
+  ],
+  "30": [
+   "pas, tu te présentes, tu dis ce",
+   "know, you introduce yourself, you say"
+  ],
+  "31": [
+   "que tu fais dans la vie.",
+   "what you do for a living."
+  ],
+  "32": [
+   "Et moi, je dis que je suis humoriste,",
+   "And I say I'm a comedian,"
+  ],
+  "33": [
+   "et là, il y a toujours un",
+   "and there's always a"
+  ],
+  "34": [
+   "mec qui vient me voir et qui pense",
+   "guy who comes up to me and thinks"
+  ],
+  "35": [
+   "avoir eu l'idée du siècle, et qui me fait,",
+   "he's had the idea of the century, and says,"
+  ],
+  "36": [
+   "« Ah, tu es humoriste ?",
+   "\"Oh, you're a comedian?"
+  ],
+  "37": [
+   "Vas-y, fais-nous une blague. »",
+   "Go on, tell us a joke.\""
+  ],
+  "38": [
+   "« Allez, une petite pour déconner, sois pas",
+   "\"Come on, a little one for fun, don't be"
+  ],
+  "39": [
+   "salaud. » Tu sais, on est d'accord, ça",
+   "a jerk.\" You know, we agree, that"
+  ],
+  "40": [
+   "n'arrivera jamais, dans une soirée, de",
+   "never happens, at a party, that"
+  ],
+  "41": [
+   "« T'es maçon ? »",
+   "\"You're a mason?\""
+  ],
+  "42": [
+   "« Vas-y, coule-nous une dalle de béton. »",
+   "\"Go on, pour us a concrete slab.\""
+  ],
+  "43": [
+   "« Allez, une petite pour déconner, j'",
+   "\"Come on, a little one for fun, I'd"
+  ],
+  "44": [
+   "aimerais ça. »",
+   "love that.\""
+  ],
+  "45": [
+   "Non mais c'est vrai.",
+   "No, but it's true."
+  ],
+  "46": [
+   "Ça arrivera jamais, par exemple.",
+   "It will never happen, for example."
+  ],
+  "47": [
+   "« Monsieur, qu'est-ce que vous faites dans",
+   "\"Sir, what do you do for"
+  ],
+  "48": [
+   "la vie ? »",
+   "a living?\""
+  ],
+  "49": [
+   "« Consultant. »",
+   "\"Consultant.\""
+  ],
+  "50": [
+   "Bon, ça marche pas avec tous les métiers",
+   "Well, it doesn't work with every job"
+  ],
+  "51": [
+   "non plus.",
+   "either."
+  ],
+  "52": [
+   "Il faut le savoir.",
+   "You have to know that."
+  ],
+  "54": [
+   "En tout cas, je suis ravi, tout à l'heure,",
+   "Anyway, I'm delighted, earlier,"
+  ],
+  "55": [
+   "j'étais à l'hôtel, je regardais",
+   "I was at the hotel, watching"
+  ],
+  "56": [
+   "la télé.",
+   "TV."
+  ],
+  "57": [
+   "Et c'est marrant d'ailleurs, je me suis",
+   "And funnily enough, I"
+  ],
+  "58": [
+   "fait une remarque.",
+   "noticed something."
+  ],
+  "59": [
+   "Vous n'avez pas de télé-réalité, vous, en",
+   "You don't have reality TV, over"
+  ],
+  "60": [
+   "Suisse.",
+   "in Switzerland."
+  ],
+  "69": [
+   "Et donc... Non, c'est marrant parce que",
+   "And so... It's funny because"
+  ],
+  "70": [
+   "nous, en France, les gens pensent que les",
+   "in France, people think that the"
+  ],
+  "71": [
+   "candidats de la télé-réalité, c'est des",
+   "reality-TV contestants are"
+  ],
+  "72": [
+   "débiles.",
+   "idiots."
+  ],
+  "73": [
+   "Et moi, je ne pense pas.",
+   "And I don't think so."
+  ],
+  "74": [
+   "C'est quand même sympa de partir au Mexique,",
+   "It's still nice to go to Mexico,"
+  ],
+  "75": [
+   "se faire bronzer autour d'une piscine,",
+   "get a tan by a pool,"
+  ],
+  "76": [
+   "et en plus on les paye pour ça.",
+   "and on top of that they pay you."
+  ],
+  "77": [
+   "Il y a des trucs plus cons dans la vie",
+   "There are dumber things in life,"
+  ],
+  "78": [
+   "quand même. Il y a des mecs qui",
+   "really. There are guys who"
+  ],
+  "79": [
+   "se font courser par une vachette à",
+   "get chased by a little cow at"
+  ],
+  "80": [
+   "Intervilles pour peindre un rond.",
+   "Intervilles to paint a circle."
+  ],
+  "81": [
+   "Pour représenter leur ville.",
+   "To represent their town."
+  ]
+ },
+ "effects": []
+}

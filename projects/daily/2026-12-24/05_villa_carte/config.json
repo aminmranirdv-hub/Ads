@@ -1,0 +1,199 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   20,
+   24
+  ],
+  [
+   32,
+   41
+  ],
+  [
+   45,
+   58
+  ],
+  [
+   69,
+   80
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "On note tout… même la famille 😂",
+ "highlight_words": [
+  "note",
+  "famille",
+  "deux"
+ ],
+ "cues": {
+  "32": [
+   "C'est pour ça, on est dans une société où",
+   "That's why we live in a society where"
+  ],
+  "33": [
+   "on se juge énormément.",
+   "we judge each other enormously."
+  ],
+  "34": [
+   "Pire, maintenant, on se note.",
+   "Worse, now we rate each other."
+  ],
+  "35": [
+   "On se note tous.",
+   "We all rate each other."
+  ],
+  "36": [
+   "Là, vous allez sortir du spectacle, vous",
+   "You'll leave the show, you'll"
+  ],
+  "37": [
+   "allez noter le spectacle.",
+   "rate the show."
+  ],
+  "38": [
+   "Vous prenez un petit resto, vous allez",
+   "You go to a restaurant, you'll"
+  ],
+  "39": [
+   "noter le resto.",
+   "rate the restaurant."
+  ],
+  "40": [
+   "Vous prenez un Uber, vous allez noter le",
+   "You take an Uber, you'll rate the"
+  ],
+  "41": [
+   "chauffeur, vous mettez des étoiles,",
+   "driver, you give stars,"
+  ],
+  "20": [
+   "Donc c'est pour ça, mais c'est vrai, on se",
+   "So that's why, but it's true, we"
+  ],
+  "21": [
+   "juge tous. On est dans une société, on se",
+   "all judge each other. We live in a society, we"
+  ],
+  "22": [
+   "juge énormément, c'est fou.",
+   "judge a lot, it's crazy."
+  ],
+  "23": [
+   "Après, moi, je suis comme",
+   "Anyway, I'm like"
+  ],
+  "24": [
+   "vous, je juge les gens aussi.",
+   "you, I judge people too."
+  ],
+  "45": [
+   "Oui, maintenant il y a des sites de",
+   "Yes, now there are dating sites"
+  ],
+  "46": [
+   "rencontres où tu peux laisser des",
+   "where you can leave"
+  ],
+  "47": [
+   "commentaires sous les profils.",
+   "comments under profiles."
+  ],
+  "48": [
+   "Alors je ne peux pas citer le nom du site",
+   "I can't name the site"
+  ],
+  "49": [
+   "parce que c'est un site où on adopte des",
+   "because it's a site where you adopt"
+  ],
+  "50": [
+   "mecs, bref, et...",
+   "guys, anyway, and..."
+  ],
+  "51": [
+   "Mais,",
+   "But,"
+  ],
+  "52": [
+   "j'ai vu, c'est fou, qu'est-ce que...",
+   "I saw, it's crazy, what..."
+  ],
+  "53": [
+   "Enfin, si t'es une fille, tu",
+   "I mean, if you're a girl, you"
+  ],
+  "54": [
+   "laisses un commentaire sous le profil du",
+   "leave a comment under the guy's"
+  ],
+  "55": [
+   "gars, tu vois.",
+   "profile, you see."
+  ],
+  "56": [
+   "« Rémi, très sympa,",
+   "\"Rémi, very nice,"
+  ],
+  "57": [
+   "poutres apparentes, très belle",
+   "exposed beams, very nice"
+  ],
+  "58": [
+   "cheminée. » Non mais c'est fou.",
+   "fireplace.\" I mean, it's crazy."
+  ],
+  "59": [
+   "On note tout, on note tout.",
+   "We rate everything, everything."
+  ],
+  "69": [
+   "Non mais je te jure, on note tout, on note",
+   "I swear, we rate everything,"
+  ],
+  "70": [
+   "tout. Il y a un truc qu'on note pas, et à",
+   "everything. There's one thing we don't rate, and"
+  ],
+  "71": [
+   "la limite, on devrait le noter : c'est la",
+   "we really should: it's"
+  ],
+  "72": [
+   "famille.",
+   "family."
+  ],
+  "73": [
+   "Ah bah si, il n'y a pas de raisons",
+   "Well yes, there's no reason"
+  ],
+  "74": [
+   "que... Bah si, tu sais, il y a les fêtes",
+   "why not... You know, there are the"
+  ],
+  "75": [
+   "de famille, les repas, les anniversaires,",
+   "family parties, meals, birthdays,"
+  ],
+  "76": [
+   "Noël, on se fait des cadeaux, là on",
+   "Christmas, we give gifts, then we"
+  ],
+  "77": [
+   "pourrait se noter, tu vois.",
+   "could rate each other, you see."
+  ],
+  "78": [
+   "Ah merci, tant que tu m'as offert, c'est",
+   "Oh thanks, what you gave me, it's"
+  ],
+  "79": [
+   "gentil.",
+   "kind."
+  ],
+  "80": [
+   "Je vais te mettre deux.",
+   "I'll give you a two."
+  ]
+ },
+ "effects": []
+}

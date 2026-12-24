@@ -1,0 +1,82 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-24_06_villa_blague",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Tom Villa - Les candidats de TV réalité (Montreux Comedy)",
+    "url": "https://www.youtube.com/watch?v=rbkvhLrtl3E",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "blague",
+    "maçon",
+    "Intervilles"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "vas-y, fais-nous une blague 😂 #tomvilla #humour #standup #drole #pourtoi"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 47.73,
+      "out": 75.06
+    },
+    {
+      "in": 76.37,
+      "out": 79.41
+    },
+    {
+      "in": 79.65,
+      "out": 94.22
+    },
+    {
+      "in": 94.64,
+      "out": 103.46
+    },
+    {
+      "in": 112.86,
+      "out": 120.43
+    },
+    {
+      "in": 122.17,
+      "out": 134.11
+    },
+    {
+      "in": 135.15,
+      "out": 138.45
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "« Vas-y, fais-nous une blague » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
