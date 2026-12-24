@@ -17,12 +17,13 @@ def F(w, s): return ImageFont.truetype(FD + f"Inter-{w}.otf", max(8, int(s)))
 
 # ---------------- episode data ----------------
 EP = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else json.load(open(__file__.rsplit("/", 2)[0] + "/episodes/ep001.json"))
-_CD = [4, 4, 4, 5, 5, 5, 6, 6]; _ST = [8, 16, 24, 32, 41, 50, 59, 69]
+NL = len(EP["levels"])
+if NL == 8:  # classic format (EP001-EP008)
+    _CD = [4, 4, 4, 5, 5, 5, 6, 6]; _ST = [8, 16, 24, 32, 41, 50, 59, 69]; READ = 2.0; END = 84.0; CTA = 79.0; FAST = False
+else:  # fast format: no intro, question on screen from frame 1, 3 s countdown, ~35 s
+    READ = 1.5; _CD = [3] * NL; SLOT = READ + 3 + 1.9
+    _ST = [round(i * SLOT, 2) for i in range(NL)]; CTA = NL * SLOT; END = CTA + 3.5; FAST = True
 LEVELS = [(L["q"], L["options"], L["answer"], L["explain"], _CD[i], _ST[i]) for i, L in enumerate(EP["levels"])]
-assert len(LEVELS) == 8
-READ = 2.0
-END = 84.0
-CTA = 79.0
 
 # ---------------- helpers ----------------
 def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
@@ -114,7 +115,7 @@ def badge(img, text, color=GOLD):
 def score(img, n):
     d = ImageDraw.Draw(img, "RGBA"); f = F("Bold", 36)
     d.rounded_rectangle([70, 1520, 360, 1590], 35, fill=(5, 10, 28, 200), outline=GOLD + (180,), width=2)
-    d.text((100, 1535), f"LEVEL {n}/8", font=f, fill=CHAMP)
+    d.text((100, 1535), f"LEVEL {n}/{NL}", font=f, fill=CHAMP)
 
 def option(img, y, letter, text, state, appear):
     # state: idle, wrong, right
@@ -148,7 +149,7 @@ def frame(t):
         al = int(70 + 60 * math.sin(t * 1.3 + px))
         d.ellipse([px - pr, yy - pr, px + pr, yy + pr], fill=GOLD + (max(0, al),))
 
-    if t < 3.0:  # HOOK
+    if not FAST and t < 3.0:  # HOOK
         k = t
         ring(img, W / 2, 760, 330, ease(min(1, k / 0.6)) * (1 - max(0, k - 2.4) / 0.6 * 0), GOLD, 22)
         f1, f2 = F("Black", 150), F("Black", 76)
@@ -165,7 +166,7 @@ def frame(t):
             ctext(d, 1430, "Where will YOU stop?", F("Bold", 64), CHAMP)
         return img
 
-    if t < 8.0:  # INTRO
+    if not FAST and t < 8.0:  # INTRO
         k = t - 3
         logo_center(img, 620, 2.0 * overshoot(min(1, k / .5)) if k < .5 else 2.0)
         ctext(d, 820, "THINK. PLAY. PROVE IT.", F("ExtraBold", 54), WHITE)
@@ -184,26 +185,29 @@ def frame(t):
         nxt = LEVELS[i + 1][5] if i + 1 < len(LEVELS) else CTA
         k = t - st; reveal = READ + cd
         logo(img, 70, 205, 0.8, 200)
-        final = i == 7
-        badge(img, "FINAL LEVEL" if final else f"LEVEL {i+1:02d}", RED if i == 4 else GOLD)
-        if i == 4 and k < 1.5:
+        final = i == NL - 1
+        badge(img, "FINAL LEVEL" if final else f"LEVEL {i+1:02d}", RED if (i == 4 and not FAST) else GOLD)
+        if FAST and i == 0 and k < 4.5:
+            ctext(d, 290, f"Can you get {NL}/{NL}?", F("Black", 58), CHAMP)
+        if i == 4 and not FAST and k < 1.5:
             ctext(d, 290, "⚠ CRASH ZONE" if False else "CRASH ZONE", F("Black", 46), RED)
         if final and k < READ:
             ctext(d, 290, "This one surprises everyone.", F("Bold", 44), CHAMP)
         # question card
-        ca = ease(k / .3)
+        ka = k + (1.5 if FAST and i == 0 else 0)  # first frame already shows the full question
+        ca = ease(ka / .3)
         card(img, 360, 700, ca)
         qf = F("ExtraBold", 62)
         lines = wrap(d, q, qf, 860)
         yq = 530 - (len(lines) * 74) / 2
-        if k > .1:
+        if ka > .1:
             ctext(d, yq, q, qf, WHITE, 860)
         # options
         oy0 = 760
         for j, o in enumerate(opts):
             st8 = "idle"
             if k >= reveal: st8 = "right" if j == ci else "wrong"
-            option(img, oy0 + j * 140, "ABC"[j] if len(opts) == 3 else ["T", "F"][j], o, st8, (k - .35 - j * .12) / .3)
+            option(img, oy0 + j * 140, "ABC"[j] if len(opts) == 3 else ["T", "F"][j], o, st8, (ka - .35 - j * .12) / .3)
         # countdown ring
         ry = 1260 if len(opts) == 3 else 1140
         if READ <= k < reveal:
@@ -232,8 +236,8 @@ def frame(t):
     k = t - CTA
     ctext(d, 520, "WHAT LEVEL", F("Black", 110), WHITE)
     ctext(d, 650, "DID YOU REACH?", F("Black", 96), WHITE)
-    n = min(8, int(k / .25))
-    ring(img, W / 2, 1000, 150, n / 8, GOLD, 20, f"{n}/8", F("Black", 90))
+    n = min(NL, int(k / .25))
+    ring(img, W / 2, 1000, 150, n / NL, GOLD, 20, f"{n}/{NL}", F("Black", 90))
     if k > 1.2:
         ctext(d, 1220, "Comment your score 👇".replace(" 👇", " below"), F("Bold", 60), CHAMP)
     if k > 2.0:
@@ -255,7 +259,9 @@ ff.stdin.close(); ff.wait()
 SR = 48000
 mix = np.zeros(int(END * SR) + SR)
 def add(sig, at, gain=1.0):
-    s = int(at * SR); mix[s:s + len(sig)] += sig[:len(mix) - s] * gain
+    s = int(at * SR)
+    if s < 0: sig = sig[-s:]; s = 0
+    mix[s:s + len(sig)] += sig[:len(mix) - s] * gain
 def tone(f, dur, decay=6, kind="sine"):
     tt = np.arange(int(dur * SR)) / SR
     w = np.sin(2 * np.pi * f * tt) if kind == "sine" else np.sign(np.sin(2 * np.pi * f * tt)) * .4
@@ -283,16 +289,16 @@ for (_, _, _, _, cd, st) in LEVELS:  # duck music in countdowns
 music = mix * music_mask; mix[:] = music
 
 add(boom(), 0.15); add(whoosh(.6), 0.0, .7)
-add(sonic_logo(), 3.0)
+if not FAST: add(sonic_logo(), 3.0)
 for i, (_, _, _, _, cd, st) in enumerate(LEVELS):
     add(whoosh(.4), st - .3, .5)
-    if i == 4: add(tone(880, .25, 2, "square") * .3, st); add(tone(880, .25, 2, "square") * .3, st + .35)
+    if i == 4 and not FAST: add(tone(880, .25, 2, "square") * .3, st); add(tone(880, .25, 2, "square") * .3, st + .35)
     for s in range(cd):
         add(tick(cd - s <= 3), st + READ + s)
     rv = st + READ + cd
     add(whoosh(.5), rv - .5, .5)
-    add(chime(), rv, 1.6 if i == 7 else 1.0)
-    if i == 7: add(boom(), rv)
+    add(chime(), rv, 1.6 if i == NL - 1 else 1.0)
+    if i == NL - 1: add(boom(), rv)
 add(sonic_logo(), CTA + 2.0)
 
 mix = mix[:int(END * SR)]

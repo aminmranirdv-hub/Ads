@@ -1,0 +1,55 @@
+{
+ "id": "009",
+ "title": "Can You Get 5/5? 🧠 Animal Quiz | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many legs does an insect have?",
+   "options": [
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "All adult insects have 6 legs."
+  },
+  {
+   "q": "Which animal sleeps up to 20 hours a day?",
+   "options": [
+    "Koala",
+    "Horse",
+    "Dolphin"
+   ],
+   "answer": 0,
+   "explain": "Koalas rest to save energy from eucalyptus."
+  },
+  {
+   "q": "TRUE or FALSE: Every zebra has a unique stripe pattern.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Like fingerprints, no two are the same."
+  },
+  {
+   "q": "How many stomach chambers does a cow have?",
+   "options": [
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "Rumen, reticulum, omasum and abomasum."
+  },
+  {
+   "q": "Which animal can't jump?",
+   "options": [
+    "Elephant",
+    "Horse",
+    "Goat"
+   ],
+   "answer": 0,
+   "explain": "Adult elephants keep a foot on the ground."
+  }
+ ]
+}

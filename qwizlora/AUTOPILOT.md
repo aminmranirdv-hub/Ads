@@ -8,7 +8,7 @@ Slots (US Eastern): **8:00 AM · 12:30 PM · 7:30 PM**. A scheduled task fires ~
 - Otherwise create the next one (step 2).
 
 ## 2. Create a new episode (`episodes/epNNN.json`, next number)
-- Same JSON shape as `episodes/ep001.json`: 8 levels; options 3 (or exactly ["TRUE","FALSE"] for a true/false level); `answer` = index; `explain` ≤ 70 chars; question ≤ 60 chars.
+- Same JSON shape as `episodes/ep001.json`: **5 levels (fast format, since EP009: no intro, question on screen from frame 1, 3 s countdown, ~35 s; titles must make no unverifiable claims like "only 3% get this")**; options 3 (or exactly ["TRUE","FALSE"] for a true/false level); `answer` = index; `explain` ≤ 70 chars; question ≤ 60 chars.
 - Rotate the theme by episode number (mod 6): 0 Science & Space · 1 Geography & Countries · 2 History · 3 Animals & Nature · 4 Everyday Knowledge & Food · 5 Language, Words & Pop-culture-safe trivia (no brand logos, no living celebrities' private info).
 - Difficulty: L1–3 easy, L4–6 medium, L7 hard, L8 surprising discussion question. Exactly 1 TRUE/FALSE level (L6).
 - US-relevant first, understandable in UK/CA/AU/NZ. Family-friendly.
@@ -29,9 +29,9 @@ Verify with `curl -sI` that it returns 200 before publishing.
 - Before each write, confirm the account ID matches the table above; if it doesn't, stop and do not post.
 
 Caption templates (replace THEME / HOOK):
-- YouTube: `8 levels. Each one harder. HOOK Keep score and tell us your level in the comments! New QWIZLORA challenge 3x a day. THINK. PLAY. PROVE IT. #quiz #trivia #shorts #THEMEtag`
-- Facebook: `How far can you get? 🧠 8 levels of THEME, each harder than the last. Share your score in the comments and tag the smartest person you know! #quiz #trivia #brainteaser #qwizlora`
-- Instagram: `8 questions. One champion. 🏆 THEME edition. Keep score and comment your level 👇 Save this to challenge a friend. THINK. PLAY. PROVE IT. #quiz #trivia #triviatime #quiztime #funfacts #qwizlora`
+- YouTube: `5 questions, 3 seconds each. HOOK Comment your score! New QWIZLORA challenge every day. THINK. PLAY. PROVE IT. #quiz #trivia #shorts #THEMEtag`
+- Facebook: `How far can you get? 🧠 5 quick questions of THEME, each harder than the last. Share your score in the comments and tag the smartest person you know! #quiz #trivia #brainteaser #qwizlora`
+- Instagram: `5 questions. 3 seconds each. 🏆 THEME edition. Keep score and comment your level 👇 Save this to challenge a friend. THINK. PLAY. PROVE IT. #quiz #trivia #triviatime #quiztime #funfacts #qwizlora`
 
 ## 5. Log & report
 Append `id,slot_utc,youtube_id,facebook_id,instagram_id,status` to `publish_log.csv`, commit, push. If any platform failed, log `failed:<platform>:<short reason>` and do not retry more than once.
@@ -70,3 +70,8 @@ THINK. PLAY. PROVE IT.
 3. **Instagram** single photo: use the raw Graph container route (POST /17841441042641536/media with image_url + caption, then media_publish) — `instagram_for_business_publish_photo_s` keeps failing with "Media Not Found" (connection `0200aceb-6f8c-8e08-a12c-3eeecb5145d9`, account `17841441042641536`) with only the `_q.jpg` URL. Caption: `<QUESTION> 🤔 Comment A, B or C (or TRUE/FALSE) in the comments 👇 Follow @qwizlora for daily quizzes. THINK. PLAY. PROVE IT. #quiz #trivia #quiztime #<category> #qwizlora`
 4. **Facebook**: `facebook_pages_create_page_photo` (connection `022a1139-b5c7-82c8-b104-2dae1e2a6de9`, page `1494209243780841`) with only the `_q.jpg` URL, description: `<QUESTION> 🤔 Comment your answer below 👇 #quiz #trivia #qwizlora`
 5. Log `CNNN,slot_utc,,facebook_id,instagram_id,picture` and push.
+
+
+## Schedule change (2026-12-24, user approved)
+- YouTube: 2 Shorts a day only, at 12:30 PM and 7:30 PM ET. The 8:00 AM ET slot posts the Short to Facebook + Instagram only (not YouTube).
+- New channel hits daily upload limits (429/throttled): if refused, schedule one retry next morning and log it.
