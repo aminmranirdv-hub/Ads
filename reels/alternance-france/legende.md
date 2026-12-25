@@ -5,10 +5,10 @@
 1️⃣ La bonne alternance: labonnealternance.apprentissage.beta.gouv.fr
 2️⃣ France Travail • APEC • HelloWork • LinkedIn
 3️⃣ صيفط candidature spontanée نيشان للشركات
-4️⃣ طالب أجنبي (خارج الاتحاد الأوروبي): خاصك أكثر من عام ففرنسا باش تسيني contrat d'apprentissage، من غير إلا كنتي مسجل ف Master
-5️⃣ ملي OPCO كيصادق على العقد، المشغل ما كيحتاجش يطلب autorisation de travail
+4️⃣ طالب أجنبي؟ ملي OPCO كيصادق على contrat d'apprentissage، المشغل ما كيحتاجش يطلب autorisation de travail (الجزائريين عندهم قواعد خاصة)
 
-⚠️ هادشي على contrat d'apprentissage. الجزائريين عندهم قواعد خاصة. المصدر: service-public.gouv.fr (F2713)
+🎓 كاينة alternance ف Bachelor وف Master. إلا كنتي طالب من خارج الاتحاد الأوروبي وعاد جيتي لفرنسا: ف Bachelor غالبا خاصك تكمل عام ففرنسا قبل، وف Master تقدر تبدا من العام الأول.
+المصدر: service-public.gouv.fr (F2713)
 
 شنو أصعب حاجة لقيتيها فالبحث على alternance؟ جاوبني فالتعليقات 👇
 
