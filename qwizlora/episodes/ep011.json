@@ -1,0 +1,55 @@
+{
+ "id": "011",
+ "title": "Food Quiz 🍣 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which country is famous for inventing sushi?",
+   "options": [
+    "China",
+    "Japan",
+    "Korea"
+   ],
+   "answer": 1,
+   "explain": "Sushi grew from old Japanese rice traditions."
+  },
+  {
+   "q": "What is the main ingredient in hummus?",
+   "options": [
+    "Chickpeas",
+    "Lentils",
+    "Peas"
+   ],
+   "answer": 0,
+   "explain": "Blended chickpeas, tahini, lemon and garlic."
+  },
+  {
+   "q": "TRUE or FALSE: Peanuts are not true nuts.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Peanuts are legumes, like beans."
+  },
+  {
+   "q": "Which plant are coffee beans the seeds of?",
+   "options": [
+    "Coffee cherry",
+    "Cocoa pod",
+    "Vanilla"
+   ],
+   "answer": 0,
+   "explain": "The 'beans' are pits of a red fruit."
+  },
+  {
+   "q": "Which vitamin do oranges have a lot of?",
+   "options": [
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "answer": 0,
+   "explain": "One orange covers most of a day's need."
+  }
+ ]
+}
