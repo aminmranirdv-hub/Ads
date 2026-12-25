@@ -1,0 +1,13 @@
+{
+ "id": "C016",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "Which bird can turn its head the farthest?",
+ "options": [
+  "Owl",
+  "Parrot",
+  "Eagle"
+ ],
+ "answer": 0,
+ "explain": "Owls can turn their heads about 270\u00b0."
+}

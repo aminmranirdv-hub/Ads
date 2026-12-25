@@ -1,0 +1,13 @@
+{
+ "id": "C013",
+ "kind": "QUIZ",
+ "category": "Geography",
+ "q": "In which city is the Eiffel Tower?",
+ "options": [
+  "Rome",
+  "Paris",
+  "London"
+ ],
+ "answer": 1,
+ "explain": "Finished in 1889 for a world's fair."
+}

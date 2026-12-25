@@ -1,0 +1,13 @@
+{
+ "id": "C015",
+ "kind": "QUIZ",
+ "category": "Sports",
+ "q": "How many squares are on a chessboard?",
+ "options": [
+  "36",
+  "64",
+  "100"
+ ],
+ "answer": 1,
+ "explain": "An 8 x 8 grid makes 64 squares."
+}
