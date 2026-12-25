@@ -1,0 +1,55 @@
+{
+ "id": "010",
+ "title": "Christmas Quiz 🎄 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many reindeer pull Santa's sleigh, Rudolph included?",
+   "options": [
+    "7",
+    "9",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "Dasher, Dancer... plus Rudolph makes 9."
+  },
+  {
+   "q": "Which country started the Christmas tree tradition?",
+   "options": [
+    "Germany",
+    "USA",
+    "Italy"
+   ],
+   "answer": 0,
+   "explain": "Decorated trees spread from Germany."
+  },
+  {
+   "q": "TRUE or FALSE: No two snowflakes are believed to be exactly alike.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Each forms a unique crystal path."
+  },
+  {
+   "q": "Which composer wrote The Nutcracker ballet?",
+   "options": [
+    "Mozart",
+    "Tchaikovsky",
+    "Bach"
+   ],
+   "answer": 1,
+   "explain": "It premiered in St. Petersburg in 1892."
+  },
+  {
+   "q": "In the song, what did my true love give on day 1?",
+   "options": [
+    "Two turtle doves",
+    "A partridge",
+    "Five gold rings"
+   ],
+   "answer": 1,
+   "explain": "A partridge in a pear tree."
+  }
+ ]
+}
