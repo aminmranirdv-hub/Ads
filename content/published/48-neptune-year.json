@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #28","theme":"space","cover":"One birthday in 165 years","title":"Neptune has only finished one orbit since we found it",
+"scenes":[
+{"say":"How long is one year on Neptune? Guess before the answer.","big":"One year on Neptune?","sub":"Guess before the answer","visual":"planets","objs":[["Neptune",1,[70,110,230],"earth"]]},
+{"say":"Neptune is about thirty times farther from the Sun than Earth is.","big":"30x farther","sub":"Than Earth from the Sun"},
+{"say":"So one trip around the Sun takes about one hundred and sixty five Earth years.","big":"165 years","count":true,"sub":"One Neptune year"},
+{"say":"Astronomers discovered Neptune in 1846. It only finished its first full orbit since then in 2011.","big":"1846 to 2011","sub":"One lap since discovery"},
+{"say":"On Neptune, nobody alive today would reach their first birthday. Did you guess right? Tell me in the comments.","big":"Did you guess right?","sub":"Comment below"}]}
