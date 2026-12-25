@@ -1,0 +1,74 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.16,
+      "x1": 0.88,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-25_01_villa_cons",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Tom Villa - Carte de con (Montreux Comedy)",
+    "url": "https://www.youtube.com/watch?v=nJGFWapgOhg",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "carte",
+    "cons",
+    "wagon"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "il nous faut une carte de cons 😂 #tomvilla #humour #standup #drole #fyp"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 323.08,
+      "out": 335.34
+    },
+    {
+      "in": 376.85,
+      "out": 381.32
+    },
+    {
+      "in": 382.43,
+      "out": 394.46
+    },
+    {
+      "in": 416.65,
+      "out": 444.15
+    },
+    {
+      "in": 450.21,
+      "out": 463.07
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Une carte de cons 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

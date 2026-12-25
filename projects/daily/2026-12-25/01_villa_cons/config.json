@@ -1,0 +1,227 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   188,
+   198
+  ],
+  [
+   226,
+   234
+  ],
+  [
+   253,
+   272
+  ],
+  [
+   278,
+   286
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Une carte de cons 😂",
+ "highlight_words": [
+  "carte",
+  "cons",
+  "wagon"
+ ],
+ "cues": {
+  "188": [
+   "Moi, j'aimerais qu'il existe une carte de",
+   "I wish there were an idiot"
+  ],
+  "189": [
+   "cons.",
+   "card."
+  ],
+  "190": [
+   "Je vous donne un exemple tout",
+   "I'll give you a simple"
+  ],
+  "191": [
+   "bête. Par exemple, tu es dans les",
+   "example. Say you're in"
+  ],
+  "192": [
+   "bouchons. Ça fait 20 minutes.",
+   "a traffic jam. 20 minutes."
+  ],
+  "193": [
+   "Tu n'as pas avancé d'un mètre.",
+   "You haven't moved a meter."
+  ],
+  "194": [
+   "Le mec dans la bagnole d'à côté,",
+   "The guy in the next car"
+  ],
+  "195": [
+   "il klaxonne.",
+   "honks."
+  ],
+  "196": [
+   "« Putain, mais arrête de klaxonner ! »",
+   "\"Damn, stop honking!\""
+  ],
+  "197": [
+   "« Oh pardon, je n'avais pas vu la carte de",
+   "\"Oh sorry, I hadn't seen the idiot"
+  ],
+  "198": [
+   "cons dans le pare-brise. »",
+   "card in the windshield.\""
+  ],
+  "226": [
+   "Mais je l'ai créée d'ailleurs. Tiens, je",
+   "I actually made one. Here, I"
+  ],
+  "227": [
+   "peux vous la montrer.",
+   "can show it to you."
+  ],
+  "228": [
+   "Tiens, regardez, claque.",
+   "Here, look, boom."
+  ],
+  "229": [
+   "Eh ouais ! Tiens, si vous voulez en",
+   "Yep! Here, if you want to"
+  ],
+  "230": [
+   "distribuer, t'as une bonne tête,",
+   "hand some out, you look the type,"
+  ],
+  "231": [
+   "toi. À mon avis, toi, t'es...",
+   "you. I think you're..."
+  ],
+  "232": [
+   "Tiens, oh, c'est cadeau.",
+   "Here, it's a gift."
+  ],
+  "233": [
+   "Voilà, t'as pas réussi à l'attraper, tu la",
+   "There, you couldn't catch it, you"
+  ],
+  "234": [
+   "mérites.",
+   "deserve it."
+  ],
+  "253": [
+   "Dans les supermarchés, il y a",
+   "In supermarkets, there are"
+  ],
+  "254": [
+   "toujours des caisses handicapées, mais on",
+   "always checkouts for disabled people, but we"
+  ],
+  "255": [
+   "peut faire des caisses de cons, tu vois ?",
+   "can make idiot checkouts, you see?"
+  ],
+  "256": [
+   "Il n'y a pas de problème.",
+   "No problem."
+  ],
+  "257": [
+   "Pour tous ceux qui mettent",
+   "For everyone who puts"
+  ],
+  "258": [
+   "tous leurs articles sur le tapis, et font",
+   "all their items on the belt, and go"
+  ],
+  "259": [
+   "« Oh putain, j'ai oublié un truc, je",
+   "\"Oh damn, I forgot something, I'll"
+  ],
+  "260": [
+   "reviens dans deux minutes. »",
+   "be back in two minutes.\""
+  ],
+  "261": [
+   "Ouais, dans les trains, dans",
+   "Yeah, on trains, on"
+  ],
+  "262": [
+   "les bus, dans les métros, tu sais, il y a",
+   "buses, subways, you know, there are"
+  ],
+  "263": [
+   "toujours des places handicapées, là on",
+   "always disabled seats, so we"
+  ],
+  "264": [
+   "peut leur faire une petite place de cons.",
+   "can make them a little idiot seat."
+  ],
+  "265": [
+   "On peut même faire des wagons de cons,",
+   "We can even make idiot train cars,"
+  ],
+  "266": [
+   "d'ailleurs, qu'est-ce qu'ils bloquent ?",
+   "by the way, what do they block?"
+  ],
+  "267": [
+   "Tiens, on les regroupe tous ensemble pour",
+   "Here, we group them all together:"
+  ],
+  "268": [
+   "tous ceux qui se mettent à regarder des",
+   "everyone who starts watching"
+  ],
+  "269": [
+   "vidéos sans casque ou écouter de la",
+   "videos without headphones or listening to"
+  ],
+  "270": [
+   "musique en haut-parleur.",
+   "music on speaker."
+  ],
+  "271": [
+   "Tiens, voilà.",
+   "There you go."
+  ],
+  "272": [
+   "Wagon 3, voilà.",
+   "Car 3, there you go."
+  ],
+  "278": [
+   "Il y a des toilettes handicapées, on peut",
+   "There are disabled toilets, we can"
+  ],
+  "279": [
+   "leur faire des petites toilettes de cons",
+   "make them little idiot toilets"
+  ],
+  "280": [
+   "aussi. Alors, les toilettes de cons, qu'",
+   "too. So, the idiot toilets,"
+  ],
+  "281": [
+   "est-ce que c'est ?",
+   "what are they?"
+  ],
+  "282": [
+   "Les toilettes, c'est un trou qui est comme",
+   "Toilets are a hole like"
+  ],
+  "283": [
+   "ça. Les toilettes de cons, ça serait un",
+   "this. Idiot toilets would be a"
+  ],
+  "284": [
+   "trou qui a un diamètre de 2 mètres, à peu",
+   "hole about 2 meters in"
+  ],
+  "285": [
+   "près, pour les cons qui viennent pisser",
+   "diameter, for the idiots who come and pee"
+  ],
+  "286": [
+   "un peu partout, voilà.",
+   "all over the place."
+  ]
+ },
+ "effects": []
+}
