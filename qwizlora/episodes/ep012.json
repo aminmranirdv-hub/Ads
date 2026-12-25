@@ -3,14 +3,14 @@
  "title": "Sports Quiz ⚽ Can You Get 5/5? | QWIZLORA",
  "levels": [
   {
-   "q": "How many players does a soccer team have on the field?",
+   "q": "How many points is a basketball free throw worth?",
    "options": [
-    "9",
-    "11",
-    "13"
+    "1",
+    "2",
+    "3"
    ],
-   "answer": 1,
-   "explain": "10 outfield players plus a goalkeeper."
+   "answer": 0,
+   "explain": "Each made free throw scores 1 point."
   },
   {
    "q": "In tennis, what is a score of zero called?",
