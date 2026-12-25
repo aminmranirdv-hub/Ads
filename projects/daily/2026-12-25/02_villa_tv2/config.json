@@ -1,0 +1,183 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   82,
+   89
+  ],
+  [
+   168,
+   190
+  ],
+  [
+   236,
+   243
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Un déodorant qui tient 96 heures 😂",
+ "highlight_words": [
+  "96",
+  "déodorant",
+  "steak"
+ ],
+ "cues": {
+  "82": [
+   "Non mais c'est vrai, même il y a des",
+   "No but it's true, there are even"
+  ],
+  "83": [
+   "émissions plus débiles que Secret Story,",
+   "shows dumber than Secret Story,"
+  ],
+  "84": [
+   "Les Anges, Les Ch'tis, Les Marseillaises,",
+   "Les Anges, Les Ch'tis, Les Marseillaises,"
+  ],
+  "85": [
+   "Fort Boyard. Fort Boyard, c'est",
+   "Fort Boyard. Fort Boyard is"
+  ],
+  "86": [
+   "complètement con.",
+   "completely stupid."
+  ],
+  "87": [
+   "Tu passes ton temps à regarder des mecs",
+   "You spend your time watching guys"
+  ],
+  "88": [
+   "toucher des scorpions, à sauter dans le",
+   "touch scorpions, jump into"
+  ],
+  "89": [
+   "vide, c'est débile.",
+   "the void, it's dumb."
+  ],
+  "168": [
+   "Le thème de la soirée, c'est l'",
+   "The theme of the evening is"
+  ],
+  "169": [
+   "hyperconnexion et la technologie, et je",
+   "hyperconnection and technology, and I"
+  ],
+  "170": [
+   "sais pas ce que vous en pensez, mais moi je",
+   "don't know what you think, but I"
+  ],
+  "171": [
+   "trouve personnellement que là on a atteint",
+   "personally find we've reached"
+  ],
+  "172": [
+   "un niveau tel qu'on va trop loin dans la",
+   "a level where we go too far with"
+  ],
+  "173": [
+   "technologie.",
+   "technology."
+  ],
+  "174": [
+   "Y'a pas longtemps, je me baladais au",
+   "Recently I was walking in the"
+  ],
+  "175": [
+   "supermarché, dans un rayon, je suis tombé",
+   "supermarket, in an aisle, I came across"
+  ],
+  "176": [
+   "sur le déodorant anti-transpirant 96",
+   "the 96-hour antiperspirant"
+  ],
+  "177": [
+   "heures.",
+   "deodorant."
+  ],
+  "178": [
+   "J'ai regardé le truc, j'ai fait : là, sans",
+   "I looked at it and thought: seriously,"
+  ],
+  "179": [
+   "déconner, peut-être qu'on va loin, parce que",
+   "maybe we're going too far, because"
+  ],
+  "180": [
+   "96 heures, ça fait 4 jours quand même.",
+   "96 hours is still 4 days."
+  ],
+  "181": [
+   "Peut-être qu'en 4 jours, il y a l'",
+   "Maybe in 4 days there's the"
+  ],
+  "182": [
+   "opportunité de prendre une douche, je",
+   "chance to take a shower, I"
+  ],
+  "183": [
+   "sais pas.",
+   "don't know."
+  ],
+  "184": [
+   "Non, on va trop loin sur des trucs, c'est",
+   "No, we go too far on things, it's"
+  ],
+  "185": [
+   "comme le rasoir 5 lames pour",
+   "like the 5-blade razor"
+  ],
+  "186": [
+   "se raser, mais pourquoi faire ?",
+   "for shaving, but why?"
+  ],
+  "187": [
+   "Tu sais, parce que tu as la première lame",
+   "The first blade"
+  ],
+  "188": [
+   "qui te coupe le poil, et puis après, tu as",
+   "cuts the hair, and then you have"
+  ],
+  "189": [
+   "les 4 autres qui t'arrachent la gueule,",
+   "the other 4 tearing your face off,"
+  ],
+  "190": [
+   "mais on s'en fout, tu vois.",
+   "but who cares, you know."
+  ],
+  "236": [
+   "Vous êtes venus vous divertir ?",
+   "Did you come to be entertained?"
+  ],
+  "237": [
+   "C'est bien, c'est une bonne idée.",
+   "Good, that's a good idea."
+  ],
+  "238": [
+   "C'est important de rigoler.",
+   "Laughing is important."
+  ],
+  "239": [
+   "Là en ce moment surtout, c'est...",
+   "Especially right now, it's..."
+  ],
+  "240": [
+   "Puis moi, j'ai lu récemment qu'une bonne",
+   "And I read recently that a good"
+  ],
+  "241": [
+   "rigolade, ça vaut un gros steak.",
+   "laugh is worth a big steak."
+  ],
+  "242": [
+   "C'est pour ça que les végétariens font",
+   "That's why vegetarians"
+  ],
+  "243": [
+   "toujours la gueule d'ailleurs.",
+   "always look grumpy, by the way."
+  ]
+ },
+ "effects": []
+}

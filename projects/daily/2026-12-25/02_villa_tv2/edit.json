@@ -1,0 +1,66 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-25_02_villa_deo",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Tom Villa - Les candidats de TV réalité (Montreux Comedy)",
+    "url": "https://www.youtube.com/watch?v=rbkvhLrtl3E",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "96",
+    "déodorant",
+    "steak"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "un déodorant 96 heures… ça fait 4 jours 😂 #tomvilla #humour #standup #drole #pourtoi"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 137.0,
+      "out": 148.26
+    },
+    {
+      "in": 295.44,
+      "out": 333.0
+    },
+    {
+      "in": 408.71,
+      "out": 429.81
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Un déodorant qui tient 96 heures 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
