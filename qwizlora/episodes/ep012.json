@@ -1,0 +1,55 @@
+{
+ "id": "012",
+ "title": "Sports Quiz ⚽ Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many players does a soccer team have on the field?",
+   "options": [
+    "9",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "explain": "10 outfield players plus a goalkeeper."
+  },
+  {
+   "q": "In tennis, what is a score of zero called?",
+   "options": [
+    "Love",
+    "Nil",
+    "Duck"
+   ],
+   "answer": 0,
+   "explain": "Tennis says 'love' for zero."
+  },
+  {
+   "q": "TRUE or FALSE: A marathon is about 26.2 miles long.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "That is about 42.2 km."
+  },
+  {
+   "q": "How many holes are played in a standard round of golf?",
+   "options": [
+    "9",
+    "18",
+    "24"
+   ],
+   "answer": 1,
+   "explain": "A full round is 18 holes."
+  },
+  {
+   "q": "How many rings are on the Olympic flag?",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "Five linked rings."
+  }
+ ]
+}
