@@ -1467,5 +1467,25 @@
    "TIKTOK",
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "project": "01_guiz_guy",
+  "postId": "a180f31c-bfdc-4156-8519-7e3fdd008124",
+  "publishAt": "2026-12-26T07:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "project": "03_rollman_tabouret",
+  "postId": "b4439958-0aa9-4769-9b87-0a5568ee8ae6",
+  "publishAt": "2026-12-26T12:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]

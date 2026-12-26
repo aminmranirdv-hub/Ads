@@ -1,0 +1,78 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-26_02_guiz_guerre",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Guillermo Guiz - Le contrôle de police (Montreux Comedy)",
+    "url": "https://www.youtube.com/watch?v=87DgcRdpgqE",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "Luxembourg",
+    "désertion",
+    "genoux"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "se battre pour son pays ? ça dépend lequel 😂 #guillermoguiz #humour #standup #drole #fyp"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 267.78,
+      "out": 286.45
+    },
+    {
+      "in": 286.8,
+      "out": 305.11
+    },
+    {
+      "in": 320.65,
+      "out": 324.64
+    },
+    {
+      "in": 325.3,
+      "out": 333.05
+    },
+    {
+      "in": 357.9,
+      "out": 365.97
+    },
+    {
+      "in": 366.83,
+      "out": 377.84
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Se battre pour son pays ? Ça dépend 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
