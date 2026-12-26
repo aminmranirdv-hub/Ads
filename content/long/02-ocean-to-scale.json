@@ -1,0 +1,391 @@
+{
+ "brand": "ZOOM OUT \u00b7 THE OCEAN TO SCALE",
+ "theme": "ocean",
+ "cover": "From the surface to the deepest point on Earth",
+ "title": "Diving to the Deepest Point on Earth, To Scale",
+ "voice_scale": 1.0,
+ "scenes": [
+  {
+   "say": "The ocean covers most of our planet, yet we have explored only a small part of it. In the next few minutes, we are going to dive from the surface all the way to the deepest point on Earth, and everything is to scale.",
+   "big": "Into the Deep",
+   "sub": "The ocean, to scale",
+   "visual": "depth"
+  },
+  {
+   "say": "Before we start, a quick guess. How deep is the deepest part of the ocean? Keep your number in mind. We will find out at the end.",
+   "big": "Guess the depth",
+   "sub": "Remember your number"
+  },
+  {
+   "say": "Chapter one. The sunlit zone.",
+   "big": "Chapter 1",
+   "sub": "The sunlit zone",
+   "visual": "depth"
+  },
+  {
+   "say": "Oceans cover about seventy one percent of Earth's surface.",
+   "big": "71%",
+   "sub": "Of Earth is ocean",
+   "count": true
+  },
+  {
+   "say": "The average depth of the ocean is about three thousand seven hundred meters. That is more than two miles of water under a typical ship.",
+   "big": "3,700 m",
+   "sub": "Average ocean depth",
+   "count": true
+  },
+  {
+   "say": "We begin at the surface. The top two hundred meters is called the sunlit zone, or epipelagic zone.",
+   "big": "0 to 200 m",
+   "sub": "The sunlit zone",
+   "visual": "depth"
+  },
+  {
+   "say": "This thin layer gets enough sunlight for plants to grow. Tiny drifting algae called phytoplankton live here.",
+   "big": "Phytoplankton",
+   "sub": "Tiny ocean plants"
+  },
+  {
+   "say": "Those tiny algae produce a large share of the oxygen in our air. Scientists estimate around half of Earth's oxygen comes from the ocean.",
+   "big": "About half",
+   "sub": "Of our oxygen comes from the ocean"
+  },
+  {
+   "say": "Most of the ocean life you know lives here: dolphins, sea turtles, coral reefs and most fish we eat.",
+   "big": "Most known life",
+   "sub": "Lives in the top 200 m"
+  },
+  {
+   "say": "Recreational scuba divers usually stay above about forty meters.",
+   "big": "40 m",
+   "sub": "Typical scuba limit",
+   "count": true,
+   "visual": "depth"
+  },
+  {
+   "say": "At ten meters down, the water already presses on you with twice the pressure you feel at the surface.",
+   "big": "10 m",
+   "sub": "Pressure doubles",
+   "count": true
+  },
+  {
+   "say": "Every ten more meters adds roughly one more atmosphere of pressure. Keep that in mind, because we are going much deeper.",
+   "big": "+1 atmosphere",
+   "sub": "Every 10 meters"
+  },
+  {
+   "say": "The deepest scuba dive ever recorded reached just over three hundred thirty meters, a dangerous record that took about fifteen minutes down and over thirteen hours back up.",
+   "big": "332 m",
+   "sub": "Deepest scuba dive",
+   "count": true
+  },
+  {
+   "say": "Chapter two. The twilight zone.",
+   "big": "Chapter 2",
+   "sub": "The twilight zone",
+   "visual": "depth"
+  },
+  {
+   "say": "Below two hundred meters, sunlight fades fast. This is the twilight zone, down to one thousand meters.",
+   "big": "200 to 1,000 m",
+   "sub": "The twilight zone",
+   "visual": "depth"
+  },
+  {
+   "say": "There is not enough light here for plants. Everything that lives here eats food from above, or eats each other.",
+   "big": "No plants",
+   "sub": "Not enough light"
+  },
+  {
+   "say": "Every night, billions of animals swim up from the twilight zone to feed near the surface, then sink back down before sunrise.",
+   "big": "Every night",
+   "sub": "The biggest migration on Earth"
+  },
+  {
+   "say": "This daily trip is called diel vertical migration, and it is considered the largest migration of animals on the planet.",
+   "big": "Largest migration",
+   "sub": "Happens every single day"
+  },
+  {
+   "say": "Many animals here make their own light. This is called bioluminescence.",
+   "big": "Bioluminescence",
+   "sub": "Living light"
+  },
+  {
+   "say": "Swordfish hunt in these depths. They can heat their eyes and brain to see better in the cold dark water.",
+   "big": "Heated eyes",
+   "sub": "How swordfish hunt"
+  },
+  {
+   "say": "A nuclear submarine usually operates above about three hundred to five hundred meters.",
+   "big": "Around 400 m",
+   "sub": "Typical submarine depth",
+   "visual": "depth"
+  },
+  {
+   "say": "At five hundred meters, the pressure is about fifty times what you feel at the surface.",
+   "big": "50x",
+   "sub": "Surface pressure",
+   "count": true
+  },
+  {
+   "say": "Chapter three. The midnight zone.",
+   "big": "Chapter 3",
+   "sub": "The midnight zone",
+   "visual": "depth"
+  },
+  {
+   "say": "Below one thousand meters, there is no sunlight at all. This is the midnight zone, which reaches down to four thousand meters.",
+   "big": "1,000 to 4,000 m",
+   "sub": "The midnight zone",
+   "visual": "depth"
+  },
+  {
+   "say": "The water here is cold, usually just a few degrees above freezing.",
+   "big": "About 4 C",
+   "sub": "Deep water temperature"
+  },
+  {
+   "say": "Sperm whales dive into this zone to hunt squid. They can reach more than one thousand meters and hold their breath for over an hour.",
+   "big": "1,000+ m",
+   "sub": "Sperm whale dives",
+   "count": true
+  },
+  {
+   "say": "The deepest diving mammal we know is Cuvier's beaked whale. One was tracked diving almost three thousand meters.",
+   "big": "2,992 m",
+   "sub": "Deepest mammal dive",
+   "count": true,
+   "visual": "depth"
+  },
+  {
+   "say": "Down here, giant and colossal squid hunt in the dark. The colossal squid has the largest eye of any known animal, about the size of a dinner plate.",
+   "big": "Dinner plate eyes",
+   "sub": "The colossal squid"
+  },
+  {
+   "say": "The anglerfish lives here too. It dangles a glowing lure in front of its mouth to attract prey.",
+   "big": "Glowing lure",
+   "sub": "The anglerfish"
+  },
+  {
+   "say": "The wreck of the Titanic lies at about three thousand eight hundred meters, near the bottom of this zone.",
+   "big": "3,800 m",
+   "sub": "The Titanic",
+   "count": true,
+   "visual": "depth"
+  },
+  {
+   "say": "At that depth, the pressure is about three hundred eighty times what you feel at the surface.",
+   "big": "380x",
+   "sub": "Pressure at the Titanic",
+   "count": true
+  },
+  {
+   "say": "The Titanic has rested there since 1912. It was only found in 1985, seventy three years later.",
+   "big": "73 years",
+   "sub": "Before anyone found it"
+  },
+  {
+   "say": "Chapter four. The abyss.",
+   "big": "Chapter 4",
+   "sub": "The abyss",
+   "visual": "depth"
+  },
+  {
+   "say": "From four thousand to six thousand meters lies the abyssal zone. It covers huge flat plains on the ocean floor.",
+   "big": "4,000 to 6,000 m",
+   "sub": "The abyssal zone",
+   "visual": "depth"
+  },
+  {
+   "say": "The abyssal plains are among the flattest and largest places on Earth.",
+   "big": "Abyssal plains",
+   "sub": "Flat, dark and huge"
+  },
+  {
+   "say": "Most of the deep sea floor is still unexplored by humans. We have better maps of Mars than of much of our own ocean floor.",
+   "big": "Unmapped",
+   "sub": "Much of the sea floor"
+  },
+  {
+   "say": "Food here falls slowly from above as marine snow, tiny bits of dead plankton and waste drifting down like snowflakes.",
+   "big": "Marine snow",
+   "sub": "Food falling from above"
+  },
+  {
+   "say": "When a whale dies and sinks, it can feed a whole community of deep sea animals for decades. This is called a whale fall.",
+   "big": "Whale fall",
+   "sub": "A feast for decades"
+  },
+  {
+   "say": "Strange animals live here, like sea pigs, a type of sea cucumber that walks across the mud on little legs.",
+   "big": "Sea pigs",
+   "sub": "Walking sea cucumbers"
+  },
+  {
+   "say": "Deep sea vents also exist on the ocean floor, pouring out water hotter than three hundred fifty degrees Celsius.",
+   "big": "350+ C",
+   "sub": "Hydrothermal vents",
+   "count": true
+  },
+  {
+   "say": "Around those vents live tube worms, crabs and bacteria that get energy from chemicals instead of sunlight.",
+   "big": "No sunlight needed",
+   "sub": "Life powered by chemicals"
+  },
+  {
+   "say": "Some scientists think life on Earth may have started near vents like these.",
+   "big": "Origin of life?",
+   "sub": "One possible answer"
+  },
+  {
+   "say": "Chapter five. The trenches.",
+   "big": "Chapter 5",
+   "sub": "The trenches",
+   "visual": "depth"
+  },
+  {
+   "say": "Below six thousand meters, we enter the hadal zone, named after Hades, the Greek god of the underworld.",
+   "big": "6,000+ m",
+   "sub": "The hadal zone",
+   "visual": "depth"
+  },
+  {
+   "say": "The hadal zone exists only in deep trenches, mostly in the Pacific Ocean, where one tectonic plate dives under another.",
+   "big": "Deep trenches",
+   "sub": "Where plates collide"
+  },
+  {
+   "say": "The deepest fish ever filmed was a snailfish, seen at about eight thousand three hundred meters in a trench near Japan.",
+   "big": "8,336 m",
+   "sub": "Deepest fish filmed",
+   "count": true,
+   "visual": "depth"
+  },
+  {
+   "say": "Scientists think fish probably cannot survive much deeper than about eight thousand two hundred to eight thousand four hundred meters, because of the pressure on their cells.",
+   "big": "Fish limit",
+   "sub": "Around 8,200 to 8,400 m"
+  },
+  {
+   "say": "Tiny shrimp-like animals called amphipods live even deeper, all the way to the bottom.",
+   "big": "Amphipods",
+   "sub": "Life at the very bottom"
+  },
+  {
+   "say": "Chapter six. Challenger Deep.",
+   "big": "Chapter 6",
+   "sub": "Challenger Deep",
+   "visual": "depth"
+  },
+  {
+   "say": "Now, back to your guess. The deepest known point in the ocean is Challenger Deep, in the Mariana Trench.",
+   "big": "Challenger Deep",
+   "sub": "The deepest point on Earth"
+  },
+  {
+   "say": "It is about ten thousand nine hundred thirty five meters deep. That is almost eleven kilometers, or about six point eight miles.",
+   "big": "10,935 m",
+   "sub": "Challenger Deep",
+   "count": true,
+   "visual": "depth"
+  },
+  {
+   "say": "How close was your guess? Tell me in the comments.",
+   "big": "Your guess?",
+   "sub": "Tell me in the comments"
+  },
+  {
+   "say": "If you dropped Mount Everest into Challenger Deep, its peak would still be about two kilometers under water.",
+   "big": "2 km under",
+   "sub": "Everest would disappear",
+   "count": true
+  },
+  {
+   "say": "The pressure down there is more than one thousand times what you feel at the surface.",
+   "big": "1,000+ x",
+   "sub": "Surface pressure",
+   "count": true
+  },
+  {
+   "say": "That is like having the weight of about one hundred elephants pressing down on a dinner plate.",
+   "big": "100 elephants",
+   "sub": "On a dinner plate"
+  },
+  {
+   "say": "In 1960, Jacques Piccard and Don Walsh reached the bottom in a vessel called the Trieste. They spent about twenty minutes there.",
+   "big": "1960",
+   "sub": "First people at the bottom"
+  },
+  {
+   "say": "It took fifty two years for the next person to go. In 2012, filmmaker James Cameron made a solo dive to the bottom.",
+   "big": "2012",
+   "sub": "James Cameron's solo dive"
+  },
+  {
+   "say": "Since then, more people have reached Challenger Deep, but still only a few dozen people have ever been there.",
+   "big": "A few dozen",
+   "sub": "People who reached the bottom"
+  },
+  {
+   "say": "More people have traveled to space than to the deepest point of the ocean.",
+   "big": "Space wins",
+   "sub": "More astronauts than deep divers"
+  },
+  {
+   "say": "Even at the bottom, scientists have found plastic. A plastic bag was spotted in the Mariana Trench, almost eleven kilometers down.",
+   "big": "Plastic",
+   "sub": "Even at the bottom"
+  },
+  {
+   "say": "Chapter seven. Zoom out.",
+   "big": "Chapter 7",
+   "sub": "Zoom out",
+   "visual": "depth"
+  },
+  {
+   "say": "Let's zoom out. If Earth were the size of an apple, all the oceans would be thinner than the apple's skin.",
+   "big": "Thinner than skin",
+   "sub": "The ocean on an apple Earth"
+  },
+  {
+   "say": "Even Challenger Deep, at eleven kilometers, is less than one fifth of one percent of Earth's radius.",
+   "big": "Under 0.2%",
+   "sub": "Of Earth's radius"
+  },
+  {
+   "say": "Yet that thin layer holds about one point three billion cubic kilometers of water.",
+   "big": "1.3 billion km3",
+   "sub": "Water in the oceans",
+   "count": true
+  },
+  {
+   "say": "If all that water were gathered into one ball, it would be about one thousand four hundred kilometers wide, much smaller than the Moon.",
+   "big": "1,400 km",
+   "sub": "A ball of all ocean water",
+   "count": true
+  },
+  {
+   "say": "A thin film of water, smaller than the Moon, is home to most of the living space on our planet.",
+   "big": "Most living space",
+   "sub": "Is in the ocean"
+  },
+  {
+   "say": "And most of it is still unexplored.",
+   "big": "Unexplored",
+   "sub": "Most of the deep ocean"
+  },
+  {
+   "say": "So next time you look at the sea, remember how deep it goes, and how little of it we have seen.",
+   "big": "Look deeper",
+   "sub": "The ocean, to scale",
+   "visual": "depth"
+  },
+  {
+   "say": "If you enjoyed this dive, follow ZOOM OUT. Next week we zoom out in a new direction. And there is a new Short every day.",
+   "big": "Follow ZOOM OUT",
+   "sub": "New long video every Saturday"
+  }
+ ]
+}
