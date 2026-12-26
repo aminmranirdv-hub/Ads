@@ -1,0 +1,13 @@
+{
+ "id": "C018",
+ "kind": "QUIZ",
+ "category": "Science",
+ "q": "What is the hardest natural material?",
+ "options": [
+  "Gold",
+  "Diamond",
+  "Iron"
+ ],
+ "answer": 1,
+ "explain": "Diamond is pure carbon in a tight crystal."
+}

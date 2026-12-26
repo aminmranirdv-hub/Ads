@@ -1,0 +1,12 @@
+{
+ "id": "C020",
+ "kind": "TRUE OR FALSE",
+ "category": "Animals",
+ "q": "A group of crows is called a murder.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "An old English collective noun, still used."
+}

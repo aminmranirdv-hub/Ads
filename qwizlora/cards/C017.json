@@ -1,0 +1,13 @@
+{
+ "id": "C017",
+ "kind": "QUIZ",
+ "category": "Music",
+ "q": "How many keys does a standard piano have?",
+ "options": [
+  "66",
+  "88",
+  "100"
+ ],
+ "answer": 1,
+ "explain": "52 white keys and 36 black keys."
+}

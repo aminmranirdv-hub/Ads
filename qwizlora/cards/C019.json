@@ -1,0 +1,13 @@
+{
+ "id": "C019",
+ "kind": "QUIZ",
+ "category": "Geography",
+ "q": "What is the capital of Italy?",
+ "options": [
+  "Milan",
+  "Rome",
+  "Venice"
+ ],
+ "answer": 1,
+ "explain": "Rome has been Italy's capital since 1871."
+}
