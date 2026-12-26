@@ -1,0 +1,55 @@
+{
+ "id": "015",
+ "title": "Art Quiz 🎨 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What color do you get by mixing blue and yellow?",
+   "options": [
+    "Green",
+    "Purple",
+    "Orange"
+   ],
+   "answer": 0,
+   "explain": "Blue + yellow paint makes green."
+  },
+  {
+   "q": "Who painted The Starry Night?",
+   "options": [
+    "Monet",
+    "Van Gogh",
+    "Picasso"
+   ],
+   "answer": 1,
+   "explain": "Van Gogh painted it in 1889."
+  },
+  {
+   "q": "TRUE or FALSE: Red, yellow and blue are primary paint colors.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "The classic primaries in traditional painting."
+  },
+  {
+   "q": "Which artist co-founded Cubism?",
+   "options": [
+    "Picasso",
+    "Dalí",
+    "Rembrandt"
+   ],
+   "answer": 0,
+   "explain": "With Georges Braque, around 1907."
+  },
+  {
+   "q": "Michelangelo painted which famous ceiling?",
+   "options": [
+    "Sistine Chapel",
+    "Louvre",
+    "St Paul's"
+   ],
+   "answer": 0,
+   "explain": "He worked on it from 1508 to 1512."
+  }
+ ]
+}
