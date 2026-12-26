@@ -2,11 +2,11 @@
  "id": "C020",
  "kind": "TRUE OR FALSE",
  "category": "Animals",
- "q": "A group of crows is called a murder.",
+ "q": "A camel stores water in its hump.",
  "options": [
   "TRUE",
   "FALSE"
  ],
- "answer": 0,
- "explain": "An old English collective noun, still used."
+ "answer": 1,
+ "explain": "The hump stores fat, not water."
 }

@@ -1,13 +1,13 @@
 {
  "id": "C018",
  "kind": "QUIZ",
- "category": "Science",
- "q": "What is the hardest natural material?",
+ "category": "Animals",
+ "q": "What do giant pandas mostly eat?",
  "options": [
-  "Gold",
-  "Diamond",
-  "Iron"
+  "Fish",
+  "Bamboo",
+  "Berries"
  ],
  "answer": 1,
- "explain": "Diamond is pure carbon in a tight crystal."
+ "explain": "Bamboo makes up about 99% of their diet."
 }
