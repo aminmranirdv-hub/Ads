@@ -135,3 +135,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-25 rejected: Villa deodorant clip (rbkvhLrtl3E cues 82-89,168-190: only 48 s clean; cues 236+ are the Montreux outro card). Unused: none clean left in rbkvhLrtl3E.
 2026-12-26 imported 1080p: Guiz 'Mon prenom c est Guy' 1wQo9bRIsXM, Guiz 'Controle de police' 87DgcRdpgqE, Rollman 'Les Francais' ZuDh23a2CQ4. Rejected 360p: Gala Jokenation 33zyKk96jWk.
 2026-12-26 PUBLISHED Guiz 1wQo9bRIsXM cues 102-121,125-144 (TikTok+FB 07:00Z); Rollman ZuDh23a2CQ4 cues 118-142,153-172 (12:00Z). Unused: Guiz police 87DgcRdpgqE (transcribed, 02_guiz_police).
+2026-12-26 PUBLISHED Guiz police 87DgcRdpgqE cues 147-166,175-181,193-205 (17:00Z, TikTok+FB).
