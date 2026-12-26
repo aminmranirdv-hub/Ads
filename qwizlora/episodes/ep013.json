@@ -1,0 +1,55 @@
+{
+ "id": "013",
+ "title": "Space Quiz 🚀 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which planet is the largest in our solar system?",
+   "options": [
+    "Saturn",
+    "Jupiter",
+    "Neptune"
+   ],
+   "answer": 1,
+   "explain": "Jupiter is over 11 times wider than Earth."
+  },
+  {
+   "q": "Who was the first person to walk on the Moon?",
+   "options": [
+    "Buzz Aldrin",
+    "Neil Armstrong",
+    "Yuri Gagarin"
+   ],
+   "answer": 1,
+   "explain": "Armstrong stepped out first in 1969."
+  },
+  {
+   "q": "TRUE or FALSE: Venus is the hottest planet.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Its thick clouds trap heat, beating Mercury."
+  },
+  {
+   "q": "What is the name of our galaxy?",
+   "options": [
+    "Andromeda",
+    "Milky Way",
+    "Orion"
+   ],
+   "answer": 1,
+   "explain": "The Sun is one of its billions of stars."
+  },
+  {
+   "q": "Which planet spins tipped on its side?",
+   "options": [
+    "Uranus",
+    "Mars",
+    "Mercury"
+   ],
+   "answer": 0,
+   "explain": "Uranus is tilted about 98 degrees."
+  }
+ ]
+}
