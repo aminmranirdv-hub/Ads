@@ -1,0 +1,182 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   102,
+   121
+  ],
+  [
+   125,
+   144
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "« Mon prénom, c'est Guy » 😂",
+ "highlight_words": [
+  "Guy",
+  "Goui"
+ ],
+ "cues": {
+  "102": [
+   "Le seul moment de ma vie où ça s'est",
+   "The only time in my life it went"
+  ],
+  "103": [
+   "plutôt bien passé pour moi, c'est quand je",
+   "fairly well for me was when I"
+  ],
+  "104": [
+   "vivais en Espagne, parce que là-bas les",
+   "lived in Spain, because there the"
+  ],
+  "105": [
+   "filles étaient complètement incapables de",
+   "girls were completely unable to"
+  ],
+  "106": [
+   "prononcer mon prénom.",
+   "pronounce my name."
+  ],
+  "107": [
+   "Elles arrivaient chez moi, elles me",
+   "They'd come to my place and ask me,"
+  ],
+  "108": [
+   "faisaient : « Oh, comment tu t'appelles ? »",
+   "\"Oh, what's your name?\""
+  ],
+  "109": [
+   "Moi je disais : « Guy. »",
+   "I'd say: \"Guy.\""
+  ],
+  "110": [
+   "Elle me disait : « Goui ! »",
+   "She'd say: \"Gooey!\""
+  ],
+  "111": [
+   "Je disais : « Non, pas Goui, sinon je t'aurais",
+   "I'd say: \"Not Gooey, otherwise I'd have"
+  ],
+  "112": [
+   "dit direct Goui, en fait. » Tu vois, c'",
+   "said Gooey straight away.\" You see, it's"
+  ],
+  "113": [
+   "est un contrat social : tu me demandes mon",
+   "a social contract: you ask me my"
+  ],
+  "114": [
+   "prénom, je te réponds.",
+   "name, I answer."
+  ],
+  "115": [
+   "Et ça vient de Guillermo en fait, parce",
+   "And it comes from Guillermo, actually, because"
+  ],
+  "116": [
+   "que les Espagnols, bizarrement, ils sont",
+   "the Spanish, weirdly, are"
+  ],
+  "117": [
+   "capables de prononcer Guillermo, mais pas",
+   "able to pronounce Guillermo, but not"
+  ],
+  "118": [
+   "juste Guy.",
+   "just Guy."
+  ],
+  "119": [
+   "Non, c'est pas si étonnant que le pays",
+   "No, it's not that surprising that the country"
+  ],
+  "120": [
+   "soit en faillite, quoi, tu vois, il y a un",
+   "is bankrupt, you see, there comes a"
+  ],
+  "121": [
+   "moment où...",
+   "point where..."
+  ],
+  "125": [
+   "Parce qu'en plus, avoir un prénom qui pue",
+   "Because on top of that, having a first name that stinks"
+  ],
+  "126": [
+   "la défaite,",
+   "of defeat,"
+  ],
+  "127": [
+   "moi je m'appelle Guy",
+   "I'm called Guy"
+  ],
+  "128": [
+   "Verstraeten.",
+   "Verstraeten."
+  ],
+  "129": [
+   "Essaye de devenir une star avec un nom",
+   "Try becoming a star with a name"
+  ],
+  "130": [
+   "comme ça.",
+   "like that."
+  ],
+  "131": [
+   "T'imagines l'affiche ?",
+   "Imagine the poster?"
+  ],
+  "132": [
+   "Penélope Cruz, Johnny Depp, Guy",
+   "Penélope Cruz, Johnny Depp, Guy"
+  ],
+  "133": [
+   "Verstraeten.",
+   "Verstraeten."
+  ],
+  "134": [
+   "Tu peux pas être sur cette affiche.",
+   "You can't be on that poster."
+  ],
+  "135": [
+   "Dans la chambre d'un adolescent, sur un",
+   "In a teenager's bedroom, on a"
+  ],
+  "136": [
+   "poster, c'est pas possible.",
+   "poster, impossible."
+  ],
+  "137": [
+   "Tu peux être dans la chambre de ses grands",
+   "You can be in his grandparents'"
+  ],
+  "138": [
+   "-parents.",
+   "bedroom."
+  ],
+  "139": [
+   "Sur une ordonnance médicale.",
+   "On a medical prescription."
+  ],
+  "140": [
+   "Guy Verstraeten, urologue.",
+   "Guy Verstraeten, urologist."
+  ],
+  "141": [
+   "Guy Verstraeten, boucherie chevaline.",
+   "Guy Verstraeten, horse butcher."
+  ],
+  "142": [
+   "Guy Verstraeten, Guy, André,",
+   "Guy Verstraeten, Guy, André,"
+  ],
+  "143": [
+   "Daniel,",
+   "Daniel,"
+  ],
+  "144": [
+   "Michel Verstraeten.",
+   "Michel Verstraeten."
+  ]
+ },
+ "effects": []
+}

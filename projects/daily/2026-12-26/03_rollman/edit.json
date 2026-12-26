@@ -1,0 +1,69 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-26_03_rollman_tabouret",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Marina Rollman - Les Français (Montreux Comedy)",
+    "url": "https://www.youtube.com/watch?v=ZuDh23a2CQ4",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "tabouret",
+    "stool"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "le français qui cherche un tabouret à new york 😂 #marinarollman #humour #standup #drole #fyp"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 186.27,
+      "out": 197.2
+    },
+    {
+      "in": 197.48,
+      "out": 227.78
+    },
+    {
+      "in": 242.63,
+      "out": 260.46
+    },
+    {
+      "in": 260.68,
+      "out": 275.05
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "« Tabouret ! » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

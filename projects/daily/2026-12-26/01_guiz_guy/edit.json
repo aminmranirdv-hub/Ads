@@ -1,0 +1,81 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-26_01_guiz_guy",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Guillermo Guiz - Mon prénom c'est Guy ! (Montreux Comedy)",
+    "url": "https://www.youtube.com/watch?v=1wQo9bRIsXM",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "Guy",
+    "Goui"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "guy verstraeten, boucherie chevaline 😂 #guillermoguiz #humour #standup #drole #pourtoi"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 213.47,
+      "out": 226.12
+    },
+    {
+      "in": 226.79,
+      "out": 244.53
+    },
+    {
+      "in": 244.77,
+      "out": 251.7
+    },
+    {
+      "in": 261.77,
+      "out": 269.36
+    },
+    {
+      "in": 270.02,
+      "out": 278.1
+    },
+    {
+      "in": 279.49,
+      "out": 294.67
+    },
+    {
+      "in": 294.99,
+      "out": 302.54
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "« Mon prénom, c'est Guy » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
