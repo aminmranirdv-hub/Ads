@@ -1,0 +1,5 @@
+#!/bin/bash
+# Runs Python from a private venv, creating it the first time.
+V="$HOME/.cache/edit-reel-venv"
+[ -x "$V/bin/python" ] && "$V/bin/python" -c 'import faster_whisper,PIL,numpy' 2>/dev/null || { python3 -m venv "$V" && "$V/bin/pip" install -q faster-whisper numpy pillow >&2; }
+exec "$V/bin/python" "$@"
