@@ -133,3 +133,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-25 PUBLISHED Tom Villa nJGFWapgOhg cues 188-198,226-234,253-272,278-286 (TikTok+FB 07:00Z). Imported: Gala Paul Mirabel jkGe0Iiwfhc, Alex Ramires XWV_vNGxTLc.
 2026-12-25 rejected: Gala Paul Mirabel jkGe0Iiwfhc (640x360 low-res), Alex Ramires XWV_vNGxTLc (118 min, too big for import).
 2026-12-25 rejected: Villa deodorant clip (rbkvhLrtl3E cues 82-89,168-190: only 48 s clean; cues 236+ are the Montreux outro card). Unused: none clean left in rbkvhLrtl3E.
+2026-12-26 imported 1080p: Guiz 'Mon prenom c est Guy' 1wQo9bRIsXM, Guiz 'Controle de police' 87DgcRdpgqE, Rollman 'Les Francais' ZuDh23a2CQ4. Rejected 360p: Gala Jokenation 33zyKk96jWk.
