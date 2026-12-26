@@ -1,0 +1,55 @@
+{
+ "id": "014",
+ "title": "Human Body Quiz 🫀 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which organ pumps blood around the body?",
+   "options": [
+    "Lungs",
+    "Heart",
+    "Liver"
+   ],
+   "answer": 1,
+   "explain": "The heart pushes blood through every vessel."
+  },
+  {
+   "q": "How many teeth does an adult usually have?",
+   "options": [
+    "28",
+    "32",
+    "36"
+   ],
+   "answer": 1,
+   "explain": "Including the four wisdom teeth."
+  },
+  {
+   "q": "TRUE or FALSE: Your heart beats about 100,000 times a day.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Roughly 70 beats a minute, all day."
+  },
+  {
+   "q": "Which blood type is the universal donor?",
+   "options": [
+    "AB+",
+    "O-",
+    "A+"
+   ],
+   "answer": 1,
+   "explain": "O negative can be given to almost anyone."
+  },
+  {
+   "q": "Where is the smallest bone in the body?",
+   "options": [
+    "Ear",
+    "Toe",
+    "Nose"
+   ],
+   "answer": 0,
+   "explain": "The stapes in the ear is about 3 mm."
+  }
+ ]
+}

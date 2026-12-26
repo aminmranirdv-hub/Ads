@@ -1,0 +1,425 @@
+{
+ "id": "L002",
+ "title": "40-Question Geography Quiz 🌍 Can You Beat 30? | QWIZLORA",
+ "thumb_text": "GEOGRAPHY QUIZ",
+ "thumb_sub": "40 questions. 4 rounds.",
+ "thumb_badge": "CAN YOU BEAT 30?",
+ "rounds": [
+  {
+   "name": "Round 1 · Capitals",
+   "questions": [
+    {
+     "q": "What is the capital of France?",
+     "options": [
+      "Lyon",
+      "Paris",
+      "Nice"
+     ],
+     "answer": 1,
+     "explain": "Paris has been France's capital for centuries."
+    },
+    {
+     "q": "What is the capital of Spain?",
+     "options": [
+      "Madrid",
+      "Seville",
+      "Barcelona"
+     ],
+     "answer": 0,
+     "explain": "Madrid sits near the center of Spain."
+    },
+    {
+     "q": "What is the capital of Germany?",
+     "options": [
+      "Munich",
+      "Berlin",
+      "Hamburg"
+     ],
+     "answer": 1,
+     "explain": "Berlin became capital again after 1990."
+    },
+    {
+     "q": "What is the capital of Egypt?",
+     "options": [
+      "Cairo",
+      "Luxor",
+      "Giza"
+     ],
+     "answer": 0,
+     "explain": "Cairo is Africa's largest city area."
+    },
+    {
+     "q": "What is the capital of Mexico?",
+     "options": [
+      "Cancún",
+      "Mexico City",
+      "Monterrey"
+     ],
+     "answer": 1,
+     "explain": "Built on the old Aztec city Tenochtitlan."
+    },
+    {
+     "q": "TRUE or FALSE: Toronto is the capital of Ontario.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Ontario's capital is Toronto; Canada's is Ottawa."
+    },
+    {
+     "q": "What is the capital of Brazil?",
+     "options": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília"
+     ],
+     "answer": 2,
+     "explain": "Brasília was built as the capital in 1960."
+    },
+    {
+     "q": "What is the capital of Turkey?",
+     "options": [
+      "Istanbul",
+      "Ankara",
+      "Izmir"
+     ],
+     "answer": 1,
+     "explain": "Ankara replaced Istanbul as capital in 1923."
+    },
+    {
+     "q": "What is the capital of New Zealand?",
+     "options": [
+      "Auckland",
+      "Wellington",
+      "Christchurch"
+     ],
+     "answer": 1,
+     "explain": "Wellington is the world's southernmost capital."
+    },
+    {
+     "q": "Which country has three capital cities?",
+     "options": [
+      "South Africa",
+      "India",
+      "Peru"
+     ],
+     "answer": 0,
+     "explain": "Pretoria, Cape Town and Bloemfontein."
+    }
+   ]
+  },
+  {
+   "name": "Round 2 · Flags in Words",
+   "questions": [
+    {
+     "q": "Which flag is a red circle on a white field?",
+     "options": [
+      "China",
+      "Japan",
+      "Korea"
+     ],
+     "answer": 1,
+     "explain": "Japan's flag is called the Hinomaru."
+    },
+    {
+     "q": "Which flag shows a red maple leaf?",
+     "options": [
+      "Canada",
+      "USA",
+      "Austria"
+     ],
+     "answer": 0,
+     "explain": "Canada adopted it in 1965."
+    },
+    {
+     "q": "How many stars are on the US flag?",
+     "options": [
+      "48",
+      "50",
+      "52"
+     ],
+     "answer": 1,
+     "explain": "One star for each of the 50 states."
+    },
+    {
+     "q": "Which flag has a cedar tree in the center?",
+     "options": [
+      "Lebanon",
+      "Cyprus",
+      "Peru"
+     ],
+     "answer": 0,
+     "explain": "The cedar is Lebanon's national symbol."
+    },
+    {
+     "q": "Which flag is green, white and orange in bands?",
+     "options": [
+      "Ireland",
+      "Italy",
+      "India"
+     ],
+     "answer": 0,
+     "explain": "Ireland's tricolor has vertical bands."
+    },
+    {
+     "q": "TRUE or FALSE: Nepal's flag is not a rectangle.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "It is made of two stacked triangles."
+    },
+    {
+     "q": "Which flag shows the Union Jack and Southern Cross?",
+     "options": [
+      "Australia",
+      "Canada",
+      "Ireland"
+     ],
+     "answer": 0,
+     "explain": "New Zealand's is similar, with red stars."
+    },
+    {
+     "q": "Which flag has a dragon on it?",
+     "options": [
+      "Bhutan",
+      "Japan",
+      "Vietnam"
+     ],
+     "answer": 0,
+     "explain": "Bhutan means 'Land of the Thunder Dragon'."
+    },
+    {
+     "q": "Which flag shows an eagle eating a snake?",
+     "options": [
+      "Mexico",
+      "Spain",
+      "Peru"
+     ],
+     "answer": 0,
+     "explain": "From the Aztec founding legend."
+    },
+    {
+     "q": "Which country's flag is plain except a single star?",
+     "options": [
+      "Vietnam",
+      "Chile",
+      "Cuba"
+     ],
+     "answer": 0,
+     "explain": "Vietnam: a yellow star on red."
+    }
+   ]
+  },
+  {
+   "name": "Round 3 · Landmarks",
+   "questions": [
+    {
+     "q": "Big Ben is in which city?",
+     "options": [
+      "London",
+      "Dublin",
+      "Edinburgh"
+     ],
+     "answer": 0,
+     "explain": "Big Ben is the bell in the clock tower."
+    },
+    {
+     "q": "The Taj Mahal is in which country?",
+     "options": [
+      "India",
+      "Pakistan",
+      "Iran"
+     ],
+     "answer": 0,
+     "explain": "Built in Agra in the 1600s."
+    },
+    {
+     "q": "The Sydney Opera House is in which country?",
+     "options": [
+      "New Zealand",
+      "Australia",
+      "South Africa"
+     ],
+     "answer": 1,
+     "explain": "Opened in 1973 on Sydney Harbour."
+    },
+    {
+     "q": "Where is the Leaning Tower?",
+     "options": [
+      "Pisa",
+      "Rome",
+      "Florence"
+     ],
+     "answer": 0,
+     "explain": "It started leaning while being built."
+    },
+    {
+     "q": "Mount Rushmore shows how many presidents?",
+     "options": [
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 1,
+     "explain": "Washington, Jefferson, Roosevelt, Lincoln."
+    },
+    {
+     "q": "TRUE or FALSE: The Golden Gate Bridge is golden.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 1,
+     "explain": "Its color is called International Orange."
+    },
+    {
+     "q": "Christ the Redeemer overlooks which city?",
+     "options": [
+      "Lima",
+      "Rio de Janeiro",
+      "Bogotá"
+     ],
+     "answer": 1,
+     "explain": "It stands on Corcovado mountain."
+    },
+    {
+     "q": "The Acropolis is in which city?",
+     "options": [
+      "Athens",
+      "Rome",
+      "Istanbul"
+     ],
+     "answer": 0,
+     "explain": "The Parthenon sits on top of it."
+    },
+    {
+     "q": "Angkor Wat is in which country?",
+     "options": [
+      "Thailand",
+      "Cambodia",
+      "Laos"
+     ],
+     "answer": 1,
+     "explain": "The world's largest religious monument."
+    },
+    {
+     "q": "Stonehenge is in which country?",
+     "options": [
+      "Ireland",
+      "England",
+      "Wales"
+     ],
+     "answer": 1,
+     "explain": "Some of its stones came from Wales!"
+    }
+   ]
+  },
+  {
+   "name": "Round 4 · World Wonders & Records",
+   "questions": [
+    {
+     "q": "Which is the longest river in South America?",
+     "options": [
+      "Amazon",
+      "Orinoco",
+      "Paraná"
+     ],
+     "answer": 0,
+     "explain": "The Amazon also carries the most water."
+    },
+    {
+     "q": "Which country has the most people?",
+     "options": [
+      "India",
+      "USA",
+      "China"
+     ],
+     "answer": 0,
+     "explain": "India passed China in 2023."
+    },
+    {
+     "q": "Which country is the largest by area?",
+     "options": [
+      "Canada",
+      "Russia",
+      "China"
+     ],
+     "answer": 1,
+     "explain": "Russia spans 11 time zones."
+    },
+    {
+     "q": "Petra, the rose-red city, is in which country?",
+     "options": [
+      "Jordan",
+      "Egypt",
+      "Syria"
+     ],
+     "answer": 0,
+     "explain": "Carved into sandstone cliffs."
+    },
+    {
+     "q": "Chichén Itzá was built by which people?",
+     "options": [
+      "Maya",
+      "Inca",
+      "Aztec"
+     ],
+     "answer": 0,
+     "explain": "It is on Mexico's Yucatán peninsula."
+    },
+    {
+     "q": "TRUE or FALSE: Russia borders the United States.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 1,
+     "explain": "No land border, but islands sit 2.4 mi apart."
+    },
+    {
+     "q": "Which is the deepest lake in the world?",
+     "options": [
+      "Superior",
+      "Baikal",
+      "Victoria"
+     ],
+     "answer": 1,
+     "explain": "Lake Baikal is over 1,600 m deep."
+    },
+    {
+     "q": "Which country has the most time zones?",
+     "options": [
+      "Russia",
+      "USA",
+      "France"
+     ],
+     "answer": 2,
+     "explain": "Overseas territories give France 12."
+    },
+    {
+     "q": "Which waterfall is the tallest in the world?",
+     "options": [
+      "Niagara",
+      "Angel Falls",
+      "Victoria"
+     ],
+     "answer": 1,
+     "explain": "In Venezuela, about 979 m tall."
+    },
+    {
+     "q": "Which country is home to the most pyramids?",
+     "options": [
+      "Egypt",
+      "Sudan",
+      "Mexico"
+     ],
+     "answer": 1,
+     "explain": "Sudan has about 200 Nubian pyramids."
+    }
+   ]
+  }
+ ]
+}
