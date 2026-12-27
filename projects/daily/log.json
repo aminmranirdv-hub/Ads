@@ -1497,5 +1497,15 @@
    "TIKTOK",
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "project": "01_sylla_snl",
+  "postId": "bde652a9-4529-4a50-8055-98f8dd14f94b",
+  "publishAt": "2026-12-27T12:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]

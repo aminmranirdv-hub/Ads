@@ -136,3 +136,5 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-26 imported 1080p: Guiz 'Mon prenom c est Guy' 1wQo9bRIsXM, Guiz 'Controle de police' 87DgcRdpgqE, Rollman 'Les Francais' ZuDh23a2CQ4. Rejected 360p: Gala Jokenation 33zyKk96jWk.
 2026-12-26 PUBLISHED Guiz 1wQo9bRIsXM cues 102-121,125-144 (TikTok+FB 07:00Z); Rollman ZuDh23a2CQ4 cues 118-142,153-172 (12:00Z). Unused: Guiz police 87DgcRdpgqE (transcribed, 02_guiz_police).
 2026-12-26 PUBLISHED Guiz police 87DgcRdpgqE cues 147-166,175-181,193-205 (17:00Z, TikTok+FB).
+2026-12-27 PUBLISHED Ahmed Sylla SNL 8FxZldez7gE cues 11-21,38-42,120-136 (TikTok+FB 12:00Z). Rest of the set (Zidane/Black Sama, race bits) skipped.
+2026-12-27 rejected: Blanche Gardin qEQSJbrWLvQ (360p), Gad train Uk5-vy9j-DM (vertical 56 s <60), Gad+Sylla SNL lDorthTFfZ0 (360p), Jamel vPtH0OXsrpg (360p), Jamel 9DkztlDlY64 (1080p but racism/homophobia/handicap bits).
