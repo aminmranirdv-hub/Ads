@@ -1,0 +1,55 @@
+{
+ "id": "017",
+ "title": "Tech Quiz 💻 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What does 'www' stand for in a web address?",
+   "options": [
+    "World Wide Web",
+    "Wide Web World",
+    "Web World Wide"
+   ],
+   "answer": 0,
+   "explain": "Tim Berners-Lee created the Web in 1989."
+  },
+  {
+   "q": "Which company made the first iPhone?",
+   "options": [
+    "Samsung",
+    "Apple",
+    "Nokia"
+   ],
+   "answer": 1,
+   "explain": "Apple released it in 2007."
+  },
+  {
+   "q": "TRUE or FALSE: The first email was sent in the 1970s.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Ray Tomlinson sent it in 1971."
+  },
+  {
+   "q": "What does 'CPU' stand for?",
+   "options": [
+    "Central Processing Unit",
+    "Computer Power Unit",
+    "Core Program Utility"
+   ],
+   "answer": 0,
+   "explain": "The CPU is a computer's main chip."
+  },
+  {
+   "q": "How many bits are in one byte?",
+   "options": [
+    "4",
+    "8",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "8 bits make 1 byte."
+  }
+ ]
+}
