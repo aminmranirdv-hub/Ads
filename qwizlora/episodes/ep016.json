@@ -1,0 +1,55 @@
+{
+ "id": "016",
+ "title": "Music Quiz 🎸 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many strings does a standard guitar have?",
+   "options": [
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Six strings, tuned E-A-D-G-B-E."
+  },
+  {
+   "q": "Which band was known as the Fab Four?",
+   "options": [
+    "The Beatles",
+    "Queen",
+    "ABBA"
+   ],
+   "answer": 0,
+   "explain": "John, Paul, George and Ringo."
+  },
+  {
+   "q": "TRUE or FALSE: Mozart started composing as a young child.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "He wrote his first pieces at about age 5."
+  },
+  {
+   "q": "Who is known as the King of Rock and Roll?",
+   "options": [
+    "Elvis Presley",
+    "Chuck Berry",
+    "Little Richard"
+   ],
+   "answer": 0,
+   "explain": "Elvis rose to fame in the 1950s."
+  },
+  {
+   "q": "Which instrument has 47 strings and pedals?",
+   "options": [
+    "Harp",
+    "Cello",
+    "Sitar"
+   ],
+   "answer": 0,
+   "explain": "A concert pedal harp has 47 strings."
+  }
+ ]
+}
