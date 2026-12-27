@@ -1,0 +1,159 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   11,
+   21
+  ],
+  [
+   38,
+   42
+  ],
+  [
+   120,
+   136
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "« C'est le CHU ! » 😂",
+ "highlight_words": [
+  "baguette",
+  "CHU",
+  "palpitais"
+ ],
+ "cues": {
+  "11": [
+   "Bonjour madame.",
+   "Hello, madam."
+  ],
+  "12": [
+   "Je voudrais une baguette pas trop cuite,",
+   "I'd like a baguette, not too well done,"
+  ],
+  "13": [
+   "s'il vous plaît.",
+   "please."
+  ],
+  "14": [
+   "Ah oui, non, d'accord, non.",
+   "Oh yes, no, okay, no."
+  ],
+  "15": [
+   "Non, il n'y a pas de blague, madame.",
+   "No, there's no joke, madam."
+  ],
+  "16": [
+   "Je voudrais juste une baguette...",
+   "I just want a baguette..."
+  ],
+  "17": [
+   "Pas trop cuite.",
+   "Not too well done."
+  ],
+  "18": [
+   "On n'est pas assez bien pour vous, c'est",
+   "We're not good enough for you,"
+  ],
+  "19": [
+   "ça ? Mais non, pas du tout, madame.",
+   "is that it? No, not at all, madam."
+  ],
+  "20": [
+   "Je voudrais juste une baguette pas trop",
+   "I just want a baguette not too"
+  ],
+  "21": [
+   "cuite.",
+   "well done."
+  ],
+  "38": [
+   "Enfin, monsieur, je voulais juste une",
+   "Come on, sir, I just wanted a"
+  ],
+  "39": [
+   "baguette, pas trop cuite, moi.",
+   "baguette, not too well done."
+  ],
+  "40": [
+   "Alors écoute-moi bien, toi,",
+   "Then listen to me, you,"
+  ],
+  "41": [
+   "tu n'auras pas de baguette tant que tout",
+   "you won't get a baguette until everyone"
+  ],
+  "42": [
+   "le monde n'a pas fait marrer même moi.",
+   "has made me laugh, even me."
+  ],
+  "120": [
+   "La dernière fois, je sors de chez moi",
+   "Last time I left my house"
+  ],
+  "121": [
+   "pour faire une petite balade champêtre.",
+   "for a little country walk."
+  ],
+  "122": [
+   "J'étais détendu, j'étais nickel, là.",
+   "I was relaxed, I was fine."
+  ],
+  "123": [
+   "Tout allait bien, là.",
+   "Everything was fine."
+  ],
+  "124": [
+   "Je me rends compte que j'avais oublié mon",
+   "I realize I'd forgotten my"
+  ],
+  "125": [
+   "téléphone à la maison.",
+   "phone at home."
+  ],
+  "126": [
+   "Je te jure, je commençais à avoir des",
+   "I swear, I started having"
+  ],
+  "127": [
+   "palpitations.",
+   "palpitations."
+  ],
+  "128": [
+   "J'étais là, je palpitais, je palpitais.",
+   "I was there, palpitating, palpitating."
+  ],
+  "129": [
+   "Les gens me disaient : mais monsieur,",
+   "People said: but sir,"
+  ],
+  "130": [
+   "qu'est-ce qu'il se passe ?",
+   "what's going on?"
+  ],
+  "131": [
+   "Je ne sais pas, je palpitais, je",
+   "I don't know, I was palpitating,"
+  ],
+  "132": [
+   "palpitais, je palpitais, je palpitais.",
+   "palpitating, palpitating, palpitating."
+  ],
+  "133": [
+   "Vous avez vu dans quel état on est quand",
+   "You've seen the state we're in when"
+  ],
+  "134": [
+   "on fait tomber notre iPhone par terre ?",
+   "we drop our iPhone on the floor?"
+  ],
+  "135": [
+   "Tu vas chez l'Apple Store ?",
+   "You go to the Apple Store?"
+  ],
+  "136": [
+   "C'est le CHU !",
+   "It's the ER!"
+  ]
+ },
+ "effects": []
+}

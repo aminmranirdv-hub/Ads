@@ -1,0 +1,82 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-27_01_sylla_snl",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Ahmed Sylla - SNL",
+    "url": "https://www.youtube.com/watch?v=8FxZldez7gE",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "baguette",
+    "CHU",
+    "palpitais"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "ahmed sylla et sa baguette pas trop cuite 😂 #ahmedsylla #humour #standup #drole #fyp"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 22.6,
+      "out": 24.29
+    },
+    {
+      "in": 34.23,
+      "out": 38.61
+    },
+    {
+      "in": 45.1,
+      "out": 52.28
+    },
+    {
+      "in": 53.06,
+      "out": 61.43
+    },
+    {
+      "in": 96.34,
+      "out": 107.7
+    },
+    {
+      "in": 311.06,
+      "out": 331.85
+    },
+    {
+      "in": 332.19,
+      "out": 342.31
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "« C'est le CHU ! » 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}
