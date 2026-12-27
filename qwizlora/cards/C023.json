@@ -1,0 +1,13 @@
+{
+ "id": "C023",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "What color are flamingos when they hatch?",
+ "options": [
+  "Pink",
+  "Grey",
+  "Orange"
+ ],
+ "answer": 1,
+ "explain": "Their pink comes later, from their diet."
+}

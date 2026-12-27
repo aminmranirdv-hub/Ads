@@ -1,0 +1,13 @@
+{
+ "id": "C024",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "Which ocean animal has no bones at all?",
+ "options": [
+  "Shark",
+  "Jellyfish",
+  "Dolphin"
+ ],
+ "answer": 1,
+ "explain": "Jellyfish have no bones, brain or heart."
+}

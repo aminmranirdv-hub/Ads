@@ -1,0 +1,13 @@
+{
+ "id": "C021",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "Which bird can't fly but is the fastest runner?",
+ "options": [
+  "Ostrich",
+  "Emu",
+  "Penguin"
+ ],
+ "answer": 0,
+ "explain": "Ostriches can sprint about 70 km/h."
+}
