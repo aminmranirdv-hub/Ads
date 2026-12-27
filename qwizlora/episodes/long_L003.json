@@ -1,0 +1,425 @@
+{
+ "id": "L003",
+ "title": "40-Question Science Quiz 🔬 Can You Beat 30? | QWIZLORA",
+ "thumb_text": "SCIENCE QUIZ",
+ "thumb_sub": "40 questions. 4 rounds.",
+ "thumb_badge": "CAN YOU BEAT 30?",
+ "rounds": [
+  {
+   "name": "Round 1 · Chemistry & Physics",
+   "questions": [
+    {
+     "q": "What is H2O better known as?",
+     "options": [
+      "Salt",
+      "Water",
+      "Oxygen"
+     ],
+     "answer": 1,
+     "explain": "Two hydrogen atoms and one oxygen atom."
+    },
+    {
+     "q": "What gas do humans breathe out?",
+     "options": [
+      "Carbon dioxide",
+      "Helium",
+      "Nitrogen"
+     ],
+     "answer": 0,
+     "explain": "Our cells make CO2 as waste."
+    },
+    {
+     "q": "What is the chemical symbol for iron?",
+     "options": [
+      "Ir",
+      "Fe",
+      "In"
+     ],
+     "answer": 1,
+     "explain": "From the Latin word 'ferrum'."
+    },
+    {
+     "q": "What force pulls objects toward Earth?",
+     "options": [
+      "Magnetism",
+      "Gravity",
+      "Friction"
+     ],
+     "answer": 1,
+     "explain": "Newton described it in the 1680s."
+    },
+    {
+     "q": "What is the freezing point of water in °F?",
+     "options": [
+      "0",
+      "32",
+      "100"
+     ],
+     "answer": 1,
+     "explain": "32°F equals 0°C."
+    },
+    {
+     "q": "TRUE or FALSE: Light travels faster than sound.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "That's why you see lightning before thunder."
+    },
+    {
+     "q": "Which gas makes up most of Earth's air?",
+     "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Argon"
+     ],
+     "answer": 1,
+     "explain": "Nitrogen is about 78% of the air."
+    },
+    {
+     "q": "What is the lightest element?",
+     "options": [
+      "Helium",
+      "Hydrogen",
+      "Lithium"
+     ],
+     "answer": 1,
+     "explain": "Hydrogen is number 1 on the periodic table."
+    },
+    {
+     "q": "Which metal is liquid at room temperature?",
+     "options": [
+      "Mercury",
+      "Lead",
+      "Tin"
+     ],
+     "answer": 0,
+     "explain": "Mercury melts at about -39°C."
+    },
+    {
+     "q": "Which tiny particle has a negative charge?",
+     "options": [
+      "Proton",
+      "Electron",
+      "Neutron"
+     ],
+     "answer": 1,
+     "explain": "Electrons orbit the nucleus of an atom."
+    }
+   ]
+  },
+  {
+   "name": "Round 2 · Earth & Weather",
+   "questions": [
+    {
+     "q": "What is the hot liquid rock inside a volcano?",
+     "options": [
+      "Lava",
+      "Magma",
+      "Ash"
+     ],
+     "answer": 1,
+     "explain": "It's called lava once it reaches the surface."
+    },
+    {
+     "q": "What do you call frozen rain?",
+     "options": [
+      "Hail",
+      "Sleet",
+      "Snow"
+     ],
+     "answer": 1,
+     "explain": "Sleet is rain that freezes as it falls."
+    },
+    {
+     "q": "Which layer of Earth do we live on?",
+     "options": [
+      "Mantle",
+      "Crust",
+      "Core"
+     ],
+     "answer": 1,
+     "explain": "The crust is Earth's thin outer shell."
+    },
+    {
+     "q": "What instrument measures earthquakes?",
+     "options": [
+      "Barometer",
+      "Seismograph",
+      "Thermometer"
+     ],
+     "answer": 1,
+     "explain": "It records ground shaking."
+    },
+    {
+     "q": "What causes ocean tides mainly?",
+     "options": [
+      "Wind",
+      "The Moon",
+      "Earthquakes"
+     ],
+     "answer": 1,
+     "explain": "The Moon's gravity pulls on the oceans."
+    },
+    {
+     "q": "TRUE or FALSE: Lightning can strike the same place twice.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Tall buildings are hit many times a year."
+    },
+    {
+     "q": "What is the outermost layer of Earth's air called?",
+     "options": [
+      "Exosphere",
+      "Stratosphere",
+      "Troposphere"
+     ],
+     "answer": 0,
+     "explain": "It slowly fades into space."
+    },
+    {
+     "q": "What type of cloud brings thunderstorms?",
+     "options": [
+      "Cirrus",
+      "Cumulonimbus",
+      "Stratus"
+     ],
+     "answer": 1,
+     "explain": "Tall towers of cloud, up to 12 km high."
+    },
+    {
+     "q": "Which country has the most active volcanoes?",
+     "options": [
+      "Indonesia",
+      "Italy",
+      "Japan"
+     ],
+     "answer": 0,
+     "explain": "Indonesia has about 120 active volcanoes."
+    },
+    {
+     "q": "How old is planet Earth, roughly?",
+     "options": [
+      "4.5 billion years",
+      "1 million years",
+      "100 billion years"
+     ],
+     "answer": 0,
+     "explain": "Dated using rocks and meteorites."
+    }
+   ]
+  },
+  {
+   "name": "Round 3 · Plants & Animals",
+   "questions": [
+    {
+     "q": "What do bees collect from flowers?",
+     "options": [
+      "Nectar",
+      "Seeds",
+      "Bark"
+     ],
+     "answer": 0,
+     "explain": "They turn nectar into honey."
+    },
+    {
+     "q": "What is a baby frog called?",
+     "options": [
+      "Cub",
+      "Tadpole",
+      "Kid"
+     ],
+     "answer": 1,
+     "explain": "Tadpoles live in water before growing legs."
+    },
+    {
+     "q": "Which part of a plant grows underground?",
+     "options": [
+      "Leaf",
+      "Root",
+      "Petal"
+     ],
+     "answer": 1,
+     "explain": "Roots take in water and minerals."
+    },
+    {
+     "q": "What do caterpillars turn into?",
+     "options": [
+      "Beetles",
+      "Butterflies",
+      "Spiders"
+     ],
+     "answer": 1,
+     "explain": "Inside a chrysalis, they transform."
+    },
+    {
+     "q": "Which animal is known as the king of the jungle?",
+     "options": [
+      "Tiger",
+      "Lion",
+      "Gorilla"
+     ],
+     "answer": 1,
+     "explain": "Though lions mostly live in grasslands!"
+    },
+    {
+     "q": "TRUE or FALSE: Tomatoes are a fruit.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Botanically, they hold seeds, so: fruit."
+    },
+    {
+     "q": "What do you call an animal that eats only plants?",
+     "options": [
+      "Carnivore",
+      "Herbivore",
+      "Omnivore"
+     ],
+     "answer": 1,
+     "explain": "Cows and rabbits are herbivores."
+    },
+    {
+     "q": "Which is the tallest tree species?",
+     "options": [
+      "Oak",
+      "Coast redwood",
+      "Pine"
+     ],
+     "answer": 1,
+     "explain": "Some reach over 115 m in California."
+    },
+    {
+     "q": "How many hearts does an earthworm have?",
+     "options": [
+      "1",
+      "5",
+      "10"
+     ],
+     "answer": 1,
+     "explain": "It has five heart-like pumps called arches."
+    },
+    {
+     "q": "Which plant can grow almost 1 m in one day?",
+     "options": [
+      "Bamboo",
+      "Sunflower",
+      "Cactus"
+     ],
+     "answer": 0,
+     "explain": "Some bamboo grows about 91 cm a day."
+    }
+   ]
+  },
+  {
+   "name": "Round 4 · Space & the Human Body",
+   "questions": [
+    {
+     "q": "What is the closest planet to Earth on average?",
+     "options": [
+      "Venus",
+      "Mercury",
+      "Mars"
+     ],
+     "answer": 1,
+     "explain": "Mercury stays closest to us on average."
+    },
+    {
+     "q": "What is the biggest muscle in the body?",
+     "options": [
+      "Biceps",
+      "Gluteus maximus",
+      "Heart"
+     ],
+     "answer": 1,
+     "explain": "The muscle in your buttocks."
+    },
+    {
+     "q": "Which vitamin does sunlight help your body make?",
+     "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D"
+     ],
+     "answer": 2,
+     "explain": "Your skin makes it in sunlight."
+    },
+    {
+     "q": "About how hot is the Sun's surface?",
+     "options": [
+      "550°C",
+      "5,500°C",
+      "55,000°C"
+     ],
+     "answer": 1,
+     "explain": "The core is far hotter: about 15 million °C."
+    },
+    {
+     "q": "What do red blood cells carry?",
+     "options": [
+      "Oxygen",
+      "Food",
+      "Water"
+     ],
+     "answer": 0,
+     "explain": "Thanks to a protein called hemoglobin."
+    },
+    {
+     "q": "TRUE or FALSE: Astronauts grow taller in space.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Their spines stretch without gravity."
+    },
+    {
+     "q": "Which planet has the most moons known?",
+     "options": [
+      "Jupiter",
+      "Saturn",
+      "Earth"
+     ],
+     "answer": 1,
+     "explain": "Saturn has well over 100 known moons."
+    },
+    {
+     "q": "How long is one day on Venus vs its year?",
+     "options": [
+      "Shorter",
+      "Longer",
+      "Equal"
+     ],
+     "answer": 1,
+     "explain": "A Venus day is longer than its year!"
+    },
+    {
+     "q": "Which organ uses about 20% of your energy?",
+     "options": [
+      "Heart",
+      "Brain",
+      "Liver"
+     ],
+     "answer": 1,
+     "explain": "The brain is about 2% of body weight."
+    },
+    {
+     "q": "Which is the coldest planet in our solar system?",
+     "options": [
+      "Neptune",
+      "Uranus",
+      "Pluto"
+     ],
+     "answer": 1,
+     "explain": "Uranus hit about -224°C."
+    }
+   ]
+  }
+ ]
+}
