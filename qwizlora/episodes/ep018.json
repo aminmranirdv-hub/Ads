@@ -1,0 +1,55 @@
+{
+ "id": "018",
+ "title": "Ocean Quiz 🌊 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "How much of Earth's surface is covered by oceans?",
+   "options": [
+    "About 50%",
+    "About 71%",
+    "About 90%"
+   ],
+   "answer": 1,
+   "explain": "Oceans cover roughly 71% of Earth."
+  },
+  {
+   "q": "What is the deepest point in the ocean called?",
+   "options": [
+    "Challenger Deep",
+    "Blue Hole",
+    "Abyss Point"
+   ],
+   "answer": 0,
+   "explain": "In the Mariana Trench, nearly 11 km deep."
+  },
+  {
+   "q": "TRUE or FALSE: A starfish has no brain.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "It uses a nerve network instead."
+  },
+  {
+   "q": "Which is the smallest ocean?",
+   "options": [
+    "Indian",
+    "Arctic",
+    "Southern"
+   ],
+   "answer": 1,
+   "explain": "The Arctic Ocean is the smallest and shallowest."
+  },
+  {
+   "q": "How many arms does a typical starfish have?",
+   "options": [
+    "3",
+    "5",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Most have five, some have up to 40!"
+  }
+ ]
+}
