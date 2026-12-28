@@ -1,0 +1,55 @@
+{
+ "id": "021",
+ "title": "Time Quiz ⏰ Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many months have 31 days?",
+   "options": [
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Jan, Mar, May, Jul, Aug, Oct and Dec."
+  },
+  {
+   "q": "Which month has the fewest days?",
+   "options": [
+    "February",
+    "April",
+    "June"
+   ],
+   "answer": 0,
+   "explain": "28 days, or 29 in a leap year."
+  },
+  {
+   "q": "TRUE or FALSE: A century is 100 years.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "A millennium is 1,000 years."
+  },
+  {
+   "q": "How many weeks are in one year?",
+   "options": [
+    "48",
+    "52",
+    "56"
+   ],
+   "answer": 1,
+   "explain": "52 weeks plus 1 or 2 days."
+  },
+  {
+   "q": "How many seconds are in one hour?",
+   "options": [
+    "600",
+    "3,600",
+    "6,000"
+   ],
+   "answer": 1,
+   "explain": "60 seconds × 60 minutes."
+  }
+ ]
+}
