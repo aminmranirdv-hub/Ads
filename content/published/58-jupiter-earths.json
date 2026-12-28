@@ -1,0 +1,6 @@
+{"brand":"ZOOM OUT · TO SCALE #38","theme":"space","cover":"How many Earths fit inside Jupiter?","title":"About 1,300 Earths could fit inside Jupiter",
+"scenes":[
+{"say":"How many Earths could fit inside Jupiter? Guess before the answer.","big":"Earths in Jupiter?","sub":"Guess before the answer","visual":"planets","objs":[["Jupiter",11,[210,160,110],"jupiter"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"Jupiter is about eleven times wider than Earth.","big":"11x wider","sub":"Jupiter vs Earth"},
+{"say":"So by volume, about one thousand three hundred Earths could fit inside it.","big":"About 1,300","count":true,"sub":"Earths inside Jupiter"},
+{"say":"Follow for part two: how many Jupiters fit inside the Sun.","big":"Part 2 next","sub":"Follow so you don't miss it"}]}
