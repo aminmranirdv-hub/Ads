@@ -1,0 +1,13 @@
+{
+ "id": "C025",
+ "kind": "QUIZ",
+ "category": "Food",
+ "q": "Which country first grew potatoes?",
+ "options": [
+  "Ireland",
+  "Peru",
+  "USA"
+ ],
+ "answer": 1,
+ "explain": "Potatoes were first grown in the Andes."
+}

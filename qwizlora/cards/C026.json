@@ -1,0 +1,12 @@
+{
+ "id": "C026",
+ "kind": "TRUE OR FALSE",
+ "category": "Food",
+ "q": "White chocolate contains cocoa solids.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 1,
+ "explain": "It's made from cocoa butter, not cocoa solids."
+}

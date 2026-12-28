@@ -1,0 +1,13 @@
+{
+ "id": "C028",
+ "kind": "QUIZ",
+ "category": "Food",
+ "q": "Which nut is used to make marzipan?",
+ "options": [
+  "Almond",
+  "Peanut",
+  "Cashew"
+ ],
+ "answer": 0,
+ "explain": "Marzipan is almond paste with sugar."
+}

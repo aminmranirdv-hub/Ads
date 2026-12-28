@@ -1,0 +1,13 @@
+{
+ "id": "C027",
+ "kind": "QUIZ",
+ "category": "Food",
+ "q": "What is the main ingredient in guacamole?",
+ "options": [
+  "Avocado",
+  "Pea",
+  "Cucumber"
+ ],
+ "answer": 0,
+ "explain": "Guacamole comes from Mexico."
+}
