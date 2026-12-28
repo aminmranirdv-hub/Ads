@@ -50,3 +50,10 @@ Scouting for next weeks: winners of "La Relève de Ouf par MACIF" (Montreux Come
 ### DM list, week of 2026-11-23 (Monday refresh; find handles on their official accounts, never guess)
 Emerging/mid comedians, FR + African francophone (our FB audience: Cameroon 19 %, DR Congo 8.5 %):
 Le Magnific · Moussa Petit Sergent · Agalawal · Digbeu Cravate · Michel Gohou · Eric Blanc · Tarek Boudali-style clean acts: Djimo · Kader Bueno · Haroun · Fary
+
+## Outreach 2026-12-28 (Monday) – 10 emerging comedians to DM (handles to be looked up manually, none invented)
+FR: Pierre Thevenoux, Alexandre Kominek, Laura Felpin, Marie Reno, Roman Frayssinet
+BE: Fanny Ruwet
+QC: Sam Breton, Adib Alkhalidey, Katherine Levac
+CH: Blaise Bersinger
+Pitch: collab/duet on their best 60-80 s bit with bilingual FR/EN subs; we credit them in the caption.

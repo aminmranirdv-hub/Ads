@@ -1507,5 +1507,15 @@
    "TIKTOK",
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "project": "00_poll",
+  "postId": "e133722b-9493-4499-a406-cb3726c37679",
+  "publishAt": "2026-12-28T20:30:00Z",
+  "platforms": [
+   "FACEBOOK"
+  ],
+  "type": "poll rencontrer un humoriste"
  }
 ]
