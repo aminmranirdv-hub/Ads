@@ -1,0 +1,130 @@
+{
+  "concept_id": "RZ049",
+  "title": "The Second Sunrise",
+  "rule": "One morning, two suns rise. Only one of them is real.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 28,
+  "status": "scripted",
+  "cover_text": "THE SECOND SUNRISE",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 4,
+      "narration": "This morning, two suns rose over the city.",
+      "on_screen_text": "TWO SUNS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "two suns.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sun",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 4,
+      "end": 9,
+      "narration": "The news called it a reflection. But one sun didn't cast any shadows.",
+      "on_screen_text": "NO SHADOWS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "no shadows.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sun",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 9,
+      "end": 14,
+      "narration": "People who stood in its light started to forget. Their names. Their homes.",
+      "on_screen_text": "THEY FORGOT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "they forgot.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sun",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 14,
+      "end": 18,
+      "narration": "Nora covered every window and waited for night. Night never came.",
+      "on_screen_text": "NIGHT NEVER CAME.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "night never came.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sun",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 18,
+      "end": 24,
+      "narration": "When she finally looked, the second sun had a face. And it was looking for her.",
+      "on_screen_text": "IT HAD A FACE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "it had a face.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sun",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 24,
+      "end": 28,
+      "narration": "Rule Zero. Which sun would you trust?",
+      "on_screen_text": "WHICH SUN?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "which sun?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sun",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "This morning, two suns rose. \ud83d\udd34\n\nWhich sun would you trust?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

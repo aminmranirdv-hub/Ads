@@ -1,0 +1,130 @@
+{
+  "concept_id": "RZ051",
+  "title": "The Room That Grows",
+  "rule": "Every time you lie, your room grows one step bigger.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 29,
+  "status": "scripted",
+  "cover_text": "THE ROOM THAT GROWS",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 4,
+      "narration": "Every time Ava lies, her bedroom grows one step bigger.",
+      "on_screen_text": "ONE LIE. ONE STEP.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "one lie. one step.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "room",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 4,
+      "end": 9,
+      "narration": "Little lies at first. I'm fine. I did my homework. The room stretched quietly.",
+      "on_screen_text": "\"I'M FINE.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "\"i'm fine.\"",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "room",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 9,
+      "end": 14,
+      "narration": "Soon her door was a long walk away. Her parents' voices sounded distant.",
+      "on_screen_text": "THE DOOR WAS FAR AWAY.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "the door was far away.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "room",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 14,
+      "end": 19,
+      "narration": "She tried to tell the truth. But the room had learned to lie back.",
+      "on_screen_text": "THE ROOM LIED BACK.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "the room lied back.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "room",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 19,
+      "end": 25,
+      "narration": "Now there are two Avas. One downstairs, smiling at dinner. One still walking toward the door.",
+      "on_screen_text": "TWO AVAS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "two avas.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "room",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 25,
+      "end": 29,
+      "narration": "Rule Zero. How big would your room be?",
+      "on_screen_text": "HOW BIG IS YOURS?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "how big is yours?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "room",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "Every lie makes her room bigger. \ud83d\udd34\n\nHow big would your room be?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

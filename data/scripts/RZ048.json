@@ -1,0 +1,149 @@
+{
+  "concept_id": "RZ048",
+  "title": "The Silent City",
+  "rule": "In this city, anyone who makes a sound disappears.",
+  "category": "A",
+  "hook_type": "danger",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 33,
+  "status": "scripted",
+  "cover_text": "THE SILENT CITY",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 4,
+      "narration": "In this city, if you make a single sound, you disappear.",
+      "on_screen_text": "ONE SOUND. GONE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "one sound. gone.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "silence",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 4,
+      "end": 8,
+      "narration": "Nobody talks. Nobody laughs. People cross the street on tiptoe.",
+      "on_screen_text": "NOBODY TALKS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "nobody talks.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "silence",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 8,
+      "end": 14,
+      "narration": "Leo had lived here his whole life without a sound. Then his phone began to ring.",
+      "on_screen_text": "HIS PHONE RANG.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "his phone rang.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "silence",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 14,
+      "end": 18,
+      "narration": "The whole street froze. Everyone stared at him, waiting.",
+      "on_screen_text": "EVERYONE WAITED.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "everyone waited.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "silence",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 18,
+      "end": 22,
+      "narration": "But Leo didn't vanish. Everyone else did.",
+      "on_screen_text": "EVERYONE ELSE VANISHED.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "everyone else vanished.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "silence",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "twist",
+      "start": 22,
+      "end": 29,
+      "narration": "On the screen, the caller's name read: the city. It said, finally. Someone who can hear me.",
+      "on_screen_text": "\"FINALLY.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "\"finally.\"",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "silence",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 7,
+      "phase": "question",
+      "start": 29,
+      "end": 33,
+      "narration": "Rule Zero. Would you answer the call?",
+      "on_screen_text": "WOULD YOU ANSWER?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "would you answer?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "silence",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "In this city, one sound and you vanish. \ud83d\udd34\n\nWould you answer the call?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}
