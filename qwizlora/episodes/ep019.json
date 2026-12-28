@@ -1,0 +1,55 @@
+{
+ "id": "019",
+ "title": "Movie Quiz 🎬 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What is the famous movie award statue called?",
+   "options": [
+    "Emmy",
+    "Oscar",
+    "Grammy"
+   ],
+   "answer": 1,
+   "explain": "The Academy Awards began in 1929."
+  },
+  {
+   "q": "In which US city is Hollywood?",
+   "options": [
+    "Los Angeles",
+    "New York",
+    "Chicago"
+   ],
+   "answer": 0,
+   "explain": "Hollywood is a district of Los Angeles."
+  },
+  {
+   "q": "TRUE or FALSE: The first feature film with sound came out in 1927.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "'The Jazz Singer' opened in October 1927."
+  },
+  {
+   "q": "What does a movie director say to start filming?",
+   "options": [
+    "Cut!",
+    "Action!",
+    "Wrap!"
+   ],
+   "answer": 1,
+   "explain": "'Cut!' stops the take."
+  },
+  {
+   "q": "Which country makes the most films each year?",
+   "options": [
+    "USA",
+    "India",
+    "France"
+   ],
+   "answer": 1,
+   "explain": "India's film industry makes the most films each year."
+  }
+ ]
+}
