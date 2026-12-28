@@ -1,0 +1,78 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-28_04_pascot_supermarche",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Panayotis Pascot - Comment devenir adulte ?",
+    "url": "https://www.youtube.com/watch?v=__qRLmtkEAQ",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "supermarché",
+    "cambriolé",
+    "soviétique"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "panayotis pascot ouvre un supermarché dans sa chambre 😂 #panayotispascot #humour #standup #drole #fyp"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 101.03,
+      "out": 108.2
+    },
+    {
+      "in": 108.52,
+      "out": 128.49
+    },
+    {
+      "in": 178.43,
+      "out": 181.25
+    },
+    {
+      "in": 182.33,
+      "out": 195.39
+    },
+    {
+      "in": 199.55,
+      "out": 207.42
+    },
+    {
+      "in": 209.54,
+      "out": 225.57
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "J'ai ouvert un supermarché à 12 ans 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

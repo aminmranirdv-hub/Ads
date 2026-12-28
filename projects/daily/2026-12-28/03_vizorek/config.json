@@ -1,0 +1,151 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   51,
+   83
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Quel tableau est fauviste ? 🎨",
+ "highlight_words": [
+  "fauviste",
+  "fauve",
+  "douanier"
+ ],
+ "cues": {
+  "51": [
+   "Eh ouais, Montreux, j'ai décidé de vous",
+   "Yes, Montreux, I decided to"
+  ],
+  "52": [
+   "tester, voir si vous étiez fort en art.",
+   "test you, see if you're good at art."
+  ],
+  "53": [
+   "Moi je pense que vous êtes une ville très",
+   "I think you're a very"
+  ],
+  "54": [
+   "culturelle, donc j'ai préparé un quiz.",
+   "cultural city, so I prepared a quiz."
+  ],
+  "55": [
+   "Alors attention, vous faites une seule",
+   "Careful, you're one single"
+  ],
+  "56": [
+   "équipe, je pose les questions et on y va",
+   "team, I ask the questions and off we go"
+  ],
+  "57": [
+   "avec une première question sur l'art,",
+   "with a first question about art,"
+  ],
+  "58": [
+   "attention, attention, j'aime bien cette",
+   "careful, careful, I like this"
+  ],
+  "59": [
+   "belle concentration.",
+   "great concentration."
+  ],
+  "60": [
+   "Lequel des deux est un tableau",
+   "Which of the two is a"
+  ],
+  "61": [
+   "fauviste ?",
+   "fauvist painting?"
+  ],
+  "62": [
+   "Attention,",
+   "Careful,"
+  ],
+  "63": [
+   "il y a un piège.",
+   "there's a trap."
+  ],
+  "64": [
+   "Ne vous jetez pas sur la réponse.",
+   "Don't rush to answer."
+  ],
+  "65": [
+   "Celui-là ? Tout à fait.",
+   "That one? Absolutely."
+  ],
+  "66": [
+   "Très bonne réponse.",
+   "Very good answer."
+  ],
+  "67": [
+   "Il y en a deux ou trois qui se sont sacrifiés pour",
+   "Two or three of you sacrificed yourselves for"
+  ],
+  "68": [
+   "l'équipe. C'est un tableau d'Henri Matisse,",
+   "the team. It's a painting by Henri Matisse,"
+  ],
+  "69": [
+   "La Dame au chapeau.",
+   "Woman with a Hat."
+  ],
+  "70": [
+   "On sent qu'il a vraiment tout donné sur",
+   "You can tell he really gave it all on"
+  ],
+  "71": [
+   "les couleurs, et puis il a pris le premier",
+   "the colors, and then he took the first"
+  ],
+  "72": [
+   "titre qui passait, mais c'est un",
+   "title that came along, but it's a"
+  ],
+  "73": [
+   "tableau fauviste. L'autre, c'est un tableau",
+   "fauvist painting. The other is a painting"
+  ],
+  "74": [
+   "représentant un fauve.",
+   "of a wild beast."
+  ],
+  "75": [
+   "C'était le piège. C'",
+   "That was the trap. It's"
+  ],
+  "76": [
+   "est un tableau du Douanier Rousseau, et ça,",
+   "a painting by Douanier Rousseau, and"
+  ],
+  "77": [
+   "tout le monde le connaît, c'est vraiment le",
+   "everyone knows him, he's really the"
+  ],
+  "78": [
+   "grand peintre naïf, qui probablement était",
+   "great naive painter, who was probably"
+  ],
+  "79": [
+   "plus",
+   "more"
+  ],
+  "80": [
+   "naïf que douanier.",
+   "naive than customs officer."
+  ],
+  "81": [
+   "Très, très mal vu ce que vous avez pensé",
+   "Very, very bad judgment, what you thought"
+  ],
+  "82": [
+   "là. Bon, je vous laisse le point.",
+   "there. Well, I'll give you the point."
+  ],
+  "83": [
+   "Mais attention, là c'était facile.",
+   "But careful, that one was easy."
+  ]
+ },
+ "effects": []
+}

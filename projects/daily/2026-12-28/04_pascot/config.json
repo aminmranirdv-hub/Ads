@@ -1,0 +1,247 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   61,
+   77
+  ],
+  [
+   102,
+   102
+  ],
+  [
+   104,
+   113
+  ],
+  [
+   117,
+   130
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "J'ai ouvert un supermarché à 12 ans 😂",
+ "highlight_words": [
+  "supermarché",
+  "cambriolé",
+  "soviétique"
+ ],
+ "cues": {
+  "61": [
+   "Moi,",
+   "Me,"
+  ],
+  "62": [
+   "à 12 ans par exemple, j'ai voulu très vite",
+   "at 12, for example, I wanted to quickly"
+  ],
+  "63": [
+   "prouver que j'étais un grand,",
+   "prove I was a grown-up,"
+  ],
+  "64": [
+   "j'ai ouvert un supermarché dans ma",
+   "so I opened a supermarket in my"
+  ],
+  "65": [
+   "chambre.",
+   "bedroom."
+  ],
+  "66": [
+   "Parce qu'on était six enfants dans la",
+   "Because there were six kids in the"
+  ],
+  "67": [
+   "famille, et je me suis dit que ça fait six",
+   "family, and I thought that makes six"
+  ],
+  "68": [
+   "clients potentiels.",
+   "potential customers."
+  ],
+  "69": [
+   "Je m'étais compté dedans déjà, pas bon",
+   "I'd counted myself in already, not a good"
+  ],
+  "70": [
+   "business, le gars.",
+   "businessman."
+  ],
+  "71": [
+   "En fait, j'avais vu un site sur",
+   "I'd seen a website on the"
+  ],
+  "72": [
+   "internet où tu pouvais acheter des bonbons",
+   "internet where you could buy candy"
+  ],
+  "73": [
+   "et des chewing-gums en gros, tu vois, ça ne",
+   "and gum in bulk, you see, it didn't"
+  ],
+  "74": [
+   "revenait pas cher.",
+   "cost much."
+  ],
+  "75": [
+   "J'avais demandé à ma mère de m'avancer des",
+   "I'd asked my mum to lend me"
+  ],
+  "76": [
+   "sous et tout, et j'avais ma petite boutique",
+   "some money and all, and I had my little shop"
+  ],
+  "77": [
+   "que j'attendais.",
+   "I was waiting for."
+  ],
+  "78": [
+   "Le matin, je te jure, je me mettais comme",
+   "In the morning, I swear, I'd stand like"
+  ],
+  "79": [
+   "ça dans l'entrée et je faisais :",
+   "this in the hallway and say:"
+  ],
+  "80": [
+   "« Ça vous dit un petit chewing-gum ? »",
+   "\"Fancy a little chewing gum?\""
+  ],
+  "94": [
+   "T'as une prof qui te disait : Panayotis,",
+   "You'd have a teacher saying: Panayotis,"
+  ],
+  "95": [
+   "on peut se concentrer sur le",
+   "can we focus on the"
+  ],
+  "96": [
+   "problème de mathématiques ?",
+   "maths problem?"
+  ],
+  "97": [
+   "Ok.",
+   "Okay."
+  ],
+  "98": [
+   "Donc, Thibault a 12 bonbons et en donne 4",
+   "So, Thibault has 12 candies and gives 4"
+  ],
+  "99": [
+   "à Francis. C'est ma vie !",
+   "to Francis. That's my life!"
+  ],
+  "102": [
+   "Mes frères m'ont cambriolé.",
+   "My brothers robbed me."
+  ],
+  "104": [
+   "Je ne sais pas si c'est eux.",
+   "I don't know if it was them."
+  ],
+  "105": [
+   "Un soir, je rentre, il n'y avait",
+   "One evening I come home, there was"
+  ],
+  "106": [
+   "plus rien. Pendant deux mois, ils avaient",
+   "nothing left. For two months, they had"
+  ],
+  "107": [
+   "l'haleine fraîche.",
+   "fresh breath."
+  ],
+  "108": [
+   "Oh bah alors !",
+   "Oh well then!"
+  ],
+  "109": [
+   "Oh bah alors, tiens, pas besoin de faire",
+   "Oh well, no need for"
+  ],
+  "110": [
+   "une longue enquête.",
+   "a long investigation."
+  ],
+  "111": [
+   "Les bâtards, l'haleine tellement fraîche,",
+   "The bastards, such fresh breath,"
+  ],
+  "112": [
+   "parfois ils étaient dans la même pièce, on",
+   "sometimes they'd be in the same room, we"
+  ],
+  "113": [
+   "avait un peu froid.",
+   "felt a bit cold."
+  ],
+  "114": [
+   "Eh,",
+   "Hey,"
+  ],
+  "115": [
+   "j'étais au bout du rouleau, au bout du",
+   "I was at the end of my rope, at the end of the"
+  ],
+  "116": [
+   "rouleau.",
+   "roll."
+  ],
+  "117": [
+   "Et ma mère, pour me détendre, un jour, elle",
+   "And my mum, to calm me down one day,"
+  ],
+  "118": [
+   "m'a dit : bon écoute, il faut que je t'",
+   "said: listen, I have to"
+  ],
+  "119": [
+   "avoue.",
+   "confess."
+  ],
+  "120": [
+   "Dans tous les cas, c'est moi qui forçais",
+   "In any case, I was the one forcing"
+  ],
+  "121": [
+   "tes frères à aller dans ta boutique.",
+   "your brothers to go into your shop."
+  ],
+  "122": [
+   "Et je leur avançais des sous pour qu'ils y",
+   "And I lent them money so they'd"
+  ],
+  "123": [
+   "achètent des choses.",
+   "buy things there."
+  ],
+  "124": [
+   "J'ai dit : donc,",
+   "I said: so,"
+  ],
+  "125": [
+   "ils achetaient avec tes sous,",
+   "they bought, with your money,"
+  ],
+  "126": [
+   "des trucs que j'avais achetés avec tes",
+   "things I'd bought with your"
+  ],
+  "127": [
+   "sous.",
+   "money."
+  ],
+  "128": [
+   "Elle avait créé un circuit court.",
+   "She'd created a short supply chain."
+  ],
+  "129": [
+   "C'était l'Union soviétique, ça ne pouvait",
+   "It was the Soviet Union, it couldn't"
+  ],
+  "130": [
+   "pas fonctionner.",
+   "work."
+  ]
+ },
+ "effects": []
+}
