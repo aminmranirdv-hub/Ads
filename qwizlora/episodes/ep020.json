@@ -1,0 +1,55 @@
+{
+ "id": "020",
+ "title": "Math Quiz ➗ Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many sides does an octagon have?",
+   "options": [
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Like a stop sign!"
+  },
+  {
+   "q": "What is the Roman numeral for 10?",
+   "options": [
+    "V",
+    "X",
+    "L"
+   ],
+   "answer": 1,
+   "explain": "V = 5, X = 10, L = 50."
+  },
+  {
+   "q": "TRUE or FALSE: 2 is the only even prime number.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Every other even number divides by 2."
+  },
+  {
+   "q": "How many degrees are in a right angle?",
+   "options": [
+    "45",
+    "90",
+    "180"
+   ],
+   "answer": 1,
+   "explain": "A full turn is 360 degrees."
+  },
+  {
+   "q": "What is the square root of 144?",
+   "options": [
+    "11",
+    "12",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "12 × 12 = 144."
+  }
+ ]
+}
