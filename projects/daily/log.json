@@ -1517,5 +1517,25 @@
    "FACEBOOK"
   ],
   "type": "poll rencontrer un humoriste"
+ },
+ {
+  "date": "2026-12-28",
+  "project": "04_pascot_supermarche",
+  "postId": "d5e572e3-6eab-4594-b2fb-0413d107c846",
+  "publishAt": "2026-12-28T12:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "project": "03_vizorek_quiz",
+  "postId": "65348bd4-75ad-4c5e-afe0-b0523a1a29b5",
+  "publishAt": "2026-12-28T17:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]
