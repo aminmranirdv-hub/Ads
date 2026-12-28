@@ -139,3 +139,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-27 PUBLISHED Ahmed Sylla SNL 8FxZldez7gE cues 11-21,38-42,120-136 (TikTok+FB 12:00Z). Rest of the set (Zidane/Black Sama, race bits) skipped.
 2026-12-27 rejected: Blanche Gardin qEQSJbrWLvQ (360p), Gad train Uk5-vy9j-DM (vertical 56 s <60), Gad+Sylla SNL lDorthTFfZ0 (360p), Jamel vPtH0OXsrpg (360p), Jamel 9DkztlDlY64 (1080p but racism/homophobia/handicap bits).
 2026-12-28 imports (1080p): Gala JPR 2015 'L'argent' -ZlVz2wKngw (382 s), 'La colere' cI-PkHfngeo (575 s).
+2026-12-28 JPR sets rejected (garbled joual/guitar songs, sexual bits). Imported 1080p: Vizorek z0hZkBnQnUM (820 s), Pascot __qRLmtkEAQ (227 s).
