@@ -1,0 +1,55 @@
+{
+ "id": "023",
+ "title": "New Year Quiz 🎆 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "In which New York square does a ball drop on New Year's Eve?",
+   "options": [
+    "Union Square",
+    "Times Square",
+    "Madison Square"
+   ],
+   "answer": 1,
+   "explain": "The ball drop began there in 1907."
+  },
+  {
+   "q": "Which song is often sung at midnight on New Year's?",
+   "options": [
+    "Auld Lang Syne",
+    "Jingle Bells",
+    "Happy Birthday"
+   ],
+   "answer": 0,
+   "explain": "A Scottish poem by Robert Burns."
+  },
+  {
+   "q": "TRUE or FALSE: Kiribati is one of the first places to enter the new year.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Its Line Islands are in the earliest time zone."
+  },
+  {
+   "q": "January is named after which Roman god?",
+   "options": [
+    "Jupiter",
+    "Janus",
+    "Mars"
+   ],
+   "answer": 1,
+   "explain": "Janus was the god of beginnings, with two faces."
+  },
+  {
+   "q": "What do people call a promise made for the new year?",
+   "options": [
+    "A resolution",
+    "A wish list",
+    "A pledge card"
+   ],
+   "answer": 0,
+   "explain": "The most common is to exercise more!"
+  }
+ ]
+}
