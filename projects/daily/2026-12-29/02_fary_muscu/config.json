@@ -1,0 +1,235 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   5,
+   10
+  ],
+  [
+   16,
+   23
+  ],
+  [
+   78,
+   109
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Tous les mecs sur ASOS sont musclés 😂",
+ "highlight_words": [
+  "muscu",
+  "ASOS",
+  "biceps"
+ ],
+ "cues": {
+  "2": [
+   "C'est bientôt la fin de l'année,",
+   "The year is almost over,"
+  ],
+  "3": [
+   "j'ai toujours les mêmes résolutions, moi.",
+   "I always have the same resolutions."
+  ],
+  "4": [
+   "Tous les ans, c'est pareil.",
+   "Every year, it's the same."
+  ],
+  "5": [
+   "Tous les ans, c'est aller à la muscu,",
+   "Every year, it's go to the gym,"
+  ],
+  "6": [
+   "prendre de la masse.",
+   "bulk up."
+  ],
+  "7": [
+   "Et tous les ans, c'est ça.",
+   "And every year, it's this."
+  ],
+  "8": [
+   "Mais cette année,",
+   "But this year,"
+  ],
+  "9": [
+   "c'est cette année.",
+   "this is the year."
+  ],
+  "10": [
+   "Ouais, c'est la bonne, je le sens.",
+   "Yeah, this is the one, I can feel it."
+  ],
+  "16": [
+   "Parce que tu sais, quand j'arrive et que",
+   "Because you know, when I arrive and"
+  ],
+  "17": [
+   "je vois tous les mecs qui sont là, qui",
+   "I see all the guys who are there, who"
+  ],
+  "18": [
+   "ont l'habitude,",
+   "are used to it,"
+  ],
+  "19": [
+   "très vite je me dis : j'aurais peut-être dû",
+   "very quickly I think: maybe I should have"
+  ],
+  "20": [
+   "m'entraîner avant de venir.",
+   "trained before coming."
+  ],
+  "21": [
+   "J'ai vu des mecs musclés là-bas, ils ont",
+   "I saw muscular guys there, they have"
+  ],
+  "22": [
+   "des muscles,",
+   "muscles,"
+  ],
+  "23": [
+   "j'ai vu des pieds musclés.",
+   "I saw muscular feet."
+  ],
+  "75": [
+   "Nous aussi, les",
+   "Us too, the"
+  ],
+  "76": [
+   "mannequins, ça nous complexe, on n'en",
+   "models, they give us complexes, we don't"
+  ],
+  "77": [
+   "parle pas.",
+   "talk about it."
+  ],
+  "78": [
+   "Nous aussi on est complexés par les",
+   "We're also complexed by"
+  ],
+  "79": [
+   "mannequins. Par exemple, moi je vais",
+   "models. For example, I go"
+  ],
+  "80": [
+   "acheter sur internet, j'aime bien acheter",
+   "shopping online, I like buying"
+  ],
+  "81": [
+   "sur internet sur ASOS, par exemple,",
+   "online on ASOS, for example,"
+  ],
+  "82": [
+   "et j'aime bien parce que",
+   "and I like it because"
+  ],
+  "83": [
+   "je ne sais pas si ça te fait ça, mais tu sais",
+   "I don't know if it's the same for you, but you know"
+  ],
+  "84": [
+   "des fois quand tu commandes sur internet,",
+   "sometimes when you order online,"
+  ],
+  "85": [
+   "des fois ça met une semaine, dix jours,",
+   "sometimes it takes a week, ten days,"
+  ],
+  "86": [
+   "et des fois tu commandes, tu as",
+   "and sometimes you order, you have"
+  ],
+  "87": [
+   "plein de choses en tête et des fois tu",
+   "a lot on your mind and sometimes you"
+  ],
+  "88": [
+   "oublies que tu as commandé, et du coup",
+   "forget you ordered, and so"
+  ],
+  "89": [
+   "quand ça arrive, j'ai l'impression",
+   "when it arrives, I feel like"
+  ],
+  "90": [
+   "qu'on m'a fait un cadeau.",
+   "someone gave me a gift."
+  ],
+  "91": [
+   "Pourquoi",
+   "Why"
+  ],
+  "92": [
+   "tu connaissais ma pointure ?",
+   "did you know my size?"
+  ],
+  "93": [
+   "Alors que c'était qu'un livreur",
+   "When it was just a delivery guy"
+  ],
+  "94": [
+   "finalement.",
+   "after all."
+  ],
+  "95": [
+   "Par exemple, je vais sur ASOS, tous",
+   "For example, I go on ASOS, all"
+  ],
+  "96": [
+   "les mecs, sans exception, tous les",
+   "the guys, without exception, all the"
+  ],
+  "97": [
+   "modèles, ils sont tous musclés.",
+   "models, they're all muscular."
+  ],
+  "98": [
+   "Ils ont tous des corps incroyables, tous",
+   "They all have incredible bodies, all"
+  ],
+  "99": [
+   "sans exception.",
+   "without exception."
+  ],
+  "100": [
+   "Je vois ça, je me mets moi, un mec normal.",
+   "I see that, I put myself, a normal guy."
+  ],
+  "101": [
+   "Tous sans exception.",
+   "All without exception."
+  ],
+  "102": [
+   "Je suis fou.",
+   "I'm crazy."
+  ],
+  "103": [
+   "Je vais sur ASOS, je veux une chemise, je",
+   "I go on ASOS, I want a shirt, I"
+  ],
+  "104": [
+   "peux faire 120 pages de chemises.",
+   "can browse 120 pages of shirts."
+  ],
+  "105": [
+   "Je les ai toutes faites.",
+   "I did every single page."
+  ],
+  "106": [
+   "Et au bout de 80 pages, ils sont tous",
+   "And after 80 pages, they're all"
+  ],
+  "107": [
+   "musclés, je me rends compte que je ne suis",
+   "muscular, I realize I'm"
+  ],
+  "108": [
+   "même plus en train de chercher une",
+   "not even looking for a"
+  ],
+  "109": [
+   "chemise. Je veux un biceps.",
+   "shirt anymore. I want a biceps."
+  ]
+ },
+ "effects": []
+}

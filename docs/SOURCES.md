@@ -141,3 +141,4 @@ Found with the free WebSearch (never vidiq_youtube_search). Import free with vid
 2026-12-28 imports (1080p): Gala JPR 2015 'L'argent' -ZlVz2wKngw (382 s), 'La colere' cI-PkHfngeo (575 s).
 2026-12-28 JPR sets rejected (garbled joual/guitar songs, sexual bits). Imported 1080p: Vizorek z0hZkBnQnUM (820 s), Pascot __qRLmtkEAQ (227 s).
 2026-12-28 PUBLISHED Pascot __qRLmtkEAQ cues 61-77,102,104-113,117-130 (12:00Z); Vizorek z0hZkBnQnUM cues 51-83 quiz fauvisme (17:00Z). Unused Vizorek: opera/religion bits elsewhere in z0hZkBnQnUM (cues 84+: Magritte/Manzoni/Malevich ok).
+2026-12-29 PUBLISHED: Vizorek z0hZkBnQnUM cues 234-240,242-271 cutter Fontana (07:00Z); Fary IaN9FPfaIdA (1080x1080, Kanbini logo+burned subs -> pre_crop x.05-.8,y0-.76) cues 5-10,16-23,78-109 ASOS (12:00Z). Skipped Fary cues 44-72 (pecs/seins). Rejected: Fary 97A_MH5SVvA (360p, 31 min).

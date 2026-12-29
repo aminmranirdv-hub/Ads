@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.0,
+      "x1": 1.0,
+      "y0": 0.0,
+      "y1": 1.0
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-29_01_vizorek_cutter",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Alex Vizorek - On va parler d'Art (Montreux Comedy)",
+    "url": "https://www.youtube.com/watch?v=z0hZkBnQnUM",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "cutter",
+    "génial",
+    "Fontana"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "alex vizorek : un tableau blanc, un coup de cutter 😂 #alexvizorek #humour #standup #drole #pourtoi"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 538.94,
+      "out": 543.53
+    },
+    {
+      "in": 543.82,
+      "out": 548.12
+    },
+    {
+      "in": 548.5,
+      "out": 556.68
+    },
+    {
+      "in": 557.8,
+      "out": 610.38
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Un tableau blanc avec un coup de cutter 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

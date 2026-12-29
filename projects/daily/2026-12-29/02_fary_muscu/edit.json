@@ -1,0 +1,66 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.05,
+   "x1": 0.8,
+   "y0": 0.0,
+   "y1": 0.76
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-29_02_fary_asos",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Fary - Standupper (salle de muscu)",
+  "url": "https://www.youtube.com/watch?v=IaN9FPfaIdA",
+  "channel": "Montreux Comedy"
+ },
+ "highlight_words": [
+  "muscu",
+  "ASOS",
+  "biceps"
+ ],
+ "publishing": {
+  "hooks": [],
+  "youtube_title": "",
+  "caption": "fary et la muscu : « je veux un biceps » 😂 #fary #humour #standup #drole #pourtoi"
+ },
+ "context_note": "Tom Villa, Montreux Comedy",
+ "segments": [
+  {
+   "in": 9.25,
+   "out": 19.41
+  },
+  {
+   "in": 24.63,
+   "out": 40.02
+  },
+  {
+   "in": 144.47,
+   "out": 194.71
+  }
+ ],
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "zooms": [],
+ "sfx": [],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "Tous les mecs sur ASOS sont musclés 😂",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}

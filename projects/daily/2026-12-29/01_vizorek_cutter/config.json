@@ -1,0 +1,171 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   234,
+   240
+  ],
+  [
+   242,
+   271
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Un tableau blanc avec un coup de cutter 😂",
+ "highlight_words": [
+  "cutter",
+  "génial",
+  "Fontana"
+ ],
+ "cues": {
+  "234": [
+   "Voilà. Et là, on est en droit de se dire",
+   "There. And there, you'd think"
+  ],
+  "235": [
+   "qu'on est arrivé au bout du bout !",
+   "we've reached the very end!"
+  ],
+  "236": [
+   "C'était très mal connaître Lucio",
+   "That's badly underestimating Lucio"
+  ],
+  "237": [
+   "Fontana,",
+   "Fontana,"
+  ],
+  "238": [
+   "qui s'est quand même posé la question.",
+   "who still asked himself the question."
+  ],
+  "239": [
+   "Il s'est dit : comment est-ce que je peux",
+   "He thought: how can I"
+  ],
+  "240": [
+   "aller plus loin que nulle part ?",
+   "go further than nowhere?"
+  ],
+  "242": [
+   "Il s'est dit :",
+   "He thought:"
+  ],
+  "243": [
+   "qu'est-ce qui est mieux qu'un tableau",
+   "what's better than a"
+  ],
+  "244": [
+   "blanc ?",
+   "white painting?"
+  ],
+  "245": [
+   "Un tableau blanc avec un coup de",
+   "A white painting with a slash of"
+  ],
+  "246": [
+   "cutter.",
+   "a cutter."
+  ],
+  "247": [
+   "C'est génial !",
+   "It's brilliant!"
+  ],
+  "248": [
+   "C'est génial !",
+   "It's brilliant!"
+  ],
+  "249": [
+   "Et puis, c'est relativement pratique.",
+   "And it's relatively convenient."
+  ],
+  "250": [
+   "Il arrive vers 9 heures à l'atelier.",
+   "He arrives at the studio around 9."
+  ],
+  "251": [
+   "À 9 heures 10, le tableau est terminé.",
+   "By 9:10, the painting is done."
+  ],
+  "252": [
+   "Il peut aller prendre l'apéro avec les",
+   "He can go have drinks with"
+  ],
+  "253": [
+   "amis, tout ça.",
+   "friends and all that."
+  ],
+  "254": [
+   "Et là, dans la salle, il y a des gens de",
+   "And in the room, there are leftists"
+  ],
+  "255": [
+   "gauche qui se posent la question :",
+   "who wonder:"
+  ],
+  "256": [
+   "mais comment est-ce qu'un artiste peut",
+   "but how can an artist"
+  ],
+  "257": [
+   "faire pour passer à travers une toile ?",
+   "manage to go through a canvas?"
+  ],
+  "258": [
+   "Il y a des gens de droite qui se disent :",
+   "There are right-wingers who think:"
+  ],
+  "259": [
+   "mais combien ça peut valoir ?",
+   "but how much could it be worth?"
+  ],
+  "260": [
+   "Un truc pareil.",
+   "A thing like that."
+  ],
+  "261": [
+   "Non mais c'est intéressant, ce sont tous des",
+   "No, but it's interesting, they're all"
+  ],
+  "262": [
+   "questionnements intéressants.",
+   "interesting questions."
+  ],
+  "263": [
+   "Et le lendemain, le gars revient au",
+   "And the next day, the guy comes back to"
+  ],
+  "264": [
+   "travail à 9 heures.",
+   "work at 9."
+  ],
+  "265": [
+   "Et il se dit : qu'est-ce qui est mieux qu'un",
+   "And he thinks: what's better than a"
+  ],
+  "266": [
+   "tableau blanc avec un coup de cutter",
+   "white painting with one cutter slash"
+  ],
+  "267": [
+   "dedans ? Un tableau blanc avec,",
+   "in it? A white painting with,"
+  ],
+  "268": [
+   "mais non ! Trois coups de cutter dedans !",
+   "no wait! Three cutter slashes in it!"
+  ],
+  "269": [
+   "Mais les artistes sont surprenants, on",
+   "But artists are surprising, you"
+  ],
+  "270": [
+   "les attend là, ils sont là, tac-tac !",
+   "expect them here, they're there, slash-slash!"
+  ],
+  "271": [
+   "C'est génial !",
+   "It's brilliant!"
+  ]
+ },
+ "effects": []
+}

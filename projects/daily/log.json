@@ -1537,5 +1537,25 @@
    "TIKTOK",
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "project": "01_vizorek_cutter",
+  "postId": "6de111b3-f885-45e7-a1b4-9c6effeeee2e",
+  "publishAt": "2026-12-29T07:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "project": "02_fary_asos",
+  "postId": "a7678593-77f4-40c7-8994-e86d14da684a",
+  "publishAt": "2026-12-29T12:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]
