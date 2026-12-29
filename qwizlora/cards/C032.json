@@ -1,0 +1,13 @@
+{
+ "id": "C032",
+ "kind": "QUIZ",
+ "category": "Games",
+ "q": "In chess, which piece can only move diagonally?",
+ "options": [
+  "Rook",
+  "Bishop",
+  "Knight"
+ ],
+ "answer": 1,
+ "explain": "Each bishop stays on one color."
+}

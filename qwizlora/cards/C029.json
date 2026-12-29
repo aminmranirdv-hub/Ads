@@ -1,0 +1,13 @@
+{
+ "id": "C029",
+ "kind": "QUIZ",
+ "category": "Games",
+ "q": "How many cards are in a standard deck (no jokers)?",
+ "options": [
+  "48",
+  "52",
+  "54"
+ ],
+ "answer": 1,
+ "explain": "4 suits of 13 cards."
+}

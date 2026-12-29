@@ -1,0 +1,12 @@
+{
+ "id": "C030",
+ "kind": "TRUE OR FALSE",
+ "category": "Games",
+ "q": "Opposite sides of a standard die always add up to 7.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "1\u20136, 2\u20135 and 3\u20134."
+}

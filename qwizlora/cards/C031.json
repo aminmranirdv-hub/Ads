@@ -1,0 +1,13 @@
+{
+ "id": "C031",
+ "kind": "QUIZ",
+ "category": "Games",
+ "q": "How many pins are used in ten-pin bowling?",
+ "options": [
+  "9",
+  "10",
+  "12"
+ ],
+ "answer": 1,
+ "explain": "Hence the name ten-pin!"
+}
