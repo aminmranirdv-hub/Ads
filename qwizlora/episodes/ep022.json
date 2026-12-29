@@ -1,0 +1,55 @@
+{
+ "id": "022",
+ "title": "Dinosaur Quiz 🦖 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What does the word 'dinosaur' mean?",
+   "options": [
+    "Terrible lizard",
+    "Giant bird",
+    "Old dragon"
+   ],
+   "answer": 0,
+   "explain": "Coined by Richard Owen in 1842."
+  },
+  {
+   "q": "Which dinosaur had three horns on its face?",
+   "options": [
+    "Stegosaurus",
+    "Triceratops",
+    "Velociraptor"
+   ],
+   "answer": 1,
+   "explain": "Its name means 'three-horned face'."
+  },
+  {
+   "q": "TRUE or FALSE: Birds are living dinosaurs.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Birds evolved from theropod dinosaurs."
+  },
+  {
+   "q": "What do scientists who study fossils call themselves?",
+   "options": [
+    "Geologists",
+    "Paleontologists",
+    "Botanists"
+   ],
+   "answer": 1,
+   "explain": "Paleontology studies ancient life."
+  },
+  {
+   "q": "About when did most dinosaurs die out?",
+   "options": [
+    "66 million years ago",
+    "6,000 years ago",
+    "1 billion years ago"
+   ],
+   "answer": 0,
+   "explain": "Likely after a giant asteroid impact."
+  }
+ ]
+}
