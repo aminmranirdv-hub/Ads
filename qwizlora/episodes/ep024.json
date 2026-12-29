@@ -1,0 +1,55 @@
+{
+ "id": "024",
+ "title": "Transport Quiz 🚕 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What color are most New York City taxis?",
+   "options": [
+    "Yellow",
+    "Green",
+    "Black"
+   ],
+   "answer": 0,
+   "explain": "Yellow cabs became the NYC standard."
+  },
+  {
+   "q": "How many wheels does a tricycle have?",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "'Tri' means three."
+  },
+  {
+   "q": "TRUE or FALSE: The Concorde flew faster than the speed of sound.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "It cruised at about twice the speed of sound."
+  },
+  {
+   "q": "Which country is home to the bullet train 'Shinkansen'?",
+   "options": [
+    "China",
+    "Japan",
+    "Germany"
+   ],
+   "answer": 1,
+   "explain": "It opened in 1964."
+  },
+  {
+   "q": "In the UK, which side of the road do people drive on?",
+   "options": [
+    "Left",
+    "Right",
+    "Either"
+   ],
+   "answer": 0,
+   "explain": "So do Australia and New Zealand."
+  }
+ ]
+}
