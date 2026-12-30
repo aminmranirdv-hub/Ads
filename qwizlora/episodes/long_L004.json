@@ -1,0 +1,425 @@
+{
+ "id": "L004",
+ "title": "40-Question General Knowledge Quiz 🧠 Can You Beat 30? | QWIZLORA",
+ "thumb_text": "GENERAL KNOWLEDGE",
+ "thumb_sub": "40 questions. 4 rounds.",
+ "thumb_badge": "CAN YOU BEAT 30?",
+ "rounds": [
+  {
+   "name": "Round 1 · Everyday Things",
+   "questions": [
+    {
+     "q": "How many hours are in two days?",
+     "options": [
+      "24",
+      "48",
+      "72"
+     ],
+     "answer": 1,
+     "explain": "24 hours × 2."
+    },
+    {
+     "q": "What do you call a baby cat?",
+     "options": [
+      "Puppy",
+      "Kitten",
+      "Cub"
+     ],
+     "answer": 1,
+     "explain": "Kittens open their eyes after about a week."
+    },
+    {
+     "q": "Which shape has three sides?",
+     "options": [
+      "Square",
+      "Triangle",
+      "Circle"
+     ],
+     "answer": 1,
+     "explain": "All its angles add up to 180°."
+    },
+    {
+     "q": "What color do you get mixing red and white?",
+     "options": [
+      "Pink",
+      "Purple",
+      "Orange"
+     ],
+     "answer": 0,
+     "explain": "Adding white makes a 'tint'."
+    },
+    {
+     "q": "Which tool do you use to see far-off stars?",
+     "options": [
+      "Microscope",
+      "Telescope",
+      "Periscope"
+     ],
+     "answer": 1,
+     "explain": "Galileo improved it in 1609."
+    },
+    {
+     "q": "TRUE or FALSE: A tomato plant is related to the potato.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Both belong to the nightshade family."
+    },
+    {
+     "q": "How many zeros are in one million?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 1,
+     "explain": "1,000,000."
+    },
+    {
+     "q": "Which metal is used in most electrical wires?",
+     "options": [
+      "Copper",
+      "Gold",
+      "Lead"
+     ],
+     "answer": 0,
+     "explain": "Copper is cheap and conducts very well."
+    },
+    {
+     "q": "Which day comes after Thursday?",
+     "options": [
+      "Wednesday",
+      "Friday",
+      "Saturday"
+     ],
+     "answer": 1,
+     "explain": "Friday is named after the goddess Frigg."
+    },
+    {
+     "q": "Which fruit has its seeds on the outside?",
+     "options": [
+      "Strawberry",
+      "Cherry",
+      "Grape"
+     ],
+     "answer": 0,
+     "explain": "About 200 seeds per strawberry!"
+    }
+   ]
+  },
+  {
+   "name": "Round 2 · History",
+   "questions": [
+    {
+     "q": "Which ancient people built the pyramids of Giza?",
+     "options": [
+      "Romans",
+      "Egyptians",
+      "Greeks"
+     ],
+     "answer": 1,
+     "explain": "Built around 4,500 years ago."
+    },
+    {
+     "q": "Who was the first woman to fly solo across the Atlantic?",
+     "options": [
+      "Amelia Earhart",
+      "Marie Curie",
+      "Rosa Parks"
+     ],
+     "answer": 0,
+     "explain": "She did it in 1932."
+    },
+    {
+     "q": "In which country did the Industrial Revolution begin?",
+     "options": [
+      "France",
+      "Britain",
+      "USA"
+     ],
+     "answer": 1,
+     "explain": "It began in the late 1700s."
+    },
+    {
+     "q": "What was the Roman name for London?",
+     "options": [
+      "Londinium",
+      "Lutetia",
+      "Eboracum"
+     ],
+     "answer": 0,
+     "explain": "Founded by the Romans around AD 47."
+    },
+    {
+     "q": "Which wall split a German city from 1961 to 1989?",
+     "options": [
+      "Hadrian's Wall",
+      "Berlin Wall",
+      "Great Wall"
+     ],
+     "answer": 1,
+     "explain": "Its fall led to German reunification."
+    },
+    {
+     "q": "TRUE or FALSE: The Great Fire of London happened in 1666.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "It burned for about four days."
+    },
+    {
+     "q": "Who wrote 'Romeo and Juliet'?",
+     "options": [
+      "Charles Dickens",
+      "William Shakespeare",
+      "Jane Austen"
+     ],
+     "answer": 1,
+     "explain": "Written in the 1590s."
+    },
+    {
+     "q": "Which empire was ruled by Genghis Khan?",
+     "options": [
+      "Ottoman",
+      "Mongol",
+      "Persian"
+     ],
+     "answer": 1,
+     "explain": "It became the largest land empire ever."
+    },
+    {
+     "q": "Which country first gave women the vote nationally?",
+     "options": [
+      "New Zealand",
+      "USA",
+      "UK"
+     ],
+     "answer": 0,
+     "explain": "New Zealand did it in 1893."
+    },
+    {
+     "q": "Oxford University is older than which empire?",
+     "options": [
+      "Aztec",
+      "Roman",
+      "Greek"
+     ],
+     "answer": 0,
+     "explain": "Teaching at Oxford began by 1096."
+    }
+   ]
+  },
+  {
+   "name": "Round 3 · Sports & Games",
+   "questions": [
+    {
+     "q": "How many players are on a basketball team on court?",
+     "options": [
+      "5",
+      "6",
+      "11"
+     ],
+     "answer": 0,
+     "explain": "Each team has five on the court."
+    },
+    {
+     "q": "Which sport uses a shuttlecock?",
+     "options": [
+      "Tennis",
+      "Badminton",
+      "Squash"
+     ],
+     "answer": 1,
+     "explain": "It can fly over 400 km/h when smashed."
+    },
+    {
+     "q": "In which sport do you hit a home run?",
+     "options": [
+      "Cricket",
+      "Baseball",
+      "Hockey"
+     ],
+     "answer": 1,
+     "explain": "Over the outfield fence!"
+    },
+    {
+     "q": "How long is an Olympic swimming pool?",
+     "options": [
+      "25 m",
+      "50 m",
+      "100 m"
+     ],
+     "answer": 1,
+     "explain": "Olympic pools are 50 meters long."
+    },
+    {
+     "q": "Which country invented the sport of rugby?",
+     "options": [
+      "England",
+      "New Zealand",
+      "Australia"
+     ],
+     "answer": 0,
+     "explain": "Named after Rugby School."
+    },
+    {
+     "q": "TRUE or FALSE: Ice hockey pucks are frozen before games.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 0,
+     "explain": "Cold pucks bounce less."
+    },
+    {
+     "q": "What is the highest score in a single darts throw?",
+     "options": [
+      "50",
+      "60",
+      "100"
+     ],
+     "answer": 1,
+     "explain": "Treble 20 = 60 points."
+    },
+    {
+     "q": "How many points is a touchdown worth in American football?",
+     "options": [
+      "3",
+      "6",
+      "7"
+     ],
+     "answer": 1,
+     "explain": "The extra point can add 1 more."
+    },
+    {
+     "q": "Which country has won the most FIFA World Cups?",
+     "options": [
+      "Germany",
+      "Brazil",
+      "Italy"
+     ],
+     "answer": 1,
+     "explain": "Brazil has won five times."
+    },
+    {
+     "q": "Which sport was played on the Moon in 1971?",
+     "options": [
+      "Golf",
+      "Baseball",
+      "Tennis"
+     ],
+     "answer": 0,
+     "explain": "Alan Shepard hit golf balls there."
+    }
+   ]
+  },
+  {
+   "name": "Round 4 · Brain Busters",
+   "questions": [
+    {
+     "q": "What is 15% of 200?",
+     "options": [
+      "20",
+      "30",
+      "35"
+     ],
+     "answer": 1,
+     "explain": "0.15 × 200 = 30."
+    },
+    {
+     "q": "Which word is spelled the same backwards?",
+     "options": [
+      "Level",
+      "Lever",
+      "Label"
+     ],
+     "answer": 0,
+     "explain": "That's called a palindrome."
+    },
+    {
+     "q": "What is 7 × 8?",
+     "options": [
+      "54",
+      "56",
+      "64"
+     ],
+     "answer": 1,
+     "explain": "7 × 8 = 56."
+    },
+    {
+     "q": "What comes next: 2, 4, 8, 16, ...?",
+     "options": [
+      "24",
+      "32",
+      "20"
+     ],
+     "answer": 1,
+     "explain": "Each number doubles."
+    },
+    {
+     "q": "Which planet is named after the Roman god of the sea?",
+     "options": [
+      "Neptune",
+      "Mars",
+      "Mercury"
+     ],
+     "answer": 0,
+     "explain": "Discovered in 1846."
+    },
+    {
+     "q": "TRUE or FALSE: Sound can travel through empty space.",
+     "options": [
+      "TRUE",
+      "FALSE"
+     ],
+     "answer": 1,
+     "explain": "Sound needs air, water or a solid to travel."
+    },
+    {
+     "q": "How many sides does a pentagon have?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": 0,
+     "explain": "'Penta' means five."
+    },
+    {
+     "q": "Which number is a 'baker's dozen'?",
+     "options": [
+      "12",
+      "13",
+      "14"
+     ],
+     "answer": 1,
+     "explain": "Bakers added one extra to be safe."
+    },
+    {
+     "q": "What is the longest bone in the human body?",
+     "options": [
+      "Femur",
+      "Spine",
+      "Humerus"
+     ],
+     "answer": 0,
+     "explain": "The thigh bone."
+    },
+    {
+     "q": "If you overtake the 2nd-place runner, what place are you?",
+     "options": [
+      "1st",
+      "2nd",
+      "3rd"
+     ],
+     "answer": 1,
+     "explain": "You take their spot: 2nd!"
+    }
+   ]
+  }
+ ]
+}
