@@ -1,0 +1,55 @@
+{
+ "id": "025",
+ "title": "Bug Quiz 🐞 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which insect makes its own light at night?",
+   "options": [
+    "Firefly",
+    "Moth",
+    "Beetle"
+   ],
+   "answer": 0,
+   "explain": "Fireflies glow using a chemical reaction."
+  },
+  {
+   "q": "Which mosquitoes bite people?",
+   "options": [
+    "Males",
+    "Females",
+    "Both"
+   ],
+   "answer": 1,
+   "explain": "Females need blood to make eggs."
+  },
+  {
+   "q": "TRUE or FALSE: Butterflies taste with their feet.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "They have taste sensors on their feet."
+  },
+  {
+   "q": "How many wings does a bee have?",
+   "options": [
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "Two pairs that hook together in flight."
+  },
+  {
+   "q": "What do you call a group of ants living together?",
+   "options": [
+    "A colony",
+    "A herd",
+    "A flock"
+   ],
+   "answer": 0,
+   "explain": "Some colonies hold millions of ants."
+  }
+ ]
+}
