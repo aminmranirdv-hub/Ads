@@ -1,0 +1,55 @@
+{
+ "id": "027",
+ "title": "Snack Quiz 🍿 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What is the main ingredient in bread?",
+   "options": [
+    "Rice",
+    "Flour",
+    "Corn"
+   ],
+   "answer": 1,
+   "explain": "Usually wheat flour, water and yeast."
+  },
+  {
+   "q": "Popcorn is made from which grain?",
+   "options": [
+    "Wheat",
+    "Corn",
+    "Oats"
+   ],
+   "answer": 1,
+   "explain": "Heat turns the water inside to steam: pop!"
+  },
+  {
+   "q": "TRUE or FALSE: Cotton candy was co-invented by a dentist.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Dentist William Morrison, in 1897."
+  },
+  {
+   "q": "Which ingredient makes bread rise?",
+   "options": [
+    "Salt",
+    "Yeast",
+    "Butter"
+   ],
+   "answer": 1,
+   "explain": "Yeast releases gas bubbles in the dough."
+  },
+  {
+   "q": "What flavor is a classic Italian 'tiramisu'?",
+   "options": [
+    "Coffee",
+    "Strawberry",
+    "Lemon"
+   ],
+   "answer": 0,
+   "explain": "Ladyfingers dipped in coffee."
+  }
+ ]
+}
