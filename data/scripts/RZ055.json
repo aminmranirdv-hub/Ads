@@ -1,0 +1,132 @@
+{
+  "concept_id": "RZ055",
+  "title": "The Elevator to Floor Zero",
+  "rule": "Press zero, and the elevator goes somewhere that isn't in the building.",
+  "category": "A",
+  "hook_type": "danger",
+  "voice_style": "calm",
+  "characters": [
+    "a man named Jay, late twenties, short black hair, white shirt and loose tie"
+  ],
+  "duration": 29,
+  "status": "scripted",
+  "cover_text": "THE ELEVATOR TO FLOOR ZERO",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 5,
+      "narration": "Every elevator in the building has a button for floor zero. Nobody presses it.",
+      "on_screen_text": "FLOOR ZERO.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "floor zero.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "elevator",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 5,
+      "end": 9,
+      "narration": "Jay was late, alone, and curious. He pressed it.",
+      "on_screen_text": "HE PRESSED IT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "he pressed it.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "elevator",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 9,
+      "end": 14,
+      "narration": "The elevator dropped for a full minute. The building only had ten floors.",
+      "on_screen_text": "IT KEPT GOING DOWN.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "it kept going down.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "elevator",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 14,
+      "end": 19,
+      "narration": "The doors opened onto his office. Same desks. Same people. All facing the wall.",
+      "on_screen_text": "ALL FACING THE WALL.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "all facing the wall.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "elevator",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 19,
+      "end": 25,
+      "narration": "His own face turned toward him from his chair. And smiled. Your turn to wait.",
+      "on_screen_text": "\"YOUR TURN.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "\"your turn.\"",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "elevator",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 25,
+      "end": 29,
+      "narration": "Rule Zero. Would you press zero?",
+      "on_screen_text": "WOULD YOU PRESS IT?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "would you press it?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "elevator",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "There's a button for floor zero. Don't press it. \ud83d\udd34\n\nWould you press zero?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

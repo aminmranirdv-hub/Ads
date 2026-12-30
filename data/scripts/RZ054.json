@@ -1,0 +1,132 @@
+{
+  "concept_id": "RZ054",
+  "title": "The Price of Tomorrow",
+  "rule": "A shop sells tomorrow. The price is one memory.",
+  "category": "A",
+  "hook_type": "dilemma",
+  "voice_style": "calm",
+  "characters": [
+    "a man named Marcus, mid thirties, short brown hair, beard, dark wool coat"
+  ],
+  "duration": 29,
+  "status": "scripted",
+  "cover_text": "THE PRICE OF TOMORROW",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 4,
+      "narration": "There's a shop that sells tomorrow. The price is one memory.",
+      "on_screen_text": "IT SELLS TOMORROW.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "it sells tomorrow.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shop",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 4,
+      "end": 9,
+      "narration": "Marcus paid with his first birthday party. He saw tomorrow's lottery numbers.",
+      "on_screen_text": "HE SAW THE NUMBERS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "he saw the numbers.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shop",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 9,
+      "end": 14,
+      "narration": "He came back every night. Rich. Happy. Forgetting a little more each time.",
+      "on_screen_text": "EVERY NIGHT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "every night.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shop",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 14,
+      "end": 20,
+      "narration": "One day, a woman cried when she saw him. He didn't know who she was.",
+      "on_screen_text": "WHO IS SHE?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "who is she?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shop",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 20,
+      "end": 25,
+      "narration": "The shopkeeper smiled. You sold her last week. She was your wife.",
+      "on_screen_text": "SHE WAS HIS WIFE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "she was his wife.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shop",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 25,
+      "end": 29,
+      "narration": "Rule Zero. What memory would you sell?",
+      "on_screen_text": "WHAT WOULD YOU SELL?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "what would you sell?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "shop",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "A shop sells tomorrow. The price is a memory. \ud83d\udd34\n\nWhat memory would you sell?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

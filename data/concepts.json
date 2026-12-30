@@ -1352,5 +1352,83 @@
    "stickman"
   ],
   "experimental": false
+ },
+ {
+  "id": "RZ053",
+  "category": "A",
+  "hook_type": "mystery",
+  "title": "The House on Channel 9",
+  "rule": "Channel 9 shows your house. Live. And someone is inside.",
+  "logline": "Channel 9 is showing her house. Live.",
+  "twist": "She unplugged the TV. The screen stayed on. Now it showed her, from inside the room.",
+  "question": "Would you keep watching?",
+  "scores": {
+   "hook": 17,
+   "curiosity": 14,
+   "emotion": 11,
+   "originality": 13,
+   "visual": 9,
+   "shareability": 8,
+   "clarity": 9,
+   "follow": 4
+  },
+  "tags": [
+   "tv",
+   "30-day-plan",
+   "photoreal"
+  ],
+  "experimental": false
+ },
+ {
+  "id": "RZ054",
+  "category": "A",
+  "hook_type": "dilemma",
+  "title": "The Price of Tomorrow",
+  "rule": "A shop sells tomorrow. The price is one memory.",
+  "logline": "A shop sells tomorrow. The price is a memory.",
+  "twist": "The shopkeeper smiled. You sold her last week. She was your wife.",
+  "question": "What memory would you sell?",
+  "scores": {
+   "hook": 17,
+   "curiosity": 14,
+   "emotion": 11,
+   "originality": 13,
+   "visual": 9,
+   "shareability": 8,
+   "clarity": 9,
+   "follow": 4
+  },
+  "tags": [
+   "shop",
+   "30-day-plan",
+   "photoreal"
+  ],
+  "experimental": false
+ },
+ {
+  "id": "RZ055",
+  "category": "A",
+  "hook_type": "danger",
+  "title": "The Elevator to Floor Zero",
+  "rule": "Press zero, and the elevator goes somewhere that isn't in the building.",
+  "logline": "There's a button for floor zero. Don't press it.",
+  "twist": "His own face turned toward him from his chair. And smiled. Your turn to wait.",
+  "question": "Would you press zero?",
+  "scores": {
+   "hook": 17,
+   "curiosity": 14,
+   "emotion": 11,
+   "originality": 13,
+   "visual": 9,
+   "shareability": 8,
+   "clarity": 9,
+   "follow": 4
+  },
+  "tags": [
+   "elevator",
+   "30-day-plan",
+   "photoreal"
+  ],
+  "experimental": false
  }
 ]

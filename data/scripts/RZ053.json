@@ -1,0 +1,132 @@
+{
+  "concept_id": "RZ053",
+  "title": "The House on Channel 9",
+  "rule": "Channel 9 shows your house. Live. And someone is inside.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [
+    "a young woman named Lena, late twenties, long dark hair, grey hoodie"
+  ],
+  "duration": 28,
+  "status": "scripted",
+  "cover_text": "THE HOUSE ON CHANNEL 9",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 4,
+      "narration": "At 3 a.m., channel 9 started showing Lena's house. Live.",
+      "on_screen_text": "CHANNEL 9 SHOWS HER HOUSE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "channel 9 shows her house.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "tv",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 4,
+      "end": 9,
+      "narration": "The camera was in her living room. But there was no camera there.",
+      "on_screen_text": "THERE'S NO CAMERA.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "there's no camera.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "tv",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 9,
+      "end": 14,
+      "narration": "On screen, a figure stood behind her couch. She turned around. Nothing.",
+      "on_screen_text": "SOMEONE BEHIND HER.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "someone behind her.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "tv",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 14,
+      "end": 18,
+      "narration": "On TV, the figure walked upstairs, toward her bedroom. Toward her.",
+      "on_screen_text": "IT'S COMING UPSTAIRS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "it's coming upstairs.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "tv",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 18,
+      "end": 24,
+      "narration": "She unplugged the TV. The screen stayed on. Now it showed her, from inside the room.",
+      "on_screen_text": "THE SCREEN STAYED ON.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "the screen stayed on.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "tv",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 24,
+      "end": 28,
+      "narration": "Rule Zero. Would you keep watching?",
+      "on_screen_text": "WOULD YOU KEEP WATCHING?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "would you keep watching?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "tv",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "Channel 9 is showing her house. Live. \ud83d\udd34\n\nWould you keep watching?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}
