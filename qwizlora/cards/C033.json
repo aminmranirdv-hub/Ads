@@ -1,0 +1,13 @@
+{
+ "id": "C033",
+ "kind": "QUIZ",
+ "category": "Money",
+ "q": "What is the currency of Japan?",
+ "options": [
+  "Won",
+  "Yen",
+  "Yuan"
+ ],
+ "answer": 1,
+ "explain": "The yen was introduced in 1871."
+}

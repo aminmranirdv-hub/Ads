@@ -1,0 +1,13 @@
+{
+ "id": "C034",
+ "kind": "QUIZ",
+ "category": "Money",
+ "q": "Which country uses the rupee?",
+ "options": [
+  "India",
+  "Brazil",
+  "Egypt"
+ ],
+ "answer": 0,
+ "explain": "Several other countries also use rupees."
+}

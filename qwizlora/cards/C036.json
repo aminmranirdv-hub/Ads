@@ -1,0 +1,13 @@
+{
+ "id": "C036",
+ "kind": "QUIZ",
+ "category": "Money",
+ "q": "How many cents make one US dollar?",
+ "options": [
+  "10",
+  "100",
+  "1,000"
+ ],
+ "answer": 1,
+ "explain": "A quarter is 25 cents."
+}

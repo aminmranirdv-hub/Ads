@@ -1,0 +1,12 @@
+{
+ "id": "C035",
+ "kind": "TRUE OR FALSE",
+ "category": "Money",
+ "q": "The UK uses the euro.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 1,
+ "explain": "The UK uses the pound sterling."
+}
