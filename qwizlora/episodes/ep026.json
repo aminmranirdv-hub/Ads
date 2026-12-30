@@ -1,0 +1,55 @@
+{
+ "id": "026",
+ "title": "Weather Quiz ⛈️ Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What is a scientist who studies weather called?",
+   "options": [
+    "Astronomer",
+    "Meteorologist",
+    "Geologist"
+   ],
+   "answer": 1,
+   "explain": "They forecast tomorrow's weather."
+  },
+  {
+   "q": "Which US region is nicknamed 'Tornado Alley'?",
+   "options": [
+    "Great Plains",
+    "New England",
+    "Pacific Northwest"
+   ],
+   "answer": 0,
+   "explain": "The US has the most tornadoes on Earth."
+  },
+  {
+   "q": "TRUE or FALSE: Hurricanes and typhoons are the same kind of storm.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Only the ocean region changes the name."
+  },
+  {
+   "q": "What tool measures air temperature?",
+   "options": [
+    "Thermometer",
+    "Barometer",
+    "Compass"
+   ],
+   "answer": 0,
+   "explain": "A barometer measures air pressure."
+  },
+  {
+   "q": "What is a cloud that touches the ground called?",
+   "options": [
+    "Fog",
+    "Smog",
+    "Frost"
+   ],
+   "answer": 0,
+   "explain": "Fog is just a low-lying cloud."
+  }
+ ]
+}
