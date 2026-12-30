@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #29","theme":"ocean","cover":"Three hearts, blue blood","title":"An octopus has three hearts and blue blood",
+"scenes":[
+{"say":"How many hearts does an octopus have? Guess before the answer.","big":"How many hearts?","sub":"Guess before the answer","visual":"depth"},
+{"say":"The answer is three. Two hearts pump blood through the gills.","big":"3 hearts","count":true,"sub":"Two just for the gills"},
+{"say":"The third heart pumps blood to the rest of the body, and it stops beating while the octopus swims.","big":"Stops while swimming","sub":"That is why they prefer to crawl"},
+{"say":"Their blood is blue, because it uses copper instead of iron to carry oxygen.","big":"Blue blood","sub":"Copper, not iron"},
+{"say":"Did you guess three? Tell me in the comments.","big":"Did you guess 3?","sub":"Comment below"}]}

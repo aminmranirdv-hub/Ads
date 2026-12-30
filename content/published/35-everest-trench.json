@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #21","theme":"ocean","cover":"Drop Everest into the deepest ocean","title":"What if you dropped Mount Everest into the Mariana Trench?",
+"scenes":[
+{"say":"Mount Everest is the tallest mountain on Earth.","big":"Everest","sub":"Tallest mountain above sea level","visual":"depth"},
+{"say":"Its peak is about eight thousand eight hundred fifty meters above sea level.","big":"8,849 m","count":true,"sub":"Everest's height"},
+{"say":"The deepest point in the ocean, Challenger Deep, is almost eleven thousand meters down.","big":"~10,935 m","count":true,"sub":"Challenger Deep"},
+{"say":"Drop Everest in, and its peak would still be about two kilometers underwater.","big":"~2 km","count":true,"sub":"Of water above the peak","visual":"depth"},
+{"say":"The ocean hides more than any mountain. Follow for more to scale.","big":"Still hidden","sub":"Follow for more"}]}

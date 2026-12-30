@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #18","theme":"space","cover":"Part 1: how far is the Moon?","title":"How many Earths fit between Earth and the Moon?",
+"scenes":[
+{"say":"The Moon looks close. Like it is just above the clouds.","big":"Looks close","sub":"Earth and Moon","visual":"planets","objs":[["Earth",4,[50,120,230],"earth"],["Moon",1,[200,200,200],"moon"]]},
+{"say":"Earth is about twelve thousand seven hundred kilometers wide.","big":"12,742 km","count":true,"sub":"Earth's diameter"},
+{"say":"The Moon is on average three hundred eighty four thousand kilometers away.","big":"384,400 km","count":true,"sub":"Average distance","visual":"distance"},
+{"say":"That gap fits about thirty Earths lined up in a row.","big":"~30 Earths","count":true,"sub":"Side by side"},
+{"say":"Part two: how long would it take to drive there? Follow so you do not miss it.","big":"Part 2 next","sub":"Follow for part two"}]}

@@ -1,0 +1,8 @@
+{"brand":"ZOOM OUT · TIME","theme":"money","cover":"How long to count to a billion?","title":"How long would it take to count to one billion?",
+"scenarios":null,
+"scenes":[
+{"say":"Count one number every second. No sleep, no breaks.","big":"1 per second","sub":"Let's count"},
+{"say":"To a million, it takes about eleven and a half days.","big":"11.6 days","count":true,"sub":"1,000,000 seconds"},
+{"say":"So a billion should take, what, a few months?","big":"A billion?","sub":"Take a guess","visual":"fakeout"},
+{"say":"Thirty one point seven years. Non stop.","big":"31.7 years","count":true,"sub":"1,000,000,000 seconds"},
+{"say":"A billionaire's money, one dollar a second, outlasts a whole career. Follow for a trillion.","big":"1 billion","sub":"A trillion takes ~31,700 years"}]}

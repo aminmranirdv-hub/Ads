@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #24","theme":"space","cover":"You are moving 1,670 km/h","title":"How fast are you spinning right now?",
+"scenes":[
+{"say":"Right now, sitting still, you are moving faster than a jet. How fast? Guess before the answer.","big":"Faster than a jet?","sub":"Guess before the answer","visual":"planets","objs":[["Earth",1,[80,140,255],"earth"]]},
+{"say":"At the equator, Earth's spin carries you at about one thousand six hundred seventy kilometers per hour.","big":"1,670 km/h","count":true,"sub":"Spin speed at the equator"},
+{"say":"That is roughly one thousand forty miles per hour. Faster than the speed of sound.","big":"~1,040 mph","sub":"Faster than sound"},
+{"say":"And Earth also races around the Sun at about one hundred seven thousand kilometers per hour.","big":"107,000 km/h","sub":"Around the Sun"},
+{"say":"You never feel it, because everything moves with you. What speed did you guess? Tell me in the comments.","big":"What did you guess?","sub":"Comment below"}]}

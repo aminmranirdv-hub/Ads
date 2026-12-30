@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TIME","theme":"time","cover":"History is deeper than you think","title":"Cleopatra lived closer to the Moon landing than to the pyramids",
+"scenes":[
+{"say":"The Great Pyramid of Giza was finished around two thousand five hundred sixty BC.","big":"~2560 BC","sub":"Great Pyramid of Giza"},
+{"say":"Cleopatra died in thirty BC. That is about two thousand five hundred thirty years later.","big":"~2,530 years","count":true,"sub":"Pyramid to Cleopatra","visual":"clock"},
+{"say":"The Moon landing was in nineteen sixty nine.","big":"1969","sub":"Apollo 11"},
+{"say":"From Cleopatra to the Moon landing: about two thousand years. Less time.","big":"~2,000 years","count":true,"sub":"Cleopatra to the Moon"},
+{"say":"To Cleopatra, the pyramids were already ancient. Follow for more.","big":"Zoom out","sub":"Ancient to the ancients"}]}

@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #8","theme":"ocean","cover":"How deep is the ocean, really?","title":"Shrink Earth to a basketball. How deep is the ocean?",
+"scenes":[
+{"say":"The ocean is about three point seven kilometers deep on average.","big":"3.7 km","count":true,"sub":"Average ocean depth","visual":"depth"},
+{"say":"Sounds huge. Now shrink Earth down to a basketball.","big":"24 cm","sub":"Earth, as a basketball","visual":"planets","objs":[["Earth",1,[50,120,230],"earth"]]},
+{"say":"Guess how deep the oceans are now.","big":"How deep?","sub":"Take a guess","visual":"fakeout"},
+{"say":"About seven hundredths of a millimeter. Thinner than a sheet of paper.","big":"0.07 mm","sub":"Thinner than paper (~0.1 mm)"},
+{"say":"All that ocean is just a damp film on the ball. Zoom out.","big":"A damp film","sub":"Earth radius 6,371 km"}]}

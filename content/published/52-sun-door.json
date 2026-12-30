@@ -1,0 +1,6 @@
+{"brand":"ZOOM OUT · TO SCALE #32","theme":"space","cover":"If the Sun were a front door","title":"If the Sun were a front door, Earth would be a coin",
+"scenes":[
+{"say":"If the Sun were as tall as a front door, how big would Earth be? Guess before the answer.","big":"Sun = a door","sub":"Guess before the answer","visual":"planets","objs":[["Sun",1,[255,190,60],"sun"]]},
+{"say":"A front door is about two meters tall. Shrink the Sun to that size.","big":"2 meters","sub":"The Sun, shrunk"},
+{"say":"Earth would be just under two centimeters wide. About the size of a coin.","big":"1.8 cm","count":true,"sub":"Earth, about a coin"},
+{"say":"Follow for part two: how far away that coin would be from the door.","big":"Part 2 next","sub":"Follow so you don't miss it"}]}

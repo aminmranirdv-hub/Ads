@@ -1,0 +1,6 @@
+{"brand":"ZOOM OUT · TO SCALE #43","theme":"space","cover":"Can a moon be bigger than a planet?","title":"Jupiter's moon Ganymede is bigger than the planet Mercury",
+"scenes":[
+{"say":"Can a moon be bigger than a planet? Guess before the answer.","big":"Moon vs planet?","sub":"Guess before the answer","visual":"planets","objs":[["Ganymede",1.08,[170,160,150],"moon"],["Mercury",1,[150,140,130],"moon"]]},
+{"say":"Jupiter's moon Ganymede is about five thousand two hundred sixty eight kilometers wide.","big":"5,268 km","count":true,"sub":"Ganymede"},
+{"say":"The planet Mercury is only about four thousand eight hundred eighty kilometers wide. The moon wins.","big":"4,880 km","count":true,"sub":"Mercury"},
+{"say":"Follow for part two: the moon that is bigger than Pluto and Mercury's twin.","big":"Part 2 next","sub":"Follow so you don't miss it"}]}

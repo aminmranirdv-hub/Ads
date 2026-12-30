@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #4","theme":"space","cover":"You have NEVER seen the Sun as it is now","title":"You have never seen the Sun as it is right now",
+"scenes":[
+{"say":"You have never seen the Moon as it is right now.","big":"1.3 s","count":true,"sub":"Moonlight takes about 1.3 seconds to reach you"},
+{"say":"Sunlight is even older. It left the Sun eight minutes ago.","big":"8 min 19 s","sub":"Light from the Sun to Earth","visual":"distance"},
+{"say":"Look at the Andromeda galaxy on a dark night. How old is that light?","big":"Andromeda","sub":"The farthest object you can see with your naked eye","visual":"fakeout"},
+{"say":"Two and a half million years old.","big":"2.5 million years","count":true,"sub":"Distance: about 2.5 million light years"},
+{"say":"That light left before our species even existed. You are looking into the past.","big":"Before humans","sub":"Homo sapiens appeared about 300,000 years ago"}]}

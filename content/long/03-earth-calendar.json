@@ -1,0 +1,305 @@
+{
+ "brand": "ZOOM OUT \u00b7 EARTH'S HISTORY TO SCALE",
+ "theme": "time",
+ "cover": "4.5 billion years squeezed into one calendar year",
+ "title": "If Earth's History Were One Year, To Scale",
+ "voice_scale": 1.0,
+ "scenes": [
+  {
+   "say": "What if the whole history of Earth were squeezed into one single year? In the next few minutes, we will watch four and a half billion years play out on one calendar, and everything is to scale.",
+   "big": "One Year",
+   "sub": "Earth's history, to scale",
+   "visual": "clock"
+  },
+  {
+   "say": "Quick guess before we start. On this calendar, when do humans show up? January, June, or December? Keep your answer in mind.",
+   "big": "Guess the date",
+   "sub": "When do humans appear?"
+  },
+  {
+   "say": "Chapter one. The rules.",
+   "big": "Chapter 1",
+   "sub": "The rules",
+   "visual": "clock"
+  },
+  {
+   "say": "Earth formed about four point five four billion years ago. That moment is midnight on January first.",
+   "big": "4.54 billion years",
+   "sub": "Earth forms",
+   "count": true
+  },
+  {
+   "say": "Right now, today, is the last second before midnight on December thirty first.",
+   "big": "Dec 31, midnight",
+   "sub": "Today"
+  },
+  {
+   "say": "On this calendar, one day equals about twelve point four million years.",
+   "big": "1 day",
+   "sub": "About 12.4 million years",
+   "count": true
+  },
+  {
+   "say": "One hour equals about five hundred eighteen thousand years. And one second equals about one hundred forty four years.",
+   "big": "1 second",
+   "sub": "About 144 years",
+   "count": true
+  },
+  {
+   "say": "So an entire human life, around eighty years, lasts about half a second on this calendar.",
+   "big": "Half a second",
+   "sub": "A human life"
+  },
+  {
+   "say": "Chapter two. A violent start.",
+   "big": "Chapter 2",
+   "sub": "A violent start",
+   "visual": "clock"
+  },
+  {
+   "say": "In early January, a planet about the size of Mars smashed into the young Earth.",
+   "big": "Early January",
+   "sub": "A giant impact"
+  },
+  {
+   "say": "Scientists think the debris from that crash came together to form our Moon.",
+   "big": "The Moon",
+   "sub": "Born from a collision"
+  },
+  {
+   "say": "The young Earth was hot, with oceans of molten rock and a sky without oxygen.",
+   "big": "No oxygen",
+   "sub": "An alien planet"
+  },
+  {
+   "say": "By late January or February, the first oceans of liquid water had formed.",
+   "big": "February",
+   "sub": "The first oceans"
+  },
+  {
+   "say": "Chapter three. Life begins.",
+   "big": "Chapter 3",
+   "sub": "Life begins",
+   "visual": "clock"
+  },
+  {
+   "say": "The oldest widely accepted signs of life are about three point five billion years old. On our calendar, that is late March.",
+   "big": "Late March",
+   "sub": "The first life",
+   "count": false
+  },
+  {
+   "say": "These first living things were single cells, far too small to see. For a very long time, that was all there was.",
+   "big": "Single cells",
+   "sub": "For billions of years"
+  },
+  {
+   "say": "Some of these cells, called cyanobacteria, learned to use sunlight and release oxygen.",
+   "big": "Cyanobacteria",
+   "sub": "The first oxygen makers"
+  },
+  {
+   "say": "Around two point four billion years ago, oxygen began building up in the air. On our calendar, that is around late May to early June.",
+   "big": "Early June",
+   "sub": "The Great Oxidation Event"
+  },
+  {
+   "say": "This was a disaster for many early microbes, for which oxygen was poison. But it made our world possible.",
+   "big": "Oxygen arrives",
+   "sub": "A poison that made us possible"
+  },
+  {
+   "say": "Then comes a long, quiet stretch. From summer through autumn, life stays mostly microscopic.",
+   "big": "Summer to autumn",
+   "sub": "Still microscopic"
+  },
+  {
+   "say": "Chapter four. Animals arrive.",
+   "big": "Chapter 4",
+   "sub": "Animals arrive",
+   "visual": "clock"
+  },
+  {
+   "say": "The first animals do not appear until roughly November.",
+   "big": "November",
+   "sub": "The first animals"
+  },
+  {
+   "say": "Around five hundred thirty eight million years ago, the Cambrian explosion begins. On our calendar, that is November eighteenth.",
+   "big": "November 18",
+   "sub": "The Cambrian explosion"
+  },
+  {
+   "say": "In a short burst, many major animal groups appear: animals with shells, eyes and legs.",
+   "big": "Eyes and shells",
+   "sub": "Appear in a burst"
+  },
+  {
+   "say": "The first fish swim the seas in late November.",
+   "big": "Late November",
+   "sub": "The first fish"
+  },
+  {
+   "say": "Sharks appear around four hundred fifty million years ago, about November twenty fifth. That is older than trees.",
+   "big": "November 25",
+   "sub": "The first sharks"
+  },
+  {
+   "say": "Plants move onto land in late November, and the first forests grow in early December.",
+   "big": "Early December",
+   "sub": "The first forests"
+  },
+  {
+   "say": "Chapter five. The age of dinosaurs.",
+   "big": "Chapter 5",
+   "sub": "The age of dinosaurs",
+   "visual": "clock"
+  },
+  {
+   "say": "Around two hundred fifty two million years ago, the worst mass extinction in history wiped out most species on Earth. That is December eleventh.",
+   "big": "December 11",
+   "sub": "The Great Dying"
+  },
+  {
+   "say": "Scientists estimate up to about ninety percent of ocean species disappeared.",
+   "big": "Up to 90%",
+   "sub": "Of ocean species lost",
+   "count": true
+  },
+  {
+   "say": "Out of that disaster came the dinosaurs, around December thirteenth.",
+   "big": "December 13",
+   "sub": "Dinosaurs appear"
+  },
+  {
+   "say": "Dinosaurs ruled the land for over one hundred fifty million years. On our calendar, that is about two weeks.",
+   "big": "About 2 weeks",
+   "sub": "The reign of dinosaurs"
+  },
+  {
+   "say": "The first mammals also appear in this period. They were small, often night-time animals living in the shadow of the dinosaurs.",
+   "big": "Tiny mammals",
+   "sub": "Hiding from dinosaurs"
+  },
+  {
+   "say": "On December twenty sixth, about sixty six million years ago, an asteroid around ten kilometers wide hit what is now Mexico.",
+   "big": "December 26",
+   "sub": "The asteroid hits"
+  },
+  {
+   "say": "Around three quarters of all species went extinct, including all non-bird dinosaurs.",
+   "big": "About 75%",
+   "sub": "Of species lost",
+   "count": true
+  },
+  {
+   "say": "Birds are the dinosaurs that survived. The pigeon outside your window is a living dinosaur.",
+   "big": "Birds",
+   "sub": "Living dinosaurs"
+  },
+  {
+   "say": "Chapter six. The last day.",
+   "big": "Chapter 6",
+   "sub": "The last day",
+   "visual": "clock"
+  },
+  {
+   "say": "Now, back to your guess. With the dinosaurs gone, mammals spread across the planet through the last days of December.",
+   "big": "Late December",
+   "sub": "Age of mammals"
+  },
+  {
+   "say": "The ancestors of humans split from the ancestors of chimpanzees roughly six to seven million years ago. That is the evening of December thirty first.",
+   "big": "Dec 31, evening",
+   "sub": "Our ancestors split"
+  },
+  {
+   "say": "Our own species, Homo sapiens, appears about three hundred thousand years ago. On our calendar, that is around eleven twenty four PM on December thirty first.",
+   "big": "11:24 PM",
+   "sub": "Homo sapiens appears"
+  },
+  {
+   "say": "So humans arrive in the last thirty six minutes of the entire year. How close was your guess? Tell me in the comments.",
+   "big": "Last 36 minutes",
+   "sub": "Of the whole year"
+  },
+  {
+   "say": "The woolly mammoths that our ancestors hunted were still alive about one minute before midnight. Some survived until about four thousand years ago.",
+   "big": "Mammoths",
+   "sub": "Still alive 4,000 years ago"
+  },
+  {
+   "say": "Chapter seven. The final minute.",
+   "big": "Chapter 7",
+   "sub": "The final minute",
+   "visual": "clock"
+  },
+  {
+   "say": "Farming began about twelve thousand years ago. On our calendar, that is about eighty three seconds before midnight.",
+   "big": "83 seconds",
+   "sub": "Before midnight: farming"
+  },
+  {
+   "say": "The Great Pyramid of Giza was built about four thousand five hundred years ago, around thirty one seconds before midnight.",
+   "big": "31 seconds",
+   "sub": "The pyramids"
+  },
+  {
+   "say": "The Roman Empire rose and fell in the last fifteen or so seconds.",
+   "big": "15 seconds",
+   "sub": "The Roman Empire"
+  },
+  {
+   "say": "Columbus crossed the Atlantic about three and a half seconds before midnight.",
+   "big": "3.5 seconds",
+   "sub": "Columbus"
+  },
+  {
+   "say": "The Industrial Revolution began less than two seconds before midnight.",
+   "big": "Under 2 seconds",
+   "sub": "Industrial Revolution"
+  },
+  {
+   "say": "The first airplane flight, the Moon landing and the internet all fit inside the last second.",
+   "big": "Last second",
+   "sub": "Flight, the Moon, the internet"
+  },
+  {
+   "say": "And your whole life so far is less than half a second at the very end of the year.",
+   "big": "Half a second",
+   "sub": "Your life"
+  },
+  {
+   "say": "Chapter eight. Zoom out.",
+   "big": "Chapter 8",
+   "sub": "Zoom out",
+   "visual": "clock"
+  },
+  {
+   "say": "For most of Earth's story, life was invisible single cells. Animals only showed up in the last month and a half.",
+   "big": "Last 6 weeks",
+   "sub": "Animals exist"
+  },
+  {
+   "say": "Dinosaurs ruled for about two weeks. Humans have existed for about half an hour.",
+   "big": "Half an hour",
+   "sub": "Humans"
+  },
+  {
+   "say": "All of written history fits in less than a minute.",
+   "big": "Under a minute",
+   "sub": "All recorded history"
+  },
+  {
+   "say": "Everything we call history is a tiny flash at the end of a very long year.",
+   "big": "A tiny flash",
+   "sub": "Human history"
+  },
+  {
+   "say": "If you enjoyed this, follow ZOOM OUT. There is a new long video every Saturday and a new Short every day.",
+   "big": "Follow ZOOM OUT",
+   "sub": "New long video every Saturday",
+   "visual": "clock"
+  }
+ ]
+}

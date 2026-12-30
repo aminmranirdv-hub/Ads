@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · DEEP","theme":"ocean","cover":"An eye as big as a dinner plate","title":"The biggest eye on Earth belongs to this deep sea animal",
+"scenes":[
+{"say":"Which animal has the biggest eyes on Earth? Guess before the answer.","big":"Biggest eye?","sub":"Guess before the answer","visual":"depth"},
+{"say":"It is the colossal squid, living in the cold, dark waters around Antarctica.","big":"Colossal squid","sub":"Southern Ocean","visual":"depth"},
+{"say":"Its eye can be about twenty seven centimeters wide. Roughly the size of a dinner plate.","big":"~27 cm","count":true,"sub":"About a dinner plate"},
+{"say":"A human eye is only about two and a half centimeters across. Ten times smaller.","big":"10x bigger","sub":"Than a human eye"},
+{"say":"Huge eyes help it spot predators like sperm whales in the dark. Did you guess right? Tell me in the comments.","big":"Did you guess right?","sub":"Comment below"}]}

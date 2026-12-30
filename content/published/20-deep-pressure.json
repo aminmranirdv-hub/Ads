@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · DEEP","theme":"ocean","cover":"How heavy is the deepest ocean?","title":"How much pressure is at the bottom of the ocean?",
+"scenes":[
+{"say":"At the surface, the air presses on you with one atmosphere.","big":"1 atm","sub":"Sea level pressure","visual":"depth"},
+{"say":"Every ten meters of seawater adds about one more.","big":"+1 atm / 10 m","sub":"Water is heavy","visual":"depth"},
+{"say":"So at the bottom of the Mariana Trench, almost eleven kilometers down?","big":"10,935 m","count":true,"sub":"Challenger Deep","visual":"depth"},
+{"say":"Over one thousand atmospheres. About eight tons on every square inch.","big":"~1,086 bar","count":true,"sub":"≈ 15,750 psi","visual":"fakeout"},
+{"say":"Like balancing an elephant on your thumbnail. Follow for more.","big":"8 tons / in²","sub":"And life still lives there"}]}

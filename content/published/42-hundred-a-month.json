@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · MONEY","theme":"money","cover":"$100 a month for 40 years","title":"What $100 a month becomes in 40 years",
+"scenes":[
+{"say":"Put away one hundred dollars a month. That is about three dollars a day.","big":"$100 a month","sub":"About $3 a day"},
+{"say":"Do it for forty years, and you have paid in forty eight thousand dollars.","big":"$48,000","count":true,"sub":"What you put in"},
+{"say":"But if it grows at seven percent a year, compounded monthly, it becomes about two hundred sixty thousand dollars.","big":"~$262,000","sub":"At 7% a year, before taxes and inflation"},
+{"say":"Most of that money is growth on top of growth. That is compound interest.","big":"Growth on growth","sub":"Compound interest"},
+{"say":"Time is the biggest number in the equation. This is not financial advice. Follow for more perspective.","big":"Time wins","sub":"Not financial advice"}]}

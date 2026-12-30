@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #16","theme":"space","cover":"Pluto is tiny","title":"Pluto is smaller than the United States",
+"scenes":[
+{"say":"Pluto used to be our ninth planet. But how big is it really?","big":"Pluto","sub":"Dwarf planet since 2006","visual":"planets","objs":[["Pluto",1,[200,170,150],"pluto"]]},
+{"say":"Pluto is about two thousand three hundred eighty kilometers wide.","big":"~2,380 km","count":true,"sub":"Pluto's diameter"},
+{"say":"The contiguous United States is about four thousand five hundred kilometers coast to coast.","big":"~4,500 km","count":true,"sub":"Coast to coast, USA"},
+{"say":"So Pluto is only about half as wide as the US. Even our Moon is bigger.","big":"About half","sub":"Moon: 3,474 km wide"},
+{"say":"A whole world, smaller than one country. Follow for more.","big":"Zoom out","sub":"Space to scale"}]}

@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #20","theme":"space","cover":"How big is the Sun, really?","title":"How many Earths fit inside the Sun?",
+"scenes":[
+{"say":"Earth feels huge. Now put it next to the Sun.","big":"Earth vs Sun","sub":"To scale","visual":"planets","objs":[["Earth",1,[50,120,230],"earth"],["Sun",109,[255,190,60],"sun"]]},
+{"say":"The Sun is about one point four million kilometers wide.","big":"1,391,000 km","count":true,"sub":"Sun's diameter"},
+{"say":"That is about one hundred nine Earths lined up side by side.","big":"109 Earths","count":true,"sub":"Across the Sun"},
+{"say":"By volume, about one point three million Earths would fit inside.","big":"1.3 million","count":true,"sub":"Earths inside the Sun"},
+{"say":"And the Sun is just an average star. Follow for more to scale.","big":"Average star","sub":"Follow for more"}]}

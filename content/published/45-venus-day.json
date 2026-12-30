@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #25","theme":"space","cover":"A day longer than a year","title":"On Venus, a day is longer than a year",
+"scenes":[
+{"say":"There is a planet where one day lasts longer than one year. Which one? Guess before the answer.","big":"Day longer than a year?","sub":"Guess before the answer","visual":"planets","objs":[["Venus",1,[230,190,120],"earth"]]},
+{"say":"It is Venus. It spins so slowly that one full turn takes about two hundred forty three Earth days.","big":"243 days","count":true,"sub":"One spin of Venus"},
+{"say":"But it goes around the Sun in only about two hundred twenty five Earth days.","big":"225 days","sub":"One Venus year"},
+{"say":"And it spins backwards compared to most planets, so the Sun rises in the west.","big":"Sunrise in the west","sub":"Venus spins backwards"},
+{"say":"Space is stranger than fiction. Did you guess Venus? Tell me in the comments.","big":"Did you guess it?","sub":"Comment below"}]}

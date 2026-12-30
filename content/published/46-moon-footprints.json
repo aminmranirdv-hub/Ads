@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #26","theme":"space","cover":"Footprints that never fade","title":"The footprints on the Moon could last millions of years",
+"scenes":[
+{"say":"Astronauts left footprints on the Moon over fifty years ago. Are they still there? Guess before the answer.","big":"Still there?","sub":"Guess before the answer","visual":"planets","objs":[["Moon",1,[200,200,210],"earth"]]},
+{"say":"Almost certainly yes. Twelve people walked on the Moon between nineteen sixty nine and nineteen seventy two.","big":"12 moonwalkers","count":true,"sub":"1969 to 1972"},
+{"say":"The Moon has no wind and no rain to wipe their footprints away.","big":"No wind. No rain.","sub":"Nothing to erase them"},
+{"say":"Scientists think the prints could last for millions of years, slowly worn down only by tiny meteorites.","big":"Millions of years","sub":"Worn only by micrometeorites"},
+{"say":"A few steps that will outlast every city on Earth. Did you guess right? Tell me in the comments.","big":"Did you guess right?","sub":"Comment below"}]}

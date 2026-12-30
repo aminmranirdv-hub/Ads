@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #11","theme":"space","cover":"How big is Jupiter, really?","title":"How many Earths fit inside Jupiter?",
+"scenes":[
+{"say":"This is Earth. Almost thirteen thousand kilometers wide.","big":"12,742 km","count":true,"sub":"Earth's diameter","visual":"planets","objs":[["Earth",1,[50,120,230],"earth"]]},
+{"say":"Now line up Earths across Jupiter.","big":"~11 Earths","sub":"Jupiter is 139,820 km wide","visual":"planets","objs":[["Jupiter",11.2,[210,160,110],"jupiter"],["Earth",1,[50,120,230],"earth"]]},
+{"say":"So how many Earths fit inside it? A hundred?","big":"100?","sub":"Take a guess","visual":"fakeout"},
+{"say":"About one thousand three hundred.","big":"~1,321","count":true,"sub":"Earths, by volume"},
+{"say":"And the Sun could swallow about a thousand Jupiters. Follow for more.","big":"Zoom out","sub":"Jupiter: 318 times Earth's mass"}]}

@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · DEEP OCEAN","theme":"ocean","cover":"We have better maps of Mars than our own ocean floor","title":"We have better maps of Mars than of our own ocean floor",
+"scenes":[
+{"say":"The ocean covers about seventy one percent of Earth's surface.","big":"71%","count":true,"sub":"Of Earth is ocean","visual":"depth"},
+{"say":"But only about a quarter of the seafloor has been mapped in high detail.","big":"~25%","count":true,"sub":"Mapped in high detail"},
+{"say":"Meanwhile, the entire surface of Mars has been mapped from orbit.","big":"100%","count":true,"sub":"Of Mars, mapped from orbit"},
+{"say":"Water blocks the radar and light that satellites use, so ships have to map the seafloor slowly, strip by strip, with sound.","big":"Mapped by sound","sub":"Ship by ship","visual":"depth"},
+{"say":"There are mountains down there no human has ever seen. Follow for more deep ocean.","big":"Still unseen","sub":"Follow for more"}]}

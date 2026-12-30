@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · DEEP OCEAN #3","theme":"ocean","cover":"All of Earth's water in one ball","title":"Put all of Earth's water in one ball. How big is it?",
+"scenes":[
+{"say":"Oceans cover about seventy one percent of Earth.","big":"71%","count":true,"sub":"Of Earth's surface is water"},
+{"say":"Now pull every drop out. Oceans, ice, rivers, even the water in the air.","big":"All of it","sub":"About 1.39 billion cubic kilometers"},
+{"say":"Roll it into one ball. Would it be as big as the Moon?","big":"Moon size?","sub":"The Moon is 3,474 km wide","visual":"fakeout"},
+{"say":"Not even close. The ball is only about one thousand three hundred eighty five kilometers wide.","big":"1,385 km","count":true,"sub":"Estimate by the US Geological Survey"},
+{"say":"All the water life depends on is a tiny drop compared to the planet.","big":"Tiny drop","sub":"Earth is 12,742 km wide"}]}

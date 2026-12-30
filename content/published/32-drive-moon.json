@@ -1,0 +1,7 @@
+{"brand":"ZOOM OUT · TO SCALE #19","theme":"space","cover":"Part 2: drive to the Moon","title":"How long would it take to drive to the Moon?",
+"scenes":[
+{"say":"Part two. The Moon is about three hundred eighty four thousand kilometers away. Thirty Earths.","big":"384,400 km","sub":"From part one","visual":"distance"},
+{"say":"Now imagine a road straight up, and you drive at one hundred kilometers per hour.","big":"100 km/h","sub":"About 62 mph"},
+{"say":"No stops. No sleep. Driving day and night.","big":"Nonstop","sub":"24 hours a day","visual":"clock"},
+{"say":"You would arrive after about one hundred sixty days. More than five months.","big":"~160 days","count":true,"sub":"3,844 hours of driving"},
+{"say":"Apollo astronauts did it in about three days. Follow for more.","big":"Zoom out","sub":"Apollo: about 3 days"}]}

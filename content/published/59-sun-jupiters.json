@@ -1,0 +1,6 @@
+{"brand":"ZOOM OUT · TO SCALE #39","theme":"space","cover":"How many Jupiters fit inside the Sun?","title":"About 1,000 Jupiters could fit inside the Sun",
+"scenes":[
+{"say":"Part two. About thirteen hundred Earths fit inside Jupiter. How many Jupiters fit inside the Sun? Guess before the answer.","big":"Jupiters in the Sun?","sub":"Guess before the answer","visual":"planets","objs":[["Sun",10,[255,190,60],"sun"],["Jupiter",1,[210,160,110],"jupiter"]]},
+{"say":"The Sun is almost ten times wider than Jupiter.","big":"About 10x wider","sub":"Sun vs Jupiter"},
+{"say":"So by volume, roughly one thousand Jupiters could fit inside it. That is over a million Earths.","big":"About 1,000","count":true,"sub":"Jupiters inside the Sun"},
+{"say":"Follow for part three: how many Suns fit inside the biggest known star.","big":"Part 3 next","sub":"Follow so you don't miss it"}]}

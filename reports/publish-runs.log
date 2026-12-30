@@ -1,0 +1,71 @@
+2026-12-06,04-biggest-star,Scenario failed to complete.
+2026-12-06,05-trillion-dollars,Scenario failed to complete.
+2026-12-06,06-humans-cube,Scenario failed to complete.
+2026-12-06,07-deepest-animals,{"ok":true}
+2026-12-06,08-earth-one-day,{"ok":true}
+2026-12-06,09-old-light,{"ok":true}
+2026-12-07,10-earths-in-sun,{"ok":true}
+2026-12-07,11-billion-stack,{"ok":true}
+2026-12-07,12-sun-basketball,{"ok":true}
+2026-12-08,13-water-ball,{"ok":true}
+2026-12-11,14-moon-gap,{"ok":true}
+2026-12-11,15-thin-ocean,{"ok":true}
+2026-12-11,16-earth-marble,{"ok":true}
+2026-12-12,17-count-billion,{"ok":true}
+2026-12-12,18-marble-star,{"ok":true}
+2026-12-12,19-sun-vanish,{"ok":true}
+2026-12-13,20-deep-pressure,{"ok":true}
+2026-12-13,21-jupiter-earths,{"ok":true}
+2026-12-13,22-billion-weight,{"ok":true}
+2026-12-14,23-look-back,{"ok":true}
+2026-12-14,24-olympus-mons,{"ok":true}
+2026-12-14,25-blue-whale,{"ok":true}
+2026-12-15,26-cleopatra-time,{"ok":true}
+2026-12-18,27-saturn-float,{"ok":true}
+2026-12-18,28-million-minwage,{"ok":true}
+2026-12-18,29-pluto-usa,{"ok":true}
+2026-12-19,30-pacific-land,{"ok":true}
+2026-12-19,31-moon-gap-earths,{"ok":true}
+2026-12-19,32-drive-moon,{"ok":true}
+2026-12-20,33-trex-stego,{"ok":true}
+2026-12-20,34-sun-earths,{"ok":true}
+2026-12-20,35-everest-trench,{"ok":true}
+2026-12-21,36-mammoth-pyramids,{"ok":true}
+2026-12-21,37-penny-doubled,{"ok":true}
+2026-12-21,38-neutron-teaspoon,{"ok":true}
+2026-12-22,39-seafloor-map,{"ok":true}
+2026-12-22,long-01-universe-to-scale,<html>
+<head><title>413 Request Entity Too Large</title></head>
+<body>
+<center><h1>413 Request Entity Too Large</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+2026-12-22,long-01-universe-to-scale,uploaded via Make scenario 7546634 (success)
+2026-12-22,40-sunlight-8min,{"ok":true}
+2026-12-22,41-oxford-aztecs,{"ok":true}
+2026-12-23,42-hundred-a-month,{"ok":true}
+2026-12-23,43-earth-spin,{"ok":true}
+2026-12-23,44-squid-eye,{"ok":true}
+2026-12-24,45-venus-day,{"ok":true}
+2026-12-24,46-moon-footprints,{"ok":true}
+2026-12-24,47-greenland-shark,{"ok":true}
+2026-12-25,48-neptune-year,{"ok":true}
+2026-12-25,49-octopus-hearts,{"ok":true}
+2026-12-25,50-iss-sunrises,{"ok":true}
+2026-12-26,51-sharks-trees,{"ok":true}
+2026-12-26,long-02-ocean-to-scale,rendered; run Make scenario 7546634 with out/long-02-ocean-to-scale.upload.json
+2026-12-26,long-02-ocean-to-scale,uploaded YouTube MmIp57o1Ghs via Make 7546634
+2026-12-26,52-sun-door,{"ok":true}
+2026-12-26,53-sun-door-distance,{"ok":true}
+2026-12-27,54-sun-door-star,{"ok":true}
+2026-12-27,55-blue-whale-heart,Accepted
+2026-12-27,56-blue-whale-tongue,Accepted
+2026-12-28,57-blue-whale-food,Accepted
+2026-12-28,58-jupiter-earths,Accepted
+2026-12-28,59-sun-jupiters,Accepted
+2026-12-29,60-betelgeuse-suns,Accepted
+2026-12-29,61-pacific-continents,Accepted
+2026-12-29,62-mauna-kea,Accepted
+2026-12-30,63-ganymede-mercury,Accepted
+2026-12-30,64-titan-mercury,Accepted
