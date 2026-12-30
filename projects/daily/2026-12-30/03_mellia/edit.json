@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0.3,
+      "x1": 0.78,
+      "y0": 0.08,
+      "y1": 0.88
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2026-12-30_03_mellia_1974",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Seb Mellia - Stand up des années 70",
+    "url": "https://www.youtube.com/watch?v=uSU3KaTKXIs",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "Giscard",
+    "Mitterrand",
+    "époque"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "seb mellia : stand-up des années 70 😂 #sebmellia #humour #standup #drole #pourtoi"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 27.53,
+      "out": 59.32
+    },
+    {
+      "in": 61.78,
+      "out": 78.53
+    },
+    {
+      "in": 125.35,
+      "out": 133.14
+    },
+    {
+      "in": 134.12,
+      "out": 140.4
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Giscard élu : la tête de Mitterrand 😂",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

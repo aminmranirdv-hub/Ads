@@ -1,0 +1,215 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   9,
+   22
+  ],
+  [
+   28,
+   29
+  ],
+  [
+   31,
+   34
+  ],
+  [
+   36,
+   43
+  ],
+  [
+   47,
+   63
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Mes parents divorcent… pendant la guerre 😂",
+ "highlight_words": [
+  "divorcent",
+  "gueux",
+  "peste"
+ ],
+ "cues": {
+  "9": [
+   "À titre personnel, moi, je me suis rendu",
+   "Personally, I realized"
+  ],
+  "10": [
+   "compte, par exemple, qu'un truc qui",
+   "for example that something that"
+  ],
+  "11": [
+   "m'avait vraiment brisé le cœur, c'est le",
+   "really broke my heart was the"
+  ],
+  "12": [
+   "fait que mes parents divorcent.",
+   "fact that my parents divorced."
+  ],
+  "13": [
+   "Et ça a été le cas pour beaucoup de gens",
+   "And that was the case for a lot of people"
+  ],
+  "14": [
+   "de ma génération.",
+   "of my generation."
+  ],
+  "15": [
+   "Pas que mes parents divorcent évidemment,",
+   "Not that my parents divorced, obviously,"
+  ],
+  "16": [
+   "mais...",
+   "but..."
+  ],
+  "17": [
+   "Et sûrement, je sais que ça a vraiment",
+   "And surely, I know it really"
+  ],
+  "18": [
+   "brisé le cœur, alors que quand tu",
+   "broke hearts, whereas when you"
+  ],
+  "19": [
+   "y réfléchis un peu, un divorce, c'est pas la",
+   "think about it, a divorce is not the"
+  ],
+  "20": [
+   "fin du monde non plus.",
+   "end of the world either."
+  ],
+  "21": [
+   "Tes parents, ils habitent à 5 km",
+   "Your parents live 5 km"
+  ],
+  "22": [
+   "l'un de l'autre.",
+   "from each other."
+  ],
+  "28": [
+   "J'en parlais beaucoup à ma grand-mère qui",
+   "I talked about it a lot with my grandmother who"
+  ],
+  "29": [
+   "était un peu ma confidente à l'époque.",
+   "was kind of my confidante at the time."
+  ],
+  "31": [
+   "Mais je sais pas si toi, tu peux",
+   "But I don't know if you can"
+  ],
+  "32": [
+   "comprendre. Je sais pas si c'est pas assez",
+   "understand. I don't know if it's not enough"
+  ],
+  "33": [
+   "des trucs graves quand t'étais petite.",
+   "serious stuff when you were little."
+  ],
+  "34": [
+   "Bah oui, la Deuxième Guerre mondiale.",
+   "Well yes, the Second World War."
+  ],
+  "36": [
+   "Ce qui pose évidemment la question de",
+   "Which obviously raises the question of"
+  ],
+  "37": [
+   "comment ils devaient être, les gamins",
+   "how those kids must have felt"
+  ],
+  "38": [
+   "dont les parents divorçaient pendant la",
+   "whose parents divorced during the"
+  ],
+  "39": [
+   "Deuxième Guerre mondiale.",
+   "Second World War."
+  ],
+  "40": [
+   "Putain, papa trompe maman, ensuite il est",
+   "Damn, dad cheats on mom, then he's"
+  ],
+  "41": [
+   "nazi, quelle année de merde.",
+   "a Nazi, what a crappy year."
+  ],
+  "42": [
+   "On peut faire une expérience là, tous",
+   "We can do an experiment here, all"
+  ],
+  "43": [
+   "ensemble. Si on remonte",
+   "together. If we go back"
+  ],
+  "47": [
+   "quatre siècles en arrière,",
+   "four centuries,"
+  ],
+  "48": [
+   "nous tous les gueux, on aurait quoi comme",
+   "all of us peasants, what kind of"
+  ],
+  "49": [
+   "vie ?",
+   "life would we have?"
+  ],
+  "50": [
+   "On aurait bossé 15-16 heures par jour, à peu",
+   "We'd have worked 15-16 hours a day, about"
+  ],
+  "51": [
+   "près 360 jours par an, pour à la fin de l",
+   "360 days a year, so that at the end of the"
+  ],
+  "52": [
+   "année, qu'est-ce qu'on avait ?",
+   "year, what did we get?"
+  ],
+  "53": [
+   "Un jet ski, des vacances, des RTT ? Non, de",
+   "A jet ski, vacations, days off? No,"
+  ],
+  "54": [
+   "la farine !",
+   "flour!"
+  ],
+  "55": [
+   "Et on s'est pas fait manger par les loups,",
+   "And we didn't get eaten by wolves,"
+  ],
+  "56": [
+   "mais quelle année !",
+   "but what a year!"
+  ],
+  "57": [
+   "Et c'est vrai qu'entre ça, le choléra,",
+   "And it's true that between that, cholera,"
+  ],
+  "58": [
+   "les attaques de vikings, t'avais moins le",
+   "viking attacks, you had less"
+  ],
+  "59": [
+   "temps de te poser des questions, tu vois ?",
+   "time to ask yourself questions, you know?"
+  ],
+  "60": [
+   "Je sais pas si mon papa m'aime vraiment,",
+   "I don't know if my dad really loves me,"
+  ],
+  "61": [
+   "comment tu vas gérer ça ?",
+   "how are you going to deal with that?"
+  ],
+  "62": [
+   "J'ai l'impression qu'on se voit beaucoup",
+   "I feel like we see each other a lot"
+  ],
+  "63": [
+   "moins depuis qu'il a eu la peste.",
+   "less since he got the plague."
+  ]
+ },
+ "effects": []
+}

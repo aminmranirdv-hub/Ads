@@ -1,0 +1,78 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.28,
+   "x1": 0.8,
+   "y0": 0.05,
+   "y1": 0.8
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-30_02_rollman_divorce",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Marina Rollman - Standupper",
+  "url": "https://www.youtube.com/watch?v=mO-KoQ5NDpE",
+  "channel": "Montreux Comedy"
+ },
+ "highlight_words": [
+  "divorcent",
+  "gueux",
+  "peste"
+ ],
+ "publishing": {
+  "hooks": [],
+  "youtube_title": "",
+  "caption": "marina rollman : quand tes parents divorcent 😂 #marinarollman #humour #standup #drole #pourtoi"
+ },
+ "context_note": "Tom Villa, Montreux Comedy",
+ "segments": [
+  {
+   "in": 13.49,
+   "out": 22.84
+  },
+  {
+   "in": 23.8,
+   "out": 31.86
+  },
+  {
+   "in": 35.85,
+   "out": 39.53
+  },
+  {
+   "in": 39.05,
+   "out": 44.29
+  },
+  {
+   "in": 50.83,
+   "out": 65.58
+  },
+  {
+   "in": 72.33,
+   "out": 101.89
+  }
+ ],
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "zooms": [],
+ "sfx": [],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "Mes parents divorcent… pendant la guerre 😂",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}

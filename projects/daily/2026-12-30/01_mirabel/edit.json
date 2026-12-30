@@ -1,0 +1,86 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.2,
+   "x1": 0.72,
+   "y0": 0.0,
+   "y1": 1.0
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-30_01_mirabel_chantal",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Paul Mirabel - Le coronavirus (Gala Jamel Comedy Club)",
+  "url": "https://www.youtube.com/watch?v=QBJoUMADYQA",
+  "channel": "Montreux Comedy"
+ },
+ "highlight_words": [
+  "Chantal",
+  "coiffeur",
+  "Covid"
+ ],
+ "publishing": {
+  "hooks": [],
+  "youtube_title": "",
+  "caption": "paul mirabel : la tête d'une secrétaire qui s'appelle chantal 😂 #paulmirabel #humour #standup #drole #pourtoi"
+ },
+ "context_note": "Tom Villa, Montreux Comedy",
+ "segments": [
+  {
+   "in": 6.49,
+   "out": 21.41
+  },
+  {
+   "in": 30.05,
+   "out": 39.91
+  },
+  {
+   "in": 55.93,
+   "out": 68.96
+  },
+  {
+   "in": 69.75,
+   "out": 73.34
+  },
+  {
+   "in": 94.65,
+   "out": 100.36
+  },
+  {
+   "in": 100.9,
+   "out": 106.57
+  },
+  {
+   "in": 117.77,
+   "out": 122.12
+  },
+  {
+   "in": 123.22,
+   "out": 135.27
+  }
+ ],
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "zooms": [],
+ "sfx": [],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "J'ai la tête d'une secrétaire qui s'appelle Chantal",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}

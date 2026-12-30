@@ -1,0 +1,215 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   5,
+   12
+  ],
+  [
+   15,
+   21
+  ],
+  [
+   29,
+   37
+  ],
+  [
+   48,
+   53
+  ],
+  [
+   56,
+   63
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "J'ai la tête d'une secrétaire qui s'appelle Chantal",
+ "highlight_words": [
+  "Chantal",
+  "coiffeur",
+  "Covid"
+ ],
+ "cues": {
+  "5": [
+   "J'étais chez le coiffeur il y a quelques",
+   "I was at the hairdresser's a few"
+  ],
+  "6": [
+   "temps.",
+   "days ago."
+  ],
+  "7": [
+   "Merci.",
+   "Thank you."
+  ],
+  "8": [
+   "Et manifestement, on ne s'est pas entendus sur la",
+   "And apparently we didn't agree on the"
+  ],
+  "9": [
+   "définition de « pas trop court ».",
+   "definition of \"not too short\"."
+  ],
+  "10": [
+   "J'ai conscience qu'actuellement,",
+   "I'm aware that right now,"
+  ],
+  "11": [
+   "j'ai la tête d'une secrétaire qui",
+   "I look like a secretary named"
+  ],
+  "12": [
+   "s'appelle Chantal.",
+   "Chantal."
+  ],
+  "15": [
+   "Je suis content de remonter sur scène",
+   "I'm happy to be back on stage"
+  ],
+  "16": [
+   "après le coronavirus,",
+   "after the coronavirus,"
+  ],
+  "17": [
+   "juste j'ai pas compris toutes les règles",
+   "I just didn't understand all the rules"
+  ],
+  "18": [
+   "qu'ils ont expliquées en ce moment.",
+   "they've explained lately."
+  ],
+  "19": [
+   "Ils ont dit qu'il ne fallait pas s'approcher",
+   "They said you shouldn't get close"
+  ],
+  "20": [
+   "à moins d'un mètre des gens que tu ne",
+   "within a meter of people you don't"
+  ],
+  "21": [
+   "connais pas.",
+   "know."
+  ],
+  "22": [
+   "Alors personnellement,",
+   "Personally,"
+  ],
+  "23": [
+   "je faisais déjà ça avant.",
+   "I was already doing that before."
+  ],
+  "24": [
+   "Je m'approche pas de quelqu'un si je le",
+   "I don't go near someone if I don't"
+  ],
+  "25": [
+   "connais pas.",
+   "know them."
+  ],
+  "26": [
+   "Je désinfecte tout chez moi en ce moment",
+   "I'm disinfecting everything at home right now"
+  ],
+  "27": [
+   "par précaution, même les lingettes pour",
+   "as a precaution, even the wipes used to"
+  ],
+  "28": [
+   "désinfecter.",
+   "disinfect."
+  ],
+  "29": [
+   "Je fais des FaceTime aussi avec des amis",
+   "I also do FaceTime with friends"
+  ],
+  "30": [
+   "pour pas les voir trop près et ça m'a fait",
+   "so I don't see them too close and it made me"
+  ],
+  "31": [
+   "réaliser une chose exceptionnelle.",
+   "realize something exceptional."
+  ],
+  "32": [
+   "Je suis extrêmement laid en FaceTime.",
+   "I'm extremely ugly on FaceTime."
+  ],
+  "33": [
+   "Je me suis vu de près,",
+   "I saw myself up close,"
+  ],
+  "34": [
+   "je crois que ma tête,",
+   "I think my face"
+  ],
+  "35": [
+   "c'est un geste barrière.",
+   "is a barrier gesture."
+  ],
+  "36": [
+   "Tu me vois, t'as envie de te laver les",
+   "You see me, you want to wash your"
+  ],
+  "37": [
+   "mains.",
+   "hands."
+  ],
+  "48": [
+   "J'ai fait le test du Covid, moi, il n'y",
+   "I took the Covid test, not"
+  ],
+  "49": [
+   "a pas longtemps.",
+   "long ago."
+  ],
+  "50": [
+   "J'ai payé 70 euros, l'infirmière m'a dit",
+   "I paid 70 euros, the nurse told me"
+  ],
+  "51": [
+   "que je ne l'avais pas.",
+   "I didn't have it."
+  ],
+  "52": [
+   "Je lui dis : madame, 70 euros,",
+   "I told her: ma'am, 70 euros,"
+  ],
+  "53": [
+   "je l'ai.",
+   "I have it."
+  ],
+  "56": [
+   "Elle m'enfonce un coton-tige très",
+   "She shoves a swab very"
+  ],
+  "57": [
+   "profond dans le nez, à peu près ici.",
+   "deep in my nose, about here."
+  ],
+  "58": [
+   "Premièrement, bonjour madame.",
+   "First of all, hello ma'am."
+  ],
+  "59": [
+   "Tellement profond que j'ai l'impression qu'",
+   "So deep that I feel like"
+  ],
+  "60": [
+   "elle ne cherchait pas que le Covid.",
+   "she wasn't only looking for Covid."
+  ],
+  "61": [
+   "J'ai l'impression qu'elle cherchait aussi",
+   "I feel like she was also looking for"
+  ],
+  "62": [
+   "ses clés de voiture et qu'elle avait du",
+   "her car keys and that she had"
+  ],
+  "63": [
+   "mal à les trouver.",
+   "trouble finding them."
+  ]
+ },
+ "effects": []
+}

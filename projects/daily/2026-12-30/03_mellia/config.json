@@ -1,0 +1,175 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   3,
+   33
+  ],
+  [
+   64,
+   70
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Giscard élu : la tête de Mitterrand 😂",
+ "highlight_words": [
+  "Giscard",
+  "Mitterrand",
+  "époque"
+ ],
+ "cues": {
+  "3": [
+   "Putain, on vit pas une belle époque",
+   "Damn, we're not living in a great era,"
+  ],
+  "4": [
+   "sérieusement.",
+   "seriously."
+  ],
+  "5": [
+   "C'est pas dingue.",
+   "It's not great."
+  ],
+  "6": [
+   "Le nucléaire, c'est le futur.",
+   "Nuclear power is the future."
+  ],
+  "7": [
+   "Ça tue.",
+   "It's killer."
+  ],
+  "8": [
+   "D'ailleurs j'ai galéré à venir, chercher",
+   "By the way I struggled to come, to find"
+  ],
+  "9": [
+   "une place pour garer ma tire.",
+   "a spot to park my car."
+  ],
+  "10": [
+   "Une R5.",
+   "A Renault 5."
+  ],
+  "11": [
+   "Eh ouais les gars, je me la",
+   "Yeah guys, I'm really"
+  ],
+  "12": [
+   "raconte, qu'est-ce qu'il nous reste.",
+   "showing off, what else do we have left."
+  ],
+  "13": [
+   "Y en a qui ont suivi un peu les élections",
+   "Did some of you follow the elections"
+  ],
+  "14": [
+   "ce soir ?",
+   "tonight?"
+  ],
+  "15": [
+   "Ça vous a pas étonné,",
+   "Didn't it surprise you,"
+  ],
+  "16": [
+   "sérieusement ?",
+   "seriously?"
+  ],
+  "17": [
+   "Giscard.",
+   "Giscard."
+  ],
+  "18": [
+   "Giscard mon gars, personne ne s'attendait",
+   "Giscard, man, nobody expected"
+  ],
+  "19": [
+   "à lui. La tête de Mitterrand, il était",
+   "him. Mitterrand's face, he was"
+  ],
+  "20": [
+   "vert.",
+   "green."
+  ],
+  "21": [
+   "Il était vénère.",
+   "He was furious."
+  ],
+  "22": [
+   "Enfin, sale coup pour lui, hein.",
+   "Well, rough one for him."
+  ],
+  "23": [
+   "En même temps, Mitterrand, t'as personne",
+   "Then again, Mitterrand, nobody"
+  ],
+  "24": [
+   "qui a envie de voter pour lui.",
+   "wants to vote for him."
+  ],
+  "25": [
+   "T'es là, il te tire la gueule.",
+   "He's there, sulking at you."
+  ],
+  "26": [
+   "Tu sais, ça se voit que ce mec ne sera",
+   "You know, you can tell this guy will"
+  ],
+  "27": [
+   "jamais élu, c'est sûr.",
+   "never be elected, for sure."
+  ],
+  "28": [
+   "En plus, Mitterrand, il est trop",
+   "Plus, Mitterrand is too"
+  ],
+  "29": [
+   "conservateur, tu vois, sur ses idées, il",
+   "conservative, you see, on his ideas, he's"
+  ],
+  "30": [
+   "n'est pas progressiste.",
+   "not progressive."
+  ],
+  "31": [
+   "Après, j'avoue, moi aussi, il y a des",
+   "Then again, I admit, me too, there are"
+  ],
+  "32": [
+   "choses sur lesquelles j'ai du mal à",
+   "things I have trouble"
+  ],
+  "33": [
+   "évoluer, tu vois.",
+   "evolving on, you know."
+  ],
+  "64": [
+   "Mais le dancing, j'y vais moins parce que",
+   "But I go to the dance hall less because"
+  ],
+  "65": [
+   "le videur, à chaque fois, il me cherche la",
+   "the bouncer, every time, picks a"
+  ],
+  "66": [
+   "castagne.",
+   "fight with me."
+  ],
+  "67": [
+   "Soûl. Il veut quoi ?",
+   "Drunk. What does he want?"
+  ],
+  "68": [
+   "Il me cherche des noises.",
+   "He's looking for trouble."
+  ],
+  "69": [
+   "Voilà, c'est tout ce que j'ai à vous dire,",
+   "Well, that's all I have to tell you,"
+  ],
+  "70": [
+   "c'est tout ce qui fait mon époque !",
+   "that's what makes my era!"
+  ]
+ },
+ "effects": []
+}
