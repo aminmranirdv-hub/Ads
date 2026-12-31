@@ -1,0 +1,13 @@
+{
+ "id": "C040",
+ "kind": "QUIZ",
+ "category": "New Year",
+ "q": "Which harbour city hosts a huge New Year fireworks show?",
+ "options": [
+  "Sydney",
+  "Lisbon",
+  "Oslo"
+ ],
+ "answer": 0,
+ "explain": "Fireworks light up the Harbour Bridge."
+}

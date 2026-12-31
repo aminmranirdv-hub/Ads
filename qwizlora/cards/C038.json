@@ -1,0 +1,13 @@
+{
+ "id": "C038",
+ "kind": "QUIZ",
+ "category": "New Year",
+ "q": "In Spain, how many grapes are eaten at midnight on New Year's?",
+ "options": [
+  "7",
+  "10",
+  "12"
+ ],
+ "answer": 2,
+ "explain": "One grape for each chime of the clock."
+}

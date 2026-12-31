@@ -1,0 +1,12 @@
+{
+ "id": "C039",
+ "kind": "TRUE OR FALSE",
+ "category": "New Year",
+ "q": "Big Ben is the name of the bell, not the tower.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "The tower is called the Elizabeth Tower."
+}
