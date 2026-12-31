@@ -1,0 +1,211 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   1,
+   20
+  ],
+  [
+   40,
+   44
+  ],
+  [
+   49,
+   55
+  ],
+  [
+   59,
+   64
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Il y a 15 ans, je me lissais les cheveux",
+ "highlight_words": [
+  "cheveux",
+  "Normandie",
+  "afro"
+ ],
+ "cues": {
+  "1": [
+   "Bonsoir, vous allez bien ? Vous êtes beaux,",
+   "Good evening, how are you? You look great,"
+  ],
+  "2": [
+   "vous êtes super beaux, pas autant que mes",
+   "you look super great, not as much as my"
+  ],
+  "3": [
+   "cheveux, mais vous êtes beaux. Oui, on va",
+   "hair, but you look great. Yes, we're going to"
+  ],
+  "4": [
+   "parler de mes cheveux, on va parler de mes",
+   "talk about my hair, we're going to talk about my"
+  ],
+  "5": [
+   "cheveux parce qu'en fait j'ai une dette",
+   "hair because I actually owe a debt"
+  ],
+  "6": [
+   "envers eux. Pour tout vous dire, vraiment,",
+   "to it. To tell you the truth, really,"
+  ],
+  "7": [
+   "les pauvres, je les ai pas respectés. Là peut",
+   "poor things, I didn't respect them. Right now maybe"
+  ],
+  "8": [
+   "-être que vous me regardez en mode : wah,",
+   "you're looking at me like: wow,"
+  ],
+  "9": [
+   "trop cool, elle assume son afro, elle a l",
+   "so cool, she embraces her afro, she looks"
+  ],
+  "10": [
+   "'air trop bien dans ses baskets. Calmez-",
+   "so comfortable in her skin. Calm"
+  ],
+  "11": [
+   "vous, ok ? Il y a 15 ans, je me lissais les",
+   "down, okay? 15 years ago I straightened my"
+  ],
+  "12": [
+   "cheveux, je portais des ballerines et j'",
+   "hair, I wore ballet flats and"
+  ],
+  "13": [
+   "écoutais du Kyo, donc vraiment je",
+   "listened to Kyo, so I really"
+  ],
+  "14": [
+   "reviens de loin.",
+   "come from far away."
+  ],
+  "15": [
+   "Je reviens de très loin, je reviens de",
+   "I come from very far, I come from"
+  ],
+  "16": [
+   "Normandie, plus précisément du département",
+   "Normandy, more precisely the department"
+  ],
+  "17": [
+   "de l'Eure. Il y en a parmi vous qui sont",
+   "of Eure. Are there any of you who have"
+  ],
+  "18": [
+   "déjà allés dans l'Eure,",
+   "ever been to Eure"
+  ],
+  "19": [
+   "volontairement ?",
+   "on purpose?"
+  ],
+  "20": [
+   "Voilà, pas grand monde.",
+   "See, not many."
+  ],
+  "40": [
+   "Mais moi, je détestais mes cheveux, je",
+   "But I hated my hair, I swear."
+  ],
+  "41": [
+   "vous jure. Il y avait beaucoup de gens qui",
+   "A lot of people would"
+  ],
+  "42": [
+   "me disaient : mais non, mais Tahnee, moi j'",
+   "tell me: no, but Tahnee, I'd"
+  ],
+  "43": [
+   "aimerais trop avoir tes cheveux, c'est",
+   "love to have your hair, it's"
+  ],
+  "44": [
+   "beau.",
+   "beautiful."
+  ],
+  "45": [
+   "Mais moi, je voyais bien qu'en dehors des",
+   "But I could see that outside of"
+  ],
+  "46": [
+   "soirées disco,",
+   "disco nights,"
+  ],
+  "47": [
+   "il n'y a pas grand monde qui s'achète des",
+   "not many people buy"
+  ],
+  "48": [
+   "perruques afro, ok ?",
+   "afro wigs, okay?"
+  ],
+  "49": [
+   "En plus, quand j'étais ado, il y avait",
+   "Plus, when I was a teen, there were"
+  ],
+  "50": [
+   "des modes qui n'étaient pas faites pour",
+   "trends that weren't made for"
+  ],
+  "51": [
+   "les cheveux frisés.",
+   "curly hair."
+  ],
+  "52": [
+   "Je sais pas si vous vous souvenez, les",
+   "I don't know if you remember, the"
+  ],
+  "53": [
+   "filles, des mèches qui pendent comme ça.",
+   "girls, strands hanging down like this."
+  ],
+  "54": [
+   "Ça ne pend pas quand t'as les cheveux",
+   "It doesn't hang when you have"
+  ],
+  "55": [
+   "frisés, ok ? Ça fait des antennes.",
+   "curly hair, okay? It makes antennas."
+  ],
+  "56": [
+   "Ou le zig-zag.",
+   "Or the zigzag."
+  ],
+  "57": [
+   "Un zig-zag là-dedans, franchement.",
+   "A zigzag in there, seriously."
+  ],
+  "58": [
+   "J'ai perdu des peignes.",
+   "I lost combs."
+  ],
+  "59": [
+   "Donc quand j'étais petite, mon rêve, c'",
+   "So when I was little, my dream"
+  ],
+  "60": [
+   "n'était pas d'être humoriste, c'était pas",
+   "wasn't to be a comedian, it wasn't"
+  ],
+  "61": [
+   "de sortir avec Brad Pitt, c'était pas de",
+   "to date Brad Pitt, it wasn't to"
+  ],
+  "62": [
+   "faire des vidéos pour le festival de",
+   "make videos for the Montreux"
+  ],
+  "63": [
+   "Montreux. Mon rêve, c'était avoir les",
+   "festival. My dream was to have"
+  ],
+  "64": [
+   "cheveux lisses.",
+   "straight hair."
+  ]
+ },
+ "effects": []
+}

@@ -1587,5 +1587,34 @@
    "TIKTOK",
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "project": "01_vizorek_manzoni",
+  "postId": "51201240-4a44-4d17-a58a-bee80f70ea32",
+  "publishAt": "2026-12-31T12:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "project": "04_tahnee_cheveux",
+  "postId": "a98d57f9-39a3-472c-8b6e-b6a80d74ae0a",
+  "publishAt": "2026-12-31T14:30:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "project": "00_poll_meilleure_humoriste",
+  "postId": "e4dabbb4-4e73-44d3-bc1d-32b464d5b648",
+  "publishAt": "2026-12-31T20:30:00Z",
+  "platforms": [
+   "FACEBOOK"
+  ]
  }
 ]

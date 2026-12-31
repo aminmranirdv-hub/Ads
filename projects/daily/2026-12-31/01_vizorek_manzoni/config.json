@@ -1,0 +1,163 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   128,
+   139
+  ],
+  [
+   143,
+   149
+  ],
+  [
+   160,
+   174
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Le piège du monochrome 🎨😂",
+ "highlight_words": [
+  "achrome",
+  "Manzoni",
+  "John Cage"
+ ],
+ "cues": {
+  "128": [
+   "Ça rigole beaucoup moins.",
+   "Not much laughing now."
+  ],
+  "129": [
+   "Lequel des deux est un monochrome",
+   "Which of the two is a monochrome?"
+  ],
+  "130": [
+   "? Il y a un piège.",
+   "There's a trap."
+  ],
+  "131": [
+   "Celui de... Eh bien, très, très bien.",
+   "This one... Well, very good."
+  ],
+  "132": [
+   "Monochrome bleu, d'Yves Klein.",
+   "Blue monochrome, by Yves Klein."
+  ],
+  "133": [
+   "Alors le piège, c'est quoi ?",
+   "So what's the trap?"
+  ],
+  "134": [
+   "L'autre. L'autre,",
+   "The other one. The other one"
+  ],
+  "135": [
+   "c'est un achrome.",
+   "is an achrome."
+  ],
+  "136": [
+   "Étymologiquement, chrome : couleur,",
+   "Etymologically, chrome: color,"
+  ],
+  "137": [
+   "a : pas de couleur.",
+   "a: no color."
+  ],
+  "138": [
+   "C'est un tableau de Piero Manzoni qui est",
+   "It's a painting by Piero Manzoni who is"
+  ],
+  "139": [
+   "un grand maître de l'art pauvre.",
+   "a great master of arte povera."
+  ],
+  "143": [
+   "Bon alors évidemment moi je n'ai pas d'",
+   "Well obviously I have no"
+  ],
+  "144": [
+   "avis là-dessus, je vous le propose, ramenez",
+   "opinion on this, I suggest you bring"
+  ],
+  "145": [
+   "ça chez vous, réfléchissez à tout ça, et j'",
+   "that home, think it over, and I"
+  ],
+  "146": [
+   "ai pas envie qu'ensemble on se moque de l'",
+   "don't want us to make fun of"
+  ],
+  "147": [
+   "art pauvre parce que c'est un courant",
+   "arte povera because it's an"
+  ],
+  "148": [
+   "important. L'Italie, fin des années 50, début",
+   "important movement. Italy, late 50s, early"
+  ],
+  "149": [
+   "des années 60.",
+   "60s."
+  ],
+  "160": [
+   "Et je sens que ça vous passionne, l'art",
+   "And I can tell you're fascinated by arte"
+  ],
+  "161": [
+   "pauvre, donc je vais vous expliquer qu'",
+   "povera, so I'll explain that"
+  ],
+  "162": [
+   "il y a eu de la peinture, il y a eu de la",
+   "there was painting, there was"
+  ],
+  "163": [
+   "sculpture, tenez-vous bien, il y a même",
+   "sculpture, hold on tight, there's even"
+  ],
+  "164": [
+   "de la musique.",
+   "music."
+  ],
+  "165": [
+   "Et je trouve que c'est important de le...",
+   "And I think it's important to..."
+  ],
+  "166": [
+   "Voilà, mais ne riez pas parce qu'il l'a",
+   "Yes, but don't laugh because he"
+  ],
+  "167": [
+   "déposé. Ça s'appelle 4 minutes 33, c'est",
+   "copyrighted it. It's called 4'33\", it's"
+  ],
+  "168": [
+   "de John Cage.",
+   "by John Cage."
+  ],
+  "169": [
+   "Ne le jouez pas n'importe comment.",
+   "Don't play it just any way."
+  ],
+  "170": [
+   "Ça se joue en trois bémols, sinon ça ne",
+   "It's played in three flats, otherwise it doesn't"
+  ],
+  "171": [
+   "sonne pas du tout pareil.",
+   "sound the same at all."
+  ],
+  "172": [
+   "Il y en a qui le découvrent peut-être, je",
+   "Some of you may be discovering it, I"
+  ],
+  "173": [
+   "crois que le mieux,",
+   "think the best thing"
+  ],
+  "174": [
+   "c'est qu'on écoute un extrait ensemble.",
+   "is to listen to an excerpt together."
+  ]
+ },
+ "effects": []
+}

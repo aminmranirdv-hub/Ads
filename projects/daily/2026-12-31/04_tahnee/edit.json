@@ -1,0 +1,70 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.15,
+   "x1": 0.8,
+   "y0": 0.0,
+   "y1": 1.0
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2026-12-31_04_tahnee_cheveux",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Tahnee - Tahnee l'autre (extrait)",
+  "url": "https://www.youtube.com/watch?v=kNYYT75H5F0",
+  "channel": "Montreux Comedy"
+ },
+ "highlight_words": [
+  "cheveux",
+  "Normandie",
+  "afro"
+ ],
+ "publishing": {
+  "hooks": [],
+  "youtube_title": "",
+  "caption": "tahnee : mon rêve, c'était d'avoir les cheveux lisses 😂\naidez-nous à faire 10k abonnés cette année 🙏\n#tahnee #humour #standup #drole #pourtoi"
+ },
+ "context_note": "Tom Villa, Montreux Comedy",
+ "segments": [
+  {
+   "in": 5.05,
+   "out": 43.47
+  },
+  {
+   "in": 73.97,
+   "out": 81.57
+  },
+  {
+   "in": 88.11,
+   "out": 99.69
+  },
+  {
+   "in": 105.65,
+   "out": 116.13
+  }
+ ],
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "zooms": [],
+ "sfx": [],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "Il y a 15 ans, je me lissais les cheveux",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}
