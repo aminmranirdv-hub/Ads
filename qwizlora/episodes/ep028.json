@@ -1,0 +1,55 @@
+{
+ "id": "028",
+ "title": "Bird Quiz 🦜 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which bird can fly backwards?",
+   "options": [
+    "Hummingbird",
+    "Sparrow",
+    "Pigeon"
+   ],
+   "answer": 0,
+   "explain": "Its wings beat up to 80 times a second."
+  },
+  {
+   "q": "Where do emperor penguins live?",
+   "options": [
+    "Arctic",
+    "Antarctica",
+    "Iceland"
+   ],
+   "answer": 1,
+   "explain": "No penguins live wild in the Arctic."
+  },
+  {
+   "q": "TRUE or FALSE: Parrots can live longer than 50 years.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Some large parrots live 80+ years."
+  },
+  {
+   "q": "Which bird is the fastest diver in the world?",
+   "options": [
+    "Peregrine falcon",
+    "Pelican",
+    "Seagull"
+   ],
+   "answer": 0,
+   "explain": "It can dive at over 300 km/h."
+  },
+  {
+   "q": "Which bird lays the biggest eggs?",
+   "options": [
+    "Ostrich",
+    "Eagle",
+    "Swan"
+   ],
+   "answer": 0,
+   "explain": "An ostrich egg weighs about 1.4 kg."
+  }
+ ]
+}
