@@ -1,0 +1,55 @@
+{
+ "id": "029",
+ "title": "US Cities Quiz 🏙️ Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which US city is called 'The Windy City'?",
+   "options": [
+    "Chicago",
+    "Boston",
+    "Denver"
+   ],
+   "answer": 0,
+   "explain": "Chicago's famous nickname."
+  },
+  {
+   "q": "Which US city is home to the Space Needle?",
+   "options": [
+    "Seattle",
+    "Portland",
+    "Houston"
+   ],
+   "answer": 0,
+   "explain": "Built for the 1962 World's Fair."
+  },
+  {
+   "q": "TRUE or FALSE: Las Vegas is in the state of Nevada.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "It sits in the Mojave Desert."
+  },
+  {
+   "q": "Which city is nicknamed 'The Big Apple'?",
+   "options": [
+    "Los Angeles",
+    "New York City",
+    "Chicago"
+   ],
+   "answer": 1,
+   "explain": "The name was made popular in the 1970s."
+  },
+  {
+   "q": "Which US city is famous for jazz and Mardi Gras?",
+   "options": [
+    "New Orleans",
+    "Nashville",
+    "Atlanta"
+   ],
+   "answer": 0,
+   "explain": "New Orleans is the birthplace of jazz."
+  }
+ ]
+}
