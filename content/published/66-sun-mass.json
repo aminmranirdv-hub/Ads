@@ -1,0 +1,6 @@
+{"brand":"ZOOM OUT · TO SCALE #46","theme":"space","cover":"How much of the solar system is the Sun?","title":"The Sun holds 99.8% of all the mass in the solar system",
+"scenes":[
+{"say":"How much of the solar system's mass is in the Sun? Guess before the answer.","big":"How much is the Sun?","sub":"Guess before the answer","visual":"planets","objs":[["Sun",10,[255,190,60],"sun"]]},
+{"say":"The Sun holds about ninety nine point eight percent of all the mass in the solar system.","big":"99.8%","sub":"All in the Sun"},
+{"say":"Every planet, moon, asteroid and comet together make up the last zero point two percent. And most of that is Jupiter.","big":"0.2%","sub":"Everything else"},
+{"say":"How close was your guess? Tell me in the comments, and follow for more space to scale.","big":"Your guess?","sub":"Tell me in the comments"}]}
