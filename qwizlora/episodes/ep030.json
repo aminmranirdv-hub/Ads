@@ -1,0 +1,55 @@
+{
+ "id": "030",
+ "title": "Fruit Quiz 🍍 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which fruit is dried to make raisins?",
+   "options": [
+    "Plums",
+    "Grapes",
+    "Figs"
+   ],
+   "answer": 1,
+   "explain": "Dried plums are prunes."
+  },
+  {
+   "q": "Which fruit grows on a palm and has 'water' inside?",
+   "options": [
+    "Coconut",
+    "Mango",
+    "Papaya"
+   ],
+   "answer": 0,
+   "explain": "Coconut water is the clear liquid inside."
+  },
+  {
+   "q": "TRUE or FALSE: Pineapples grow on trees.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 1,
+   "explain": "They grow from a low, leafy plant."
+  },
+  {
+   "q": "Which fruit is the national fruit of India?",
+   "options": [
+    "Mango",
+    "Banana",
+    "Apple"
+   ],
+   "answer": 0,
+   "explain": "India grows more mangoes than any country."
+  },
+  {
+   "q": "Which fruit floats because it's about 25% air?",
+   "options": [
+    "Apple",
+    "Banana",
+    "Pear"
+   ],
+   "answer": 0,
+   "explain": "That's why apple bobbing works!"
+  }
+ ]
+}
