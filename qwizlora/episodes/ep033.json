@@ -1,0 +1,55 @@
+{
+ "id": "033",
+ "title": "Rivers & Landmarks Quiz 🌊 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which river flows through London?",
+   "options": [
+    "Thames",
+    "Seine",
+    "Danube"
+   ],
+   "answer": 0,
+   "explain": "It runs about 346 km across England."
+  },
+  {
+   "q": "Which US state is home to the Grand Canyon?",
+   "options": [
+    "Utah",
+    "Arizona",
+    "Nevada"
+   ],
+   "answer": 1,
+   "explain": "It was carved by the Colorado River."
+  },
+  {
+   "q": "TRUE or FALSE: Niagara Falls sits on the USA–Canada border.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "It lies between New York and Ontario."
+  },
+  {
+   "q": "Which river flows through Paris?",
+   "options": [
+    "Rhine",
+    "Seine",
+    "Loire"
+   ],
+   "answer": 1,
+   "explain": "Paris has 37 bridges over the Seine."
+  },
+  {
+   "q": "Which is the largest of the Great Lakes?",
+   "options": [
+    "Lake Michigan",
+    "Lake Superior",
+    "Lake Erie"
+   ],
+   "answer": 1,
+   "explain": "Lake Superior is the largest by area."
+  }
+ ]
+}
