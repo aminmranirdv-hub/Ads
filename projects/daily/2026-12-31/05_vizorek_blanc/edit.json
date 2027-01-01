@@ -1,0 +1,70 @@
+{
+  "language": "fr",
+  "rights": {
+    "status": "user_assumed",
+    "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+  },
+  "framing": {
+    "mode": "blur_fill",
+    "raise_px": 0,
+    "pre_crop": {
+      "x0": 0,
+      "x1": 1,
+      "y0": 0,
+      "y1": 1
+    }
+  },
+  "subtitles_timing": "source",
+  "id": "2027-01-01_01_vizorek_blanc",
+  "comedian": "Waly Dia",
+  "source": {
+    "file": "source.mp4",
+    "title": "Vizorek - carré blanc",
+    "url": "https://www.youtube.com/watch?v=z0hZkBnQnUM",
+    "channel": "Montreux Comedy"
+  },
+  "highlight_words": [
+    "Malevitch",
+    "Manzoni",
+    "blanc"
+  ],
+  "publishing": {
+    "hooks": [],
+    "youtube_title": "",
+    "caption": "alex vizorek : carré blanc sur fond blanc 🎨\naidez-nous à faire 10k abonnés cette année 🙏\n#alexvizorek #humour #standup #drole #pourtoi"
+  },
+  "context_note": "Tom Villa, Montreux Comedy",
+  "segments": [
+    {
+      "in": 420.04,
+      "out": 441.54
+    },
+    {
+      "in": 459.44,
+      "out": 477.21
+    },
+    {
+      "in": 499.88,
+      "out": 519.81
+    },
+    {
+      "in": 520.23,
+      "out": 540.16
+    }
+  ],
+  "subtitles": "subs.fixed.srt",
+  "translation": {
+    "file": "subs.en.srt",
+    "language": "en"
+  },
+  "zooms": [],
+  "sfx": [],
+  "overlays": [],
+  "editorial_captions": [
+    {
+      "text": "Comment on arrive au tableau tout blanc",
+      "start": 0.0,
+      "end": 3.2
+    }
+  ]
+}

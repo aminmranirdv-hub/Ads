@@ -1616,5 +1616,15 @@
   "platforms": [
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "project": "01_vizorek_blanc",
+  "postId": "81e86159-ba7e-43c9-96e8-3a6173e1a8bd",
+  "publishAt": "2027-01-01T21:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]

@@ -1,0 +1,187 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   182,
+   193
+  ],
+  [
+   200,
+   207
+  ],
+  [
+   214,
+   233
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Comment on arrive au tableau tout blanc",
+ "highlight_words": [
+  "Malevitch",
+  "Manzoni",
+  "blanc"
+ ],
+ "cues": {
+  "182": [
+   "Comment, en quelques centaines d'années,",
+   "How, in just a few hundred years,"
+  ],
+  "183": [
+   "alors qu'on a la Joconde, un chef-",
+   "when we have the Mona Lisa, an absolute"
+  ],
+  "184": [
+   "d'œuvre absolu, en quelques centaines",
+   "masterpiece, in a few hundred"
+  ],
+  "185": [
+   "d'années, on arrive à un tableau tout",
+   "years, do we end up with a completely"
+  ],
+  "186": [
+   "blanc ? Eh bien, j'ai fait des recherches,",
+   "white painting? Well, I did some research,"
+  ],
+  "187": [
+   "j'ai fait des recherches, et tout",
+   "I did research, and it all"
+  ],
+  "188": [
+   "commencerait avec Monet.",
+   "starts with Monet."
+  ],
+  "189": [
+   "Monet, quand il peint l'entrée de Giverny",
+   "Monet, when he paints the entrance to Giverny"
+  ],
+  "190": [
+   "sous la neige.",
+   "under the snow."
+  ],
+  "191": [
+   "Un tableau qu'on aurait pu se",
+   "A painting we could have"
+  ],
+  "192": [
+   "contenter d'appeler « Chouette, il y a de la",
+   "just called \"Nice, there's"
+  ],
+  "193": [
+   "neige ».",
+   "snow\"."
+  ],
+  "200": [
+   "Et ça nous emmène en",
+   "And that takes us to"
+  ],
+  "201": [
+   "1915, il y a à peu près 100 ans,",
+   "1915, about 100 years ago,"
+  ],
+  "202": [
+   "1915 avec Malevitch,",
+   "1915 with Malevich,"
+  ],
+  "203": [
+   "qui peint « Carré noir",
+   "who paints \"Black Square"
+  ],
+  "204": [
+   "sur fond blanc ».",
+   "on a White Background\"."
+  ],
+  "205": [
+   "Voilà, moi je n'ai pas d'avis, je vous le",
+   "Well, I have no opinion, I'll"
+  ],
+  "206": [
+   "propose,",
+   "leave it to you,"
+  ],
+  "207": [
+   "ramenez ça chez vous, réfléchissez.",
+   "take it home and think about it."
+  ],
+  "214": [
+   "Qu'est-ce qu'il a fait ?",
+   "What did he do?"
+  ],
+  "215": [
+   "Il s'est retiré pendant trois ans.",
+   "He withdrew for three years."
+  ],
+  "216": [
+   "De 1915 à 1918, il n'avait",
+   "From 1915 to 1918, he had"
+  ],
+  "217": [
+   "rien de mieux à foutre que de bien",
+   "nothing better to do than"
+  ],
+  "218": [
+   "réfléchir.",
+   "think hard."
+  ],
+  "219": [
+   "Il est revenu en 1918 : « Eureka ! J'",
+   "He came back in 1918: \"Eureka! I"
+  ],
+  "220": [
+   "ai trouvé. Je vais faire quelque chose de",
+   "found it. I'm going to do something"
+  ],
+  "221": [
+   "plus sobre :",
+   "more understated:"
+  ],
+  "222": [
+   "carré blanc sur fond blanc. »",
+   "white square on a white background.\""
+  ],
+  "223": [
+   "Moi, je n'ai pas d'avis.",
+   "Me, I have no opinion."
+  ],
+  "224": [
+   "Là-dessus, vraiment, je vous le propose,",
+   "On that, really, I'll leave it to you,"
+  ],
+  "225": [
+   "vous ramenez ça chez vous, vous",
+   "take it home,"
+  ],
+  "226": [
+   "réfléchissez.",
+   "think about it."
+  ],
+  "227": [
+   "Et donc, quelques dizaines d'années plus",
+   "And so, a few decades"
+  ],
+  "228": [
+   "tard, Manzoni, le gars du tableau tout",
+   "later, Manzoni, the guy with the all-"
+  ],
+  "229": [
+   "blanc, il le voit, ce tableau, il se dit :",
+   "white painting, sees that painting and thinks:"
+  ],
+  "230": [
+   "« C'est con, il a oublié de peindre le",
+   "\"Damn, he forgot to paint the"
+  ],
+  "231": [
+   "carré. »",
+   "square.\""
+  ],
+  "232": [
+   "Je vais me sacrifier et je te fais le",
+   "I'll sacrifice myself and make you the"
+  ],
+  "233": [
+   "tableau tout blanc, l'achrome parfait.",
+   "all-white painting, the perfect achrome."
+  ]
+ },
+ "effects": []
+}
