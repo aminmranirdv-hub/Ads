@@ -1,0 +1,6 @@
+{"brand":"ZOOM OUT · TO SCALE #51","theme":"space","cover":"Which planet spins on its side?","title":"Uranus spins on its side, tilted about 98 degrees",
+"scenes":[
+{"say":"One planet spins almost on its side. Which one? Guess before the answer.","big":"Spins on its side?","sub":"Guess before the answer","visual":"planets","objs":[["Uranus",1,[140,210,220],"earth"]]},
+{"say":"It is Uranus. Its axis is tilted about ninety eight degrees.","big":"98 degrees","count":true,"sub":"Uranus tilt"},
+{"say":"So each pole gets about forty two years of sunlight, then forty two years of darkness.","big":"42 years","sub":"Of nonstop daylight"},
+{"say":"Did you guess Uranus? Tell me in the comments, and follow for more space to scale.","big":"Did you guess it?","sub":"Tell me in the comments"}]}
