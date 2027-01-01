@@ -1,0 +1,55 @@
+{
+ "id": "031",
+ "title": "Color Quiz 🎨 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "What color is an emerald?",
+   "options": [
+    "Green",
+    "Blue",
+    "Red"
+   ],
+   "answer": 0,
+   "explain": "Emeralds are a green form of beryl."
+  },
+  {
+   "q": "What color is the 'black box' on an airplane?",
+   "options": [
+    "Black",
+    "Orange",
+    "Red"
+   ],
+   "answer": 1,
+   "explain": "Bright orange makes it easier to find."
+  },
+  {
+   "q": "TRUE or FALSE: Carrots used to be mostly purple.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Orange carrots became popular later."
+  },
+  {
+   "q": "What color is the famous Hope Diamond?",
+   "options": [
+    "Pink",
+    "Blue",
+    "Clear"
+   ],
+   "answer": 1,
+   "explain": "It's a rare deep-blue diamond in Washington, D.C."
+  },
+  {
+   "q": "What color is a ripe lime at full maturity?",
+   "options": [
+    "Green",
+    "Yellow",
+    "Orange"
+   ],
+   "answer": 1,
+   "explain": "Limes turn yellow; they're sold green."
+  }
+ ]
+}
