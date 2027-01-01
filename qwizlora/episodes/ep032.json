@@ -1,0 +1,55 @@
+{
+ "id": "032",
+ "title": "Sports Quiz 🏆 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "In which sport do players win the Stanley Cup?",
+   "options": [
+    "Basketball",
+    "Ice hockey",
+    "Baseball"
+   ],
+   "answer": 1,
+   "explain": "The NHL's championship trophy."
+  },
+  {
+   "q": "Which sport is played at Wimbledon?",
+   "options": [
+    "Golf",
+    "Tennis",
+    "Cricket"
+   ],
+   "answer": 1,
+   "explain": "The oldest tennis tournament in the world."
+  },
+  {
+   "q": "TRUE or FALSE: Volleyball was invented in the USA.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "William G. Morgan invented it in 1895."
+  },
+  {
+   "q": "How many players are on a volleyball team on court?",
+   "options": [
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "Six players per side."
+  },
+  {
+   "q": "In boxing, what does 'KO' stand for?",
+   "options": [
+    "Knockout",
+    "Kick off",
+    "Key opponent"
+   ],
+   "answer": 0,
+   "explain": "When a boxer can't get up in time."
+  }
+ ]
+}
