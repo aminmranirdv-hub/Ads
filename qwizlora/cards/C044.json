@@ -1,0 +1,13 @@
+{
+ "id": "C044",
+ "kind": "QUIZ",
+ "category": "Language",
+ "q": "Which letter is NOT a vowel?",
+ "options": [
+  "A",
+  "E",
+  "R"
+ ],
+ "answer": 2,
+ "explain": "The vowels are A, E, I, O and U."
+}

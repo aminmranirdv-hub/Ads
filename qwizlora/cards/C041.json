@@ -1,0 +1,13 @@
+{
+ "id": "C041",
+ "kind": "QUIZ",
+ "category": "Art",
+ "q": "Which artist painted 'The Scream'?",
+ "options": [
+  "Edvard Munch",
+  "Salvador Dal\u00ed",
+  "Claude Monet"
+ ],
+ "answer": 0,
+ "explain": "Munch was a Norwegian painter."
+}

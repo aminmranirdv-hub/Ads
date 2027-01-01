@@ -1,0 +1,12 @@
+{
+ "id": "C043",
+ "kind": "TRUE OR FALSE",
+ "category": "Human Body",
+ "q": "Babies are born without kneecaps made of bone.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "They start as cartilage and harden later."
+}

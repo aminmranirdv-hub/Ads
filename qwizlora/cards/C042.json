@@ -1,0 +1,13 @@
+{
+ "id": "C042",
+ "kind": "QUIZ",
+ "category": "Music",
+ "q": "How many strings does a standard violin have?",
+ "options": [
+  "4",
+  "5",
+  "6"
+ ],
+ "answer": 0,
+ "explain": "Tuned G, D, A and E."
+}
