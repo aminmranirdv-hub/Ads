@@ -1430,5 +1430,83 @@
    "photoreal"
   ],
   "experimental": false
+ },
+ {
+  "id": "RZ056",
+  "category": "A",
+  "hook_type": "danger",
+  "title": "The City That Forgot Sleep",
+  "rule": "In this city, nobody has slept for ten years. Tonight, one man yawns.",
+  "logline": "Nobody in this city has slept in ten years.",
+  "twist": "He closed his eyes anyway. And dreamed of the city as it really is: empty. Everyone else is the dream.",
+  "question": "Would you close your eyes?",
+  "scores": {
+   "hook": 17,
+   "curiosity": 14,
+   "emotion": 11,
+   "originality": 13,
+   "visual": 9,
+   "shareability": 8,
+   "clarity": 9,
+   "follow": 4
+  },
+  "tags": [
+   "sleep",
+   "30-day-plan",
+   "photoreal"
+  ],
+  "experimental": false
+ },
+ {
+  "id": "RZ057",
+  "category": "A",
+  "hook_type": "mystery",
+  "title": "The Weather Inside",
+  "rule": "The weather in your home follows your mood.",
+  "logline": "It's raining inside her house. Only inside.",
+  "twist": "In the flashes of light, she saw him at the window. Her husband. Soaked. Furious. Still here.",
+  "question": "What would the weather be in your home?",
+  "scores": {
+   "hook": 17,
+   "curiosity": 14,
+   "emotion": 11,
+   "originality": 13,
+   "visual": 9,
+   "shareability": 8,
+   "clarity": 9,
+   "follow": 4
+  },
+  "tags": [
+   "storm",
+   "30-day-plan",
+   "photoreal"
+  ],
+  "experimental": false
+ },
+ {
+  "id": "RZ058",
+  "category": "A",
+  "hook_type": "mystery",
+  "title": "The Child in the Group Photo",
+  "rule": "Every class photo has one child nobody remembers.",
+  "logline": "One child in every class photo. Nobody remembers her.",
+  "twist": "He zoomed in on the new photo. The little girl was holding his daughter's hand. And his daughter was fading.",
+  "question": "Would you check your old class photos?",
+  "scores": {
+   "hook": 17,
+   "curiosity": 14,
+   "emotion": 11,
+   "originality": 13,
+   "visual": 9,
+   "shareability": 8,
+   "clarity": 9,
+   "follow": 4
+  },
+  "tags": [
+   "photo",
+   "30-day-plan",
+   "photoreal"
+  ],
+  "experimental": false
  }
 ]
