@@ -1,0 +1,130 @@
+{
+  "concept_id": "RZ043",
+  "title": "The Erasing Photograph",
+  "rule": "Every photograph slowly erases one person from reality.",
+  "category": "A",
+  "hook_type": "twist",
+  "voice_style": "calm",
+  "characters": [],
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 9,
+      "narration": "Imagine a world where photographs can erase people. Every time you take a picture, someone in it begins to disappear.",
+      "on_screen_text": "EVERY PHOTO HAS A PRICE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "night",
+        "action": "city crowd taking photos, faces fading",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "dark sci-fi drone"
+    },
+    {
+      "n": 2,
+      "phase": "conflict",
+      "start": 9,
+      "end": 18,
+      "narration": "First, their face fades. Then their voice disappears from recordings. And finally... everyone forgets they ever existed.",
+      "on_screen_text": "FIRST, THEIR FACE DISAPPEARS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "night",
+        "action": "family photo, Mia's face dissolving",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "digital distortion, reverse whisper"
+    },
+    {
+      "n": 3,
+      "phase": "escalation",
+      "start": 18,
+      "end": 27,
+      "narration": "A young man named Alex finds an old family photograph. His mother is smiling. His sister is laughing. But something is wrong. His sister's face is slowly disappearing.",
+      "on_screen_text": "THEN, EVERYONE FORGETS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "night",
+        "action": "Alex compares photo with phone gallery",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "drone builds"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 27,
+      "end": 34,
+      "narration": "He runs to find her. But his mother looks confused. She says... \"Alex, you've never had a sister.\"",
+      "on_screen_text": "\"YOU'VE NEVER HAD A SISTER.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "night",
+        "action": "mother's confused face",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "music drops out"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 34,
+      "end": 40,
+      "narration": "He looks back at the photograph. And suddenly... his own face begins to fade.",
+      "on_screen_text": "HE WAS NEXT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "night",
+        "action": "Alex's own face dissolving in the photo",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "heartbeat, bass hit, silence"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 40,
+      "end": 52,
+      "narration": "He wasn't trying to save his sister. He was trying to remember himself. Rule Zero. Would you destroy every photograph to save the people you love?",
+      "on_screen_text": "WOULD YOU DESTROY EVERY PHOTO?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "night",
+        "action": "Alex alone among empty frames",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low cinematic hit, silence"
+    }
+  ],
+  "duration": 52,
+  "status": "scripted",
+  "cover_text": "EVERY PHOTO HAS A PRICE",
+  "caption_override": "Every photo erases someone. 📸\n\nWould you destroy every photograph to save the people you love?\n\nWelcome to RULE ZERO. Every world has one impossible rule. 🔴 Fictional story.",
+  "length_experiment": true
+}

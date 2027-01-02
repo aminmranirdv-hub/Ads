@@ -1,0 +1,133 @@
+{
+  "concept_id": "RZ013",
+  "title": "The Dead Can Vote",
+  "rule": "Once every four years, the dead get to vote.",
+  "category": "A",
+  "hook_type": "comedy",
+  "duration": 33,
+  "voice_style": "playful",
+  "characters": [
+    "bartholomew"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "Once every four years, the dead get to vote.",
+      "on_screen_text": "THE DEAD CAN VOTE",
+      "visual": {
+        "shot": "wide",
+        "setting": "foggy cemetery, campaign banners on headstones",
+        "action": "a ballot box on a grave",
+        "camera": "slow push-in",
+        "mood": "surreal",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "low impact hit, organ chord",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 9,
+      "narration": "So candidates campaign where it matters. Fresher flowers. Quieter lawnmowers. Free moss removal.",
+      "on_screen_text": "FREE MOSS REMOVAL",
+      "visual": {
+        "shot": "medium shots",
+        "setting": "cemetery",
+        "action": "a politician in a suit handing out flyers to headstones",
+        "camera": "snap zoom",
+        "mood": "surreal",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "megaphone, crow caw",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 9,
+      "end": 17,
+      "narration": "The polls are tied. Fifty-fifty. It all comes down to one grave.",
+      "on_screen_text": "50% \u2014 50%",
+      "visual": {
+        "shot": "insert",
+        "setting": "election-night TV graphic in a pub",
+        "action": "the whole pub staring at a TV showing a headstone",
+        "camera": "locked",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 3,
+        "characters": []
+      },
+      "sfx": "crowd murmur",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 17,
+      "end": 23,
+      "narration": "Bartholomew Crane. Died 1826. Inscription: 'He disagreed.'",
+      "on_screen_text": "B. CRANE 1771\u20131826 \u2014 'HE DISAGREED'",
+      "visual": {
+        "shot": "close-up",
+        "setting": "mossy headstone",
+        "action": "a translucent ghost in a top hat rises, arms crossed",
+        "camera": "slow tilt up",
+        "mood": "surreal",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "bartholomew"
+        ]
+      },
+      "sfx": "ghostly whoosh",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 23,
+      "end": 30,
+      "narration": "He reads both candidates' promises. Takes a long, dead breath. And votes for himself.",
+      "on_screen_text": "WINNER: B. CRANE",
+      "visual": {
+        "shot": "medium shot",
+        "setting": "voting booth among graves",
+        "action": "the ghost stamps his own name; TV shows him winning",
+        "camera": "static",
+        "mood": "surreal",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "bartholomew"
+        ]
+      },
+      "sfx": "stamp thud, tiny fanfare",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 30,
+      "end": 33,
+      "narration": "Who would your ancestors vote for?",
+      "on_screen_text": "WHO WOULD YOUR ANCESTORS VOTE FOR?",
+      "visual": {
+        "shot": "wide",
+        "setting": "cemetery at dawn",
+        "action": "a 'CRANE 2028' banner flapping",
+        "camera": "static",
+        "mood": "mystery",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}

@@ -1,0 +1,149 @@
+{
+  "concept_id": "RZ047",
+  "title": "The Empty Seat",
+  "rule": "On the last train, one seat is always empty. Whoever sits in it gets off somewhere else.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 38,
+  "status": "scripted",
+  "cover_text": "THE EMPTY SEAT",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 6,
+      "narration": "On the last train home, one seat is always empty. Tonight, Maya sat in it.",
+      "on_screen_text": "SHE SAT IN IT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "she sat in it.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "seat",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 6,
+      "end": 10,
+      "narration": "Every passenger turned to look at her. Nobody said a word.",
+      "on_screen_text": "EVERYONE TURNED.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "everyone turned.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "seat",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 10,
+      "end": 16,
+      "narration": "The train passed her stop. Then the next one. Then stations she had never seen.",
+      "on_screen_text": "STATIONS SHE'D NEVER SEEN.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "stations she'd never seen.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "seat",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 16,
+      "end": 21,
+      "narration": "She tried to stand. Her legs wouldn't move. The seat was holding her.",
+      "on_screen_text": "THE SEAT HELD HER.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "the seat held her.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "seat",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 21,
+      "end": 28,
+      "narration": "At the final stop, the doors opened onto her own bedroom. And someone was already asleep in her bed.",
+      "on_screen_text": "SOMEONE WAS IN HER BED.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "someone was in her bed.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "seat",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "twist",
+      "start": 28,
+      "end": 34,
+      "narration": "It was Maya. And the empty seat behind her was waiting for the next passenger.",
+      "on_screen_text": "IT WAS HER.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "it was her.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "seat",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 7,
+      "phase": "question",
+      "start": 34,
+      "end": 38,
+      "narration": "Rule Zero. Would you sit in the empty seat?",
+      "on_screen_text": "WOULD YOU SIT?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "would you sit?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "seat",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "One seat on the last train is always empty. She sat in it. \ud83d\udd34\n\nWould you sit in the empty seat?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

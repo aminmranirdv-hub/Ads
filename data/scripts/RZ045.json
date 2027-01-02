@@ -1,0 +1,244 @@
+{
+  "concept_id": "RZ045",
+  "title": "The 2-Minute Memory",
+  "rule": "Every night at midnight, everyone loses two minutes of memory.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 60,
+  "status": "scripted",
+  "cover_text": "THE 2-MINUTE MEMORY",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 5,
+      "narration": "Imagine waking up every morning… knowing that someone has stolen two minutes of your life.",
+      "on_screen_text": "TWO MINUTES. EVERY NIGHT.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "futuristic city",
+        "action": "city freezes at midnight",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "deep drone, clock ticking"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 5,
+      "end": 10,
+      "narration": "In this world, every person loses exactly two minutes of memory at midnight.",
+      "on_screen_text": "THE MEMORY RESET.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "clock hits 00:00",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "clock ticking"
+    },
+    {
+      "n": 3,
+      "phase": "setup",
+      "start": 10,
+      "end": 15,
+      "narration": "Nobody remembers what happens. Nobody can explain why.",
+      "on_screen_text": "WHAT HAPPENED LAST NIGHT?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "Ethan wakes up confused",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "room tone, heartbeat"
+    },
+    {
+      "n": 4,
+      "phase": "conflict",
+      "start": 15,
+      "end": 20,
+      "narration": "A man named Ethan starts noticing strange things. His apartment door is always unlocked.",
+      "on_screen_text": "SOMETHING WAS WRONG.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "corridor",
+        "action": "door slightly open",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "heartbeat"
+    },
+    {
+      "n": 5,
+      "phase": "conflict",
+      "start": 20,
+      "end": 25,
+      "narration": "His phone contains messages he never sent.",
+      "on_screen_text": "WHO SENT THESE?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "Ethan reads unknown messages",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "phone notification"
+    },
+    {
+      "n": 6,
+      "phase": "conflict",
+      "start": 25,
+      "end": 29,
+      "narration": "And every morning, a glass of water appears beside his bed.",
+      "on_screen_text": "WHO WAS THERE?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "glass of water by the bed",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "glass on table"
+    },
+    {
+      "n": 7,
+      "phase": "escalation",
+      "start": 29,
+      "end": 34,
+      "narration": "One night, he decides to stay awake.",
+      "on_screen_text": "TONIGHT, HE WILL REMEMBER.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "Ethan waits, phone recording",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "ticking accelerates"
+    },
+    {
+      "n": 8,
+      "phase": "escalation",
+      "start": 34,
+      "end": 39,
+      "narration": "At exactly midnight… the lights go out.",
+      "on_screen_text": "00:00 — MEMORY LOST.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "blackout",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "sudden blackout, glitch"
+    },
+    {
+      "n": 9,
+      "phase": "escalation",
+      "start": 39,
+      "end": 44,
+      "narration": "Two minutes later, he wakes up on the floor. His phone is recording.",
+      "on_screen_text": "THE CAMERA SAW EVERYTHING.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom floor",
+        "action": "Ethan reaches for the phone",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "breathing"
+    },
+    {
+      "n": 10,
+      "phase": "twist",
+      "start": 44,
+      "end": 49,
+      "narration": "He plays the video. And sees himself looking directly into the camera.",
+      "on_screen_text": "THAT WASN'T HIM.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "recording of Ethan, strange stare",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "distorted playback voice"
+    },
+    {
+      "n": 11,
+      "phase": "twist",
+      "start": 49,
+      "end": 56,
+      "narration": "The message says: Ethan, if you're watching this, you forgot me again. Stop looking for me. You are the one who erased me.",
+      "on_screen_text": "YOU ERASED ME.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bedroom",
+        "action": "silhouette in the mirror",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "whispers, bass impact"
+    },
+    {
+      "n": 12,
+      "phase": "question",
+      "start": 56,
+      "end": 60,
+      "narration": "What would you do if your missing memories were hiding a secret?",
+      "on_screen_text": "WHAT DID YOU FORGET?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "bathroom mirror",
+        "action": "the Stranger behind him",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "silence, logo impact"
+    }
+  ],
+  "caption_override": "Every night at midnight, everyone loses two minutes of memory. 🕛\n\nEthan found out what happens during them.\n\nWhat would you do if your missing memories were hiding a secret?\n\nWelcome to RULE ZERO. Every world has one impossible rule. 🔴 Fictional story."
+}

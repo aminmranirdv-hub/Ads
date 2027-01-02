@@ -1,0 +1,132 @@
+{
+  "concept_id": "RZ058",
+  "title": "The Child in the Group Photo",
+  "rule": "Every class photo has one child nobody remembers.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [
+    "a teacher named Noah, early forties, short greying hair, glasses, navy sweater"
+  ],
+  "duration": 33,
+  "status": "scripted",
+  "cover_text": "THE CHILD IN THE GROUP PHOTO",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 7,
+      "narration": "In every class photo since 1962, the same little girl stands in the back row. Nobody remembers her.",
+      "on_screen_text": "SAME GIRL. SINCE 1962.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "same girl. since 1962.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "photo",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 7,
+      "end": 12,
+      "narration": "Teacher Noah found her in forty years of school photos. She never grew older.",
+      "on_screen_text": "SHE NEVER AGED.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "she never aged.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "photo",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 12,
+      "end": 16,
+      "narration": "In each photo, she stands one step closer to the front.",
+      "on_screen_text": "ONE STEP CLOSER.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "one step closer.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "photo",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 16,
+      "end": 21,
+      "narration": "This year, she's in the front row. Right next to Noah's daughter.",
+      "on_screen_text": "NEXT TO HIS DAUGHTER.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "next to his daughter.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "photo",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 21,
+      "end": 29,
+      "narration": "He zoomed in on the new photo. The little girl was holding his daughter's hand. And his daughter was fading.",
+      "on_screen_text": "HIS DAUGHTER WAS FADING.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "his daughter was fading.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "photo",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 29,
+      "end": 33,
+      "narration": "Rule Zero. Would you check your old class photos?",
+      "on_screen_text": "CHECK YOUR PHOTOS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "check your photos.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "photo",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "One child in every class photo. Nobody remembers her. \ud83d\udd34\n\nWould you check your old class photos?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

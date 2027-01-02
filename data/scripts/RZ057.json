@@ -1,0 +1,132 @@
+{
+  "concept_id": "RZ057",
+  "title": "The Weather Inside",
+  "rule": "The weather in your home follows your mood.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [
+    "a woman named Clara, late thirties, auburn hair tied back, black cardigan"
+  ],
+  "duration": 31,
+  "status": "scripted",
+  "cover_text": "THE WEATHER INSIDE",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 4,
+      "narration": "It's raining inside Clara's house. Only inside.",
+      "on_screen_text": "RAINING INSIDE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "raining inside.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "storm",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 4,
+      "end": 10,
+      "narration": "The weather in her home follows her mood. Sunlight when she's happy. Fog when she lies.",
+      "on_screen_text": "IT FOLLOWS HER MOOD.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "it follows her mood.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "storm",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 10,
+      "end": 15,
+      "narration": "Since the funeral, it hasn't stopped raining. Her furniture floats in the hall.",
+      "on_screen_text": "IT NEVER STOPS.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "it never stops.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "storm",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 15,
+      "end": 20,
+      "narration": "Tonight, lightning struck her kitchen table. She wasn't angry. Someone else was.",
+      "on_screen_text": "SHE WASN'T ANGRY.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "she wasn't angry.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "storm",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 20,
+      "end": 27,
+      "narration": "In the flashes of light, she saw him at the window. Her husband. Soaked. Furious. Still here.",
+      "on_screen_text": "HE'S STILL HERE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "he's still here.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "storm",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 27,
+      "end": 31,
+      "narration": "Rule Zero. What would the weather be in your home?",
+      "on_screen_text": "WHAT'S YOUR WEATHER?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "what's your weather?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "storm",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "It's raining inside her house. Only inside. \ud83d\udd34\n\nWhat would the weather be in your home?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

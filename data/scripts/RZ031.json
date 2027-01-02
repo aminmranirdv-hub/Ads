@@ -1,0 +1,127 @@
+{
+  "concept_id": "RZ031",
+  "title": "Three Doors, Ten Seconds",
+  "rule": "You have ten seconds to choose one of three doors.",
+  "category": "C",
+  "hook_type": "interactive",
+  "duration": 32,
+  "voice_style": "urgent",
+  "characters": [],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2,
+      "narration": "Three doors. Ten seconds. You must choose.",
+      "on_screen_text": "10 SECONDS. 3 DOORS.",
+      "visual": {
+        "shot": "wide",
+        "setting": "endless white corridor",
+        "action": "three identical black doors; a red timer '10' above them",
+        "camera": "slow push-in",
+        "mood": "urgent",
+        "motif": "door",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "alarm pulse",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2,
+      "end": 7,
+      "narration": "Door one: home. Door two: your best day ever \u2014 forever.",
+      "on_screen_text": "1: HOME   2: BEST DAY, FOREVER",
+      "visual": {
+        "shot": "close-up pans",
+        "setting": "doors 1 and 2",
+        "action": "warm light leaks under door 1; golden glow under door 2",
+        "camera": "whip pan",
+        "mood": "urgent",
+        "motif": "door",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "ticking",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 7,
+      "end": 13,
+      "narration": "Door three: the person you lost. But you can never come back.",
+      "on_screen_text": "3: THE PERSON YOU LOST",
+      "visual": {
+        "shot": "close-up",
+        "setting": "door 3",
+        "action": "a hand print fogs the inside of the door's tiny window",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "door",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "ticking accelerates, heartbeat",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 13,
+      "end": 20,
+      "narration": "Five. Four. Three.",
+      "on_screen_text": "5\u2026 4\u2026 3\u2026",
+      "visual": {
+        "shot": "POV",
+        "setting": "corridor",
+        "action": "camera drifts between doors as the timer burns down",
+        "camera": "handheld POV",
+        "mood": "urgent",
+        "motif": "clock",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "ticks, breath",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 20,
+      "end": 28,
+      "narration": "Here's the catch nobody tells you: whoever is behind door three gets the same ten seconds. They're choosing too.",
+      "on_screen_text": "THEY'RE CHOOSING TOO.",
+      "visual": {
+        "shot": "reverse angle",
+        "setting": "the other side of door 3",
+        "action": "a silhouette on the other side, hand on the handle, timer reading 3",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "door",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "timer stops, silence",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 28,
+      "end": 32,
+      "narration": "Which door do you choose? One, two, or three?",
+      "on_screen_text": "1, 2 OR 3? COMMENT.",
+      "visual": {
+        "shot": "wide",
+        "setting": "corridor",
+        "action": "all three doors begin to open by a crack",
+        "camera": "static",
+        "mood": "mystery",
+        "motif": "door",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}

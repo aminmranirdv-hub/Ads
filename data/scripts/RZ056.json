@@ -1,0 +1,132 @@
+{
+  "concept_id": "RZ056",
+  "title": "The City That Forgot Sleep",
+  "rule": "In this city, nobody has slept for ten years. Tonight, one man yawns.",
+  "category": "A",
+  "hook_type": "danger",
+  "voice_style": "calm",
+  "characters": [
+    "a man named Elias, early thirties, messy black hair, dark circles under his eyes, grey jacket"
+  ],
+  "duration": 32,
+  "status": "scripted",
+  "cover_text": "THE CITY THAT FORGOT SLEEP",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 5,
+      "narration": "Nobody in this city has slept for ten years. Tonight, Elias yawned.",
+      "on_screen_text": "HE YAWNED.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "he yawned.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sleep",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 5,
+      "end": 10,
+      "narration": "Every light stays on. Every shop stays open. Sleep is against the law.",
+      "on_screen_text": "SLEEP IS ILLEGAL.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "sleep is illegal.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sleep",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 10,
+      "end": 15,
+      "narration": "People on the train stared at him. Someone whispered: he's a sleeper.",
+      "on_screen_text": "\"HE'S A SLEEPER.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "\"he's a sleeper.\"",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sleep",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 15,
+      "end": 20,
+      "narration": "Men in grey uniforms followed him home. They carried no weapons. Only alarm clocks.",
+      "on_screen_text": "THEY FOLLOWED HIM.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "they followed him.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sleep",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 20,
+      "end": 28,
+      "narration": "He closed his eyes anyway. And dreamed of the city as it really is: empty. Everyone else is the dream.",
+      "on_screen_text": "EVERYONE ELSE IS THE DREAM.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "everyone else is the dream.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sleep",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 28,
+      "end": 32,
+      "narration": "Rule Zero. Would you close your eyes?",
+      "on_screen_text": "WOULD YOU SLEEP?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "photoreal",
+        "action": "would you sleep?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "sleep",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "Nobody in this city has slept in ten years. \ud83d\udd34\n\nWould you close your eyes?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

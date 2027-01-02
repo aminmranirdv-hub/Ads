@@ -1,0 +1,130 @@
+{
+  "concept_id": "RZ050",
+  "title": "The Name Collector",
+  "rule": "Say a stranger's name out loud and you lose your own.",
+  "category": "A",
+  "hook_type": "danger",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 31,
+  "status": "scripted",
+  "cover_text": "THE NAME COLLECTOR",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 5,
+      "narration": "Sam said a stranger's name out loud. By morning, nobody remembered his.",
+      "on_screen_text": "NOBODY KNEW HIS NAME.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "nobody knew his name.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "name",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 5,
+      "end": 9,
+      "narration": "His badge was blank. His mother called him sir.",
+      "on_screen_text": "HIS MOTHER CALLED HIM SIR.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "his mother called him sir.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "name",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 9,
+      "end": 15,
+      "narration": "Then a man in a grey coat waved at him, smiling. He knew Sam's name.",
+      "on_screen_text": "HE KNEW HIS NAME.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "he knew his name.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "name",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 15,
+      "end": 20,
+      "narration": "The man collected names. Every one he heard became his to keep.",
+      "on_screen_text": "HE COLLECTS NAMES.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "he collects names.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "name",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 20,
+      "end": 27,
+      "narration": "To get his back, Sam had to say the man's name. But no one had ever heard it.",
+      "on_screen_text": "NO ONE KNOWS HIS NAME.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "no one knows his name.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "name",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 27,
+      "end": 31,
+      "narration": "Rule Zero. Would you trade your name to get it back?",
+      "on_screen_text": "WOULD YOU TRADE?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "would you trade?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "name",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "Say a stranger's name, lose your own. \ud83d\udd34\n\nWould you trade your name to get it back?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

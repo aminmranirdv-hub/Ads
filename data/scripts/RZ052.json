@@ -1,0 +1,130 @@
+{
+  "concept_id": "RZ052",
+  "title": "The Last Notification",
+  "rule": "Your phone shows a notification from tomorrow.",
+  "category": "A",
+  "hook_type": "mystery",
+  "voice_style": "calm",
+  "characters": [],
+  "duration": 24,
+  "status": "scripted",
+  "cover_text": "THE LAST NOTIFICATION",
+  "length_experiment": true,
+  "scenes": [
+    {
+      "n": 1,
+      "phase": "hook",
+      "start": 0,
+      "end": 4,
+      "narration": "At midnight, Owen's phone showed a message dated tomorrow.",
+      "on_screen_text": "FROM TOMORROW.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "from tomorrow.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "phone",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 2,
+      "phase": "setup",
+      "start": 4,
+      "end": 8,
+      "narration": "It said: Don't go to work. Sent by: you.",
+      "on_screen_text": "SENT BY: YOU.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "sent by: you.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "phone",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 3,
+      "phase": "conflict",
+      "start": 8,
+      "end": 12,
+      "narration": "He stayed home. On the news, his office building went dark.",
+      "on_screen_text": "HE STAYED HOME.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "he stayed home.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "phone",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 4,
+      "phase": "escalation",
+      "start": 12,
+      "end": 16,
+      "narration": "Every night, a new message came. Each one kept him alive.",
+      "on_screen_text": "EVERY NIGHT. A NEW ONE.",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "every night. a new one.",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "phone",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 5,
+      "phase": "twist",
+      "start": 16,
+      "end": 20,
+      "narration": "Tonight's message is different. It says: Stop listening to me.",
+      "on_screen_text": "\"STOP LISTENING TO ME.\"",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "\"stop listening to me.\"",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "phone",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    },
+    {
+      "n": 6,
+      "phase": "question",
+      "start": 20,
+      "end": 24,
+      "narration": "Rule Zero. Would you obey a message from yourself?",
+      "on_screen_text": "WOULD YOU OBEY?",
+      "visual": {
+        "shot": "cinematic",
+        "setting": "stickman",
+        "action": "would you obey?",
+        "camera": "slow push-in",
+        "mood": "dread",
+        "motif": "phone",
+        "figures": 1,
+        "characters": []
+      },
+      "sfx": "low drone"
+    }
+  ],
+  "caption_override": "His phone got a message from tomorrow. \ud83d\udd34\n\nWould you obey a message from yourself?\n\nWelcome to RULE ZERO. Every world has one impossible rule. \ud83d\udd34 Fictional story."
+}

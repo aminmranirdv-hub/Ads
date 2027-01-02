@@ -1,0 +1,139 @@
+{
+  "concept_id": "RZ005",
+  "title": "The Last Word",
+  "rule": "Every person is born with a fixed number of words. When they run out, you go silent forever.",
+  "category": "A",
+  "hook_type": "emotional",
+  "duration": 35,
+  "voice_style": "emotional",
+  "characters": [
+    "aurel"
+  ],
+  "scenes": [
+    {
+      "phase": "hook",
+      "start": 0,
+      "end": 2.5,
+      "narration": "Everyone is born with a fixed number of words. When they're gone, you're silent forever.",
+      "on_screen_text": "YOUR WORDS ARE LIMITED",
+      "visual": {
+        "shot": "extreme close-up",
+        "setting": "kitchen table",
+        "action": "an old man's lips pressed shut; a small counter '1' glows on his notebook",
+        "camera": "slow push-in",
+        "mood": "mystery",
+        "motif": "number",
+        "figures": 1,
+        "characters": [
+          "aurel"
+        ]
+      },
+      "sfx": "low impact hit",
+      "n": 1
+    },
+    {
+      "phase": "conflict",
+      "start": 2.5,
+      "end": 9,
+      "narration": "Grandpa Aurel has barely spoken in sixty years. Birthdays. Weddings. Funerals. Nothing.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "montage of medium shots",
+        "setting": "family celebrations through the decades",
+        "action": "Aurel sits silent at every table while everyone talks around him",
+        "camera": "slow lateral dolly",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 3,
+        "characters": [
+          "aurel"
+        ]
+      },
+      "sfx": "muffled party chatter",
+      "n": 2
+    },
+    {
+      "phase": "escalation",
+      "start": 9,
+      "end": 17,
+      "narration": "His family decided he simply didn't care. His daughter stopped inviting him.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "medium shot",
+        "setting": "empty kitchen, rain on the window",
+        "action": "Aurel alone, opening a pocket notebook where every page is crossed out",
+        "camera": "static",
+        "mood": "melancholy",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "aurel"
+        ]
+      },
+      "sfx": "rain",
+      "n": 3
+    },
+    {
+      "phase": "escalation",
+      "start": 17,
+      "end": 23,
+      "narration": "Then the phone rings. A baby boy. Born twenty minutes ago.",
+      "on_screen_text": "",
+      "visual": {
+        "shot": "close-up",
+        "setting": "hospital corridor",
+        "action": "Aurel walking fast, out of breath, notebook in hand",
+        "camera": "handheld follow",
+        "mood": "urgent",
+        "motif": "",
+        "figures": 1,
+        "characters": [
+          "aurel"
+        ]
+      },
+      "sfx": "heartbeat, footsteps",
+      "n": 4
+    },
+    {
+      "phase": "twist",
+      "start": 23,
+      "end": 32,
+      "narration": "He'd been saving one word for sixty years. He leans over the crib and spends it: 'Tomas.' The boy's name.",
+      "on_screen_text": "'TOMAS.'",
+      "visual": {
+        "shot": "close-up two-shot",
+        "setting": "hospital nursery, warm window light",
+        "action": "Aurel whispers to the newborn; the counter on his notebook turns to 0",
+        "camera": "slow push-in",
+        "mood": "warm",
+        "motif": "number",
+        "figures": 2,
+        "characters": [
+          "aurel"
+        ]
+      },
+      "sfx": "silence, single piano note",
+      "n": 5
+    },
+    {
+      "phase": "question",
+      "start": 32,
+      "end": 35,
+      "narration": "What would you save your last word for?",
+      "on_screen_text": "WHAT WOULD YOU SAVE YOUR LAST WORD FOR?",
+      "visual": {
+        "shot": "wide",
+        "setting": "nursery",
+        "action": "the notebook lies open on the windowsill, last page reading 'Tomas'",
+        "camera": "static",
+        "mood": "warm",
+        "motif": "",
+        "figures": 0,
+        "characters": []
+      },
+      "sfx": "RULE ZERO sting",
+      "n": 6
+    }
+  ],
+  "status": "scripted"
+}
