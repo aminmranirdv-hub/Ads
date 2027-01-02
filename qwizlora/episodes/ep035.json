@@ -1,0 +1,55 @@
+{
+ "id": "035",
+ "title": "Toys & Games Quiz 🧸 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "How many sides does a standard die have?",
+   "options": [
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Opposite faces always add up to 7."
+  },
+  {
+   "q": "The teddy bear was named after which US president?",
+   "options": [
+    "Lincoln",
+    "Theodore Roosevelt",
+    "Washington"
+   ],
+   "answer": 1,
+   "explain": "'Teddy' was Roosevelt's nickname."
+  },
+  {
+   "q": "TRUE or FALSE: Kites were first flown in China.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "Kites date back over 2,000 years there."
+  },
+  {
+   "q": "How many colors are on a classic Rubik's Cube?",
+   "options": [
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "One color for each of its six faces."
+  },
+  {
+   "q": "In which country was LEGO created?",
+   "options": [
+    "Germany",
+    "Denmark",
+    "Sweden"
+   ],
+   "answer": 1,
+   "explain": "'LEGO' comes from Danish 'leg godt': play well."
+  }
+ ]
+}
