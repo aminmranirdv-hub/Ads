@@ -1,0 +1,55 @@
+{
+ "id": "034",
+ "title": "Inventions Quiz 💡 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Who discovered penicillin in 1928?",
+   "options": [
+    "Alexander Fleming",
+    "Louis Pasteur",
+    "Marie Curie"
+   ],
+   "answer": 0,
+   "explain": "He noticed mold killing bacteria."
+  },
+  {
+   "q": "Velcro was inspired by which plant part?",
+   "options": [
+    "Burrs",
+    "Leaves",
+    "Roots"
+   ],
+   "answer": 0,
+   "explain": "Burrs stuck to a dog's fur on a hike."
+  },
+  {
+   "q": "TRUE or FALSE: The microwave oven was discovered by accident.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "explain": "A radar melted a chocolate bar in 1945."
+  },
+  {
+   "q": "Which inventor is linked to the phonograph?",
+   "options": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "James Watt"
+   ],
+   "answer": 0,
+   "explain": "Edison invented it in 1877."
+  },
+  {
+   "q": "Post-it Notes came from a failed what?",
+   "options": [
+    "Super glue",
+    "Paint",
+    "Paper"
+   ],
+   "answer": 0,
+   "explain": "A weak glue became a sticky-note hit."
+  }
+ ]
+}
