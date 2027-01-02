@@ -1,0 +1,6 @@
+{"brand":"ZOOM OUT · TO SCALE #54","theme":"space","cover":"Which planet is the hottest?","title":"Venus is hotter than Mercury, even though it is farther from the Sun",
+"scenes":[
+{"say":"Mercury is closest to the Sun. But is it the hottest planet? Guess before the answer.","big":"Hottest planet?","sub":"Guess before the answer","visual":"planets","objs":[["Venus",1,[230,190,120],"mars"]]},
+{"say":"No. Venus is the hottest, at about four hundred sixty five degrees Celsius, hot enough to melt lead.","big":"465 C","count":true,"sub":"Venus surface"},
+{"say":"Its thick carbon dioxide air traps the heat, so it beats Mercury, which is twice as close to the Sun.","big":"Trapped heat","sub":"A runaway greenhouse"},
+{"say":"Did you guess Venus? Tell me in the comments, and follow for more space to scale.","big":"Did you guess it?","sub":"Tell me in the comments"}]}
