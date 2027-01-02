@@ -1626,5 +1626,15 @@
    "TIKTOK",
    "FACEBOOK"
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "project": "01_kody_belgique",
+  "postId": "c3984a1f-0dee-4f6e-bcc0-3aa9ac597026",
+  "publishAt": "2027-01-02T12:00:00Z",
+  "platforms": [
+   "TIKTOK",
+   "FACEBOOK"
+  ]
  }
 ]

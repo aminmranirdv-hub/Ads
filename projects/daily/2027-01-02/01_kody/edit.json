@@ -1,0 +1,74 @@
+{
+ "language": "fr",
+ "rights": {
+  "status": "user_assumed",
+  "notes": "Channel owner publishes without licence; credit Ahmed Sylla / M6."
+ },
+ "framing": {
+  "mode": "blur_fill",
+  "raise_px": 0,
+  "pre_crop": {
+   "x0": 0.22,
+   "x1": 0.85,
+   "y0": 0.08,
+   "y1": 1.0
+  }
+ },
+ "subtitles_timing": "source",
+ "id": "2027-01-02_01_kody_belgique",
+ "comedian": "Waly Dia",
+ "source": {
+  "file": "source.mp4",
+  "title": "Kody - Belgique",
+  "url": "https://www.youtube.com/watch?v=VZwFZGu9Lx0",
+  "channel": "Montreux Comedy"
+ },
+ "highlight_words": [
+  "Belgique",
+  "Van Damme",
+  "philosophe"
+ ],
+ "publishing": {
+  "hooks": [],
+  "youtube_title": "",
+  "caption": "kody : ce que les américains savent de la belgique 🇧🇪\naidez-nous à faire 10k abonnés cette année 🙏\n#kody #humour #standup #drole #pourtoi"
+ },
+ "context_note": "Tom Villa, Montreux Comedy",
+ "segments": [
+  {
+   "in": 41.11,
+   "out": 49.14
+  },
+  {
+   "in": 52.32,
+   "out": 77.94
+  },
+  {
+   "in": 78.58,
+   "out": 94.74
+  },
+  {
+   "in": 96.26,
+   "out": 102.6
+  },
+  {
+   "in": 103.45,
+   "out": 120.2
+  }
+ ],
+ "subtitles": "subs.fixed.srt",
+ "translation": {
+  "file": "subs.en.srt",
+  "language": "en"
+ },
+ "zooms": [],
+ "sfx": [],
+ "overlays": [],
+ "editorial_captions": [
+  {
+   "text": "Ce que les Américains savent de la Belgique",
+   "start": 0.0,
+   "end": 3.2
+  }
+ ]
+}

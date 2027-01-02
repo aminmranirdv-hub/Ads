@@ -1,0 +1,191 @@
+{
+ "trans_lang": "en",
+ "ranges": [
+  [
+   16,
+   58
+  ]
+ ],
+ "end_pad": 1.2,
+ "hook": "Ce que les Américains savent de la Belgique",
+ "highlight_words": [
+  "Belgique",
+  "Van Damme",
+  "philosophe"
+ ],
+ "cues": {
+  "16": [
+   "j'étais aux États-",
+   "I was in the United"
+  ],
+  "17": [
+   "Unis, et je peux vous dire la raison pour",
+   "States, and I can tell you the reason why"
+  ],
+  "18": [
+   "laquelle j'étais là-bas, c'est que je",
+   "I was there: I've just"
+  ],
+  "19": [
+   "viens de signer un contrat avec les",
+   "signed a contract with the"
+  ],
+  "20": [
+   "Américains, mesdames et messieurs.",
+   "Americans, ladies and gentlemen."
+  ],
+  "21": [
+   "Après, on va pas s'emballer pour l'instant :",
+   "Now, let's not get carried away yet:"
+  ],
+  "22": [
+   "c'est un contrat de location de bagnole à",
+   "it's a car rental contract at"
+  ],
+  "23": [
+   "l'aéroport.",
+   "the airport."
+  ],
+  "24": [
+   "Je vais rencontrer quelqu'un qui connaît",
+   "I'm going to meet someone who knows"
+  ],
+  "25": [
+   "un réalisateur, et tout.",
+   "a director, and all that."
+  ],
+  "26": [
+   "C'est pas facile de se faire connaître aux",
+   "It's not easy to get known in the"
+  ],
+  "27": [
+   "États-Unis. C'est pas facile, parce que les",
+   "United States. It's not easy, because"
+  ],
+  "28": [
+   "Américains connaissent pas grand-chose de",
+   "Americans don't know much about"
+  ],
+  "29": [
+   "la Belgique. Qu'est-ce que vous pensez que",
+   "Belgium. What do you think"
+  ],
+  "30": [
+   "les Américains connaissent de la Belgique ?",
+   "Americans know about Belgium?"
+  ],
+  "31": [
+   "Qu'est-ce que tu penses que les",
+   "What do you think"
+  ],
+  "32": [
+   "Américains connaissent de la Belgique ?",
+   "Americans know about Belgium?"
+  ],
+  "33": [
+   "Le foot ?",
+   "Football?"
+  ],
+  "34": [
+   "Le foot.",
+   "Football."
+  ],
+  "35": [
+   "Vous êtes fous.",
+   "You're crazy."
+  ],
+  "36": [
+   "La bière, évidemment.",
+   "Beer, obviously."
+  ],
+  "37": [
+   "Quoi ? Jean-Claude Van Damme, oui, j'",
+   "What? Jean-Claude Van Damme, yes, I"
+  ],
+  "38": [
+   "entends.",
+   "hear you."
+  ],
+  "39": [
+   "Jean-Claude Van Damme, ils le connaissent.",
+   "Jean-Claude Van Damme, they know him."
+  ],
+  "40": [
+   "Et attention, Jean-Claude Van Damme, ils",
+   "And careful, Jean-Claude Van Damme, they"
+  ],
+  "41": [
+   "connaissent l'acteur.",
+   "know the actor."
+  ],
+  "42": [
+   "Pas le philosophe.",
+   "Not the philosopher."
+  ],
+  "43": [
+   "Et nous, on connaît le philosophe.",
+   "And we know the philosopher."
+  ],
+  "44": [
+   "« Si tu appelles une voyante et qu'elle",
+   "\"If you call a psychic and she"
+  ],
+  "45": [
+   "décroche pas avant que t'aies",
+   "doesn't pick up before you've"
+  ],
+  "46": [
+   "appelé, raccroche. »",
+   "called, hang up.\""
+  ],
+  "47": [
+   "« Si tu travailles avec un marteau-piqueur",
+   "\"If you work with a jackhammer"
+  ],
+  "48": [
+   "pendant un tremblement de terre, tu",
+   "during an earthquake, you're"
+  ],
+  "49": [
+   "travailles pour rien. »",
+   "working for nothing.\""
+  ],
+  "50": [
+   "Jean-Claude Van Damme, c'est peut-être",
+   "Jean-Claude Van Damme is maybe"
+  ],
+  "51": [
+   "notre plus grand philosophe.",
+   "our greatest philosopher."
+  ],
+  "52": [
+   "Pour expliquer ce qu'est la",
+   "To explain what"
+  ],
+  "53": [
+   "Belgique, c'est lui qui devrait",
+   "Belgium is, he's the one who should"
+  ],
+  "54": [
+   "le faire, avec ses mots.",
+   "do it, in his own words."
+  ],
+  "55": [
+   "Si tu expliques la politique belge à",
+   "If you explain Belgian politics to"
+  ],
+  "56": [
+   "quelqu'un et qu'il la comprend, c'est que",
+   "someone and they understand it,"
+  ],
+  "57": [
+   "t'as mal expliqué.",
+   "you explained it badly."
+  ],
+  "58": [
+   "",
+   ""
+  ]
+ },
+ "effects": []
+}
