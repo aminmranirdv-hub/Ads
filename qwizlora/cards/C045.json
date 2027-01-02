@@ -1,0 +1,13 @@
+{
+ "id": "C045",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "Which animal never stops growing its teeth: shark, rabbit or cat?",
+ "options": [
+  "Shark",
+  "Rabbit",
+  "Cat"
+ ],
+ "answer": 1,
+ "explain": "Rabbit teeth grow all their lives."
+}

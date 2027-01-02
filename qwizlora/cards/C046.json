@@ -1,0 +1,12 @@
+{
+ "id": "C046",
+ "kind": "TRUE OR FALSE",
+ "category": "Animals",
+ "q": "Dolphins sleep with one half of their brain at a time.",
+ "options": [
+  "TRUE",
+  "FALSE"
+ ],
+ "answer": 0,
+ "explain": "So they can keep breathing and watch for danger."
+}

@@ -1,0 +1,13 @@
+{
+ "id": "C047",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "What is a baby goat called?",
+ "options": [
+  "A kid",
+  "A calf",
+  "A cub"
+ ],
+ "answer": 0,
+ "explain": "Goats often have twins."
+}

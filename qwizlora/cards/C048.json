@@ -1,0 +1,13 @@
+{
+ "id": "C048",
+ "kind": "QUIZ",
+ "category": "Animals",
+ "q": "Which animal's fingerprints look almost like a human's?",
+ "options": [
+  "Koala",
+  "Dog",
+  "Horse"
+ ],
+ "answer": 0,
+ "explain": "Even experts can struggle to tell them apart."
+}
