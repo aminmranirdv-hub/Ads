@@ -1,0 +1,55 @@
+{
+ "id": "036",
+ "title": "World Food Quiz 🌮 Can You Get 5/5? | QWIZLORA",
+ "levels": [
+  {
+   "q": "Which cheese is famous for its holes?",
+   "options": [
+    "Cheddar",
+    "Swiss",
+    "Brie"
+   ],
+   "answer": 1,
+   "explain": "Gas bubbles form holes as it ages."
+  },
+  {
+   "q": "Tacos come from which country?",
+   "options": [
+    "Spain",
+    "Mexico",
+    "Peru"
+   ],
+   "answer": 1,
+   "explain": "A classic Mexican street food."
+  },
+  {
+   "q": "TRUE or FALSE: Croissants were first made in France.",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 1,
+   "explain": "They grew from the Austrian kipferl."
+  },
+  {
+   "q": "Spaghetti is a type of what?",
+   "options": [
+    "Pasta",
+    "Rice",
+    "Bread"
+   ],
+   "answer": 0,
+   "explain": "Its name means 'little strings'."
+  },
+  {
+   "q": "Paella is a famous rice dish from which country?",
+   "options": [
+    "Italy",
+    "Spain",
+    "Greece"
+   ],
+   "answer": 1,
+   "explain": "It comes from Valencia, Spain."
+  }
+ ]
+}
